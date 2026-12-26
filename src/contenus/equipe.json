@@ -1,0 +1,8 @@
+[
+  { "id": "bdp", "nom": "Bertrand Le Conte de Poly", "expertises": "International, Go To Market, Stratégie, M&A", "secteurs": "Biotech, Medtech, Deeptech" },
+  { "id": "cq", "nom": "Christophe Quille", "expertises": "Pilotage, M&A, Restructuring, Organisation", "secteurs": "ESN et Conseil, Restauration, Négoce" },
+  { "id": "fg", "nom": "Frédéric Galliath", "expertises": "Stratégie, Management, Finance, Vente", "secteurs": "Catering, services BtoCtoB, environnement" },
+  { "id": "fp", "nom": "Frédéric Ploix", "expertises": "Stratégie, IA, Marketing, Vente, E-commerce", "secteurs": "Agroalimentaire, Jouets, Tourisme, Logiciels IA, E-commerce" },
+  { "id": "nb", "nom": "Nicolas Bally", "expertises": "Opérations, Scale-up, M&A, International", "secteurs": "Industrie tech, Énergie, Marine" },
+  { "id": "ol", "nom": "Olivier Lasseigne", "expertises": "Scale-up, Perfo R&D, Opérations, Vente", "secteurs": "Industrie tech, Ingénierie, Services" }
+]

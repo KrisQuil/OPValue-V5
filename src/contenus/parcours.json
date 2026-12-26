@@ -1,0 +1,226 @@
+{
+  "dirigeant": {
+    "etapes": [
+      {
+        "id": "etape-creer",
+        "nom": "Créer",
+        "titre": "Créer",
+        "precision": "Lancer une start-up, trouver son marché",
+        "texte": "Une offre à valider, une équipe d'experts à transformer en entreprise.",
+        "icone": "innovation",
+        "tension": false,
+        "actions": [
+          "Business model et go-to-market",
+          "Premiers process de vente",
+          "Organisation et pilotage de base"
+        ],
+        "exemple": "start-up d'IA composée d'ingénieurs : vente en ligne et B2B mises en place sur un marché nouveau."
+      },
+      {
+        "id": "etape-financer",
+        "nom": "Financer",
+        "titre": "Financer",
+        "precision": "Lever des fonds, accueillir un investisseur",
+        "texte": "Une levée à préparer, un fonds au capital qui attend un plan chiffré.",
+        "icone": "finance",
+        "tension": false,
+        "actions": [
+          "Préparation de la levée et du dossier investisseurs",
+          "Plan de création de valeur et 100 premiers jours",
+          "Gouvernance et reporting"
+        ],
+        "exemple": "medtech France–États-Unis : 50 M$ levés du seed à la série B."
+      },
+      {
+        "id": "etape-croitre",
+        "nom": "Croître",
+        "titre": "Croître",
+        "precision": "Structurer la croissance d'une PME",
+        "texte": "Le chiffre d'affaires progresse plus vite que l'organisation.",
+        "icone": "croissance",
+        "tension": false,
+        "actions": [
+          "Organisation et pilotage",
+          "Accélération commerciale, international",
+          "Digital et IA dans les opérations"
+        ],
+        "exemple": "PME de conseil : de 21 à 25 M€ de CA et de –0,4 à +1 M€ de résultat en 24 mois."
+      },
+      {
+        "id": "etape-acquerir",
+        "nom": "Acquérir",
+        "titre": "Acquérir",
+        "precision": "Croissance externe, rachat et intégration",
+        "texte": "Une cible identifiée, une intégration à réussir.",
+        "icone": "liens",
+        "tension": false,
+        "actions": [
+          "Stratégie buy-and-build",
+          "Due diligence opérationnelle",
+          "Intégration post-acquisition"
+        ],
+        "exemple": "société d'investissement : stratégie buy-and-build lancée, première acquisition sécurisée rapidement."
+      },
+      {
+        "id": "etape-ceder-ou-transmettre",
+        "nom": "Céder ou transmettre",
+        "titre": "Céder ou transmettre",
+        "precision": "Cession d'entreprise, succession, sortie",
+        "texte": "Préparer une cession ou une transmission.",
+        "icone": "sortie",
+        "tension": false,
+        "actions": [
+          "Préparation de l'entreprise et de sa valorisation",
+          "Processus de cession jusqu'à la signature",
+          "Succession et continuité"
+        ],
+        "exemple": "éditeur de logiciels : entreprise cédée en 9 mois, à un prix réaliste."
+      }
+    ],
+    "tensions": [
+      {
+        "id": "etape-reperer",
+        "nom": "Repérer",
+        "titre": "Repérer",
+        "precision": "Les premiers signaux de difficulté",
+        "texte": "Résultats qui décrochent, trésorerie qui se tend, partenaires plus exigeants.",
+        "icone": "loupe",
+        "tension": false,
+        "actions": [
+          "Diagnostic rapide et prévisionnel de trésorerie",
+          "Mesures immédiates sur le cash",
+          "Lecture lucide de la situation avec le dirigeant"
+        ],
+        "exemple": "TPE de conseil : 2 semaines d'audit pour identifier les leviers de valeur et anticiper le risque de procédure."
+      },
+      {
+        "id": "etape-rebondir",
+        "nom": "Rebondir",
+        "titre": "Rebondir",
+        "precision": "Redressement amiable : mandat ad hoc, conciliation",
+        "texte": "Il est encore temps de négocier sans passer par une procédure collective.",
+        "icone": "resilience",
+        "tension": false,
+        "actions": [
+          "Plan de redressement opérationnel",
+          "Négociation avec banques, fournisseurs, actionnaires",
+          "Mandat ad hoc ou conciliation, avec vos conseils"
+        ],
+        "exemple": "ETI industrielle détenue par un fonds : cash-flow opérationnel redevenu positif en moins de 6 mois."
+      },
+      {
+        "id": "etape-tenir-la-barre",
+        "nom": "Tenir la barre",
+        "titre": "Tenir la barre",
+        "precision": "Procédure de sauvegarde, redressement judiciaire",
+        "texte": "Tenir l'exploitation et préparer le plan pendant la procédure.",
+        "icone": "boussole",
+        "tension": false,
+        "actions": [
+          "Pilotage de l'exploitation pendant la procédure",
+          "Préparation du plan avec l'administrateur et les avocats",
+          "Dialogue avec les salariés et les partenaires"
+        ],
+        "exemple": "TPE de restauration en sauvegarde : plan de continuation obtenu en 12 mois, 100 % des emplois maintenus."
+      },
+      {
+        "id": "etape-repartir",
+        "nom": "Repartir",
+        "titre": "Repartir",
+        "precision": "Plan de continuation, reprise d'activité",
+        "texte": "Exécuter le plan, ou faire entrer un repreneur ou un investisseur.",
+        "icone": "suite",
+        "tension": false,
+        "actions": [
+          "Exécution du plan et suivi des engagements",
+          "Recherche d'un repreneur ou d'un investisseur",
+          "Retour à une trajectoire de croissance"
+        ],
+        "exemple": "start-up medtech proche du dépôt de bilan : entrée au capital d'un industriel de dimension mondiale."
+      }
+    ]
+  },
+  "investisseur": {
+    "etapes": [
+      {
+        "id": "etape-pre-acquisition",
+        "nom": "Pré-acquisition",
+        "titre": "Sécuriser le point de départ",
+        "precision": "",
+        "texte": "Faciliter la transaction.",
+        "icone": "loupe",
+        "tension": false,
+        "actions": [
+          "Analyse stratégique",
+          "Recherche de cibles",
+          "Due diligence opérationnelle"
+        ],
+        "exemple": ""
+      },
+      {
+        "id": "etape-investissement",
+        "nom": "Investissement",
+        "titre": "Garantir l'exécution du plan",
+        "precision": "",
+        "texte": "Maintenir le tempo dans l'entreprise.",
+        "icone": "finance",
+        "tension": false,
+        "actions": [
+          "Concrétiser les décisions",
+          "Mobiliser les équipes",
+          "Installer un pilotage efficace"
+        ],
+        "exemple": ""
+      },
+      {
+        "id": "etape-acceleration",
+        "nom": "Accélération",
+        "titre": "Maximiser la valeur à long terme",
+        "precision": "",
+        "texte": "Soutenir l'effort dans la durée.",
+        "icone": "croissance",
+        "tension": false,
+        "actions": [
+          "Co-piloter avec le dirigeant",
+          "Sécuriser la trajectoire",
+          "Ancrer la performance",
+          "Conquête de nouveaux marchés"
+        ],
+        "exemple": ""
+      },
+      {
+        "id": "etape-periodes-de-tension",
+        "nom": "Périodes de tension",
+        "titre": "Apporter un renfort opérationnel",
+        "precision": "",
+        "texte": "Transformer, optimiser et, si nécessaire, redresser la participation, aux côtés du dirigeant.",
+        "icone": "resilience",
+        "tension": true,
+        "actions": [
+          "Retournement et redressement, y compris en procédure amiable",
+          "Transformation et optimisation opérationnelle",
+          "Intégration post-acquisition",
+          "Soutien au dirigeant"
+        ],
+        "exemple": ""
+      },
+      {
+        "id": "etape-sortie",
+        "nom": "Sortie",
+        "titre": "Préparer la cession",
+        "precision": "",
+        "texte": "Valoriser la participation et sécuriser la transaction.",
+        "icone": "sortie",
+        "tension": false,
+        "actions": [
+          "Préparation de l'entreprise à la cession",
+          "Revue opérationnelle avant la mise en vente",
+          "Sécurisation du prix et des garanties",
+          "Transition avec le repreneur"
+        ],
+        "exemple": ""
+      }
+    ],
+    "tensions": []
+  }
+}

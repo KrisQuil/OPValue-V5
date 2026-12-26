@@ -1,0 +1,22 @@
+[
+  {
+    "icone": "equipe",
+    "titre": "Une équipe composée pour votre situation",
+    "texte": "Un Operating Partner référent travaille avec vous. Autour de lui, le collectif mobilise l'expertise utile (finance, M&A, opérations, commercial) et la connaissance de votre secteur."
+  },
+  {
+    "icone": "dirigeant",
+    "titre": "Des anciens dirigeants",
+    "texte": "Ils ont déjà conduit des croissances, des redressements et des cessions, de l'intérieur."
+  },
+  {
+    "icone": "boussole",
+    "titre": "Dans l'entreprise, avec le dirigeant",
+    "texte": "Ils travaillent sur l'opérationnel avec vos équipes et tiennent le plan jusqu'aux résultats. Vous restez le dirigeant."
+  },
+  {
+    "icone": "engagement",
+    "titre": "Engagés sur les résultats",
+    "texte": "Une partie de la rémunération dépend des résultats obtenus."
+  }
+]

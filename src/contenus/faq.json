@@ -1,0 +1,116 @@
+[
+  {
+    "question": "Qu'est-ce qu'un Operating Partner ?",
+    "reponse": "Un ancien dirigeant qui travaille aux côtés du chef d'entreprise ou de l'actionnaire sur un objectif de création de valeur défini ensemble. Il intervient sur la stratégie et sur sa mise en œuvre, avec les équipes. Une partie de sa rémunération dépend des résultats obtenus.",
+    "page": "accueil",
+    "theme": "metier"
+  },
+  {
+    "question": "Quelle différence avec un consultant ou un manager de transition ?",
+    "reponse": "Le consultant analyse une situation et formule des recommandations. Le manager de transition occupe temporairement une fonction dans l'organigramme. L'Operating Partner reste en dehors de l'organigramme : il construit le plan avec le dirigeant, accompagne son exécution et s'engage sur les résultats.",
+    "page": "accueil",
+    "theme": "metier"
+  },
+  {
+    "question": "Quelle différence avec un coach ?",
+    "reponse": "Le coach travaille sur la posture et le développement personnel du dirigeant. L'Operating Partner apporte une expérience de direction générale et intervient sur les sujets de l'entreprise : stratégie, finance, organisation, commercial, opérations, jusqu'aux résultats chiffrés.",
+    "page": "accueil",
+    "theme": "metier"
+  },
+  {
+    "question": "Pourquoi un collectif plutôt qu'un Operating Partner seul ?",
+    "reponse": "Une situation d'entreprise mobilise rarement une seule compétence. Le dirigeant a un seul interlocuteur : un Operating Partner référent, qui conduit la mission avec lui. Autour de ce référent, le collectif mobilise les expertises utiles (finance, M&A, opérations, commercial, organisation) et la connaissance de votre secteur.",
+    "page": "accueil",
+    "theme": "metier"
+  },
+  {
+    "question": "Comment se déroule une mission ?",
+    "reponse": "En quatre temps : un diagnostic de la situation, un plan d'action priorisé construit avec le dirigeant, l'accompagnement de l'exécution avec les équipes, puis le suivi des indicateurs et les ajustements. La durée et le rythme d'intervention sont fixés au démarrage.",
+    "page": "accueil",
+    "theme": "mission"
+  },
+  {
+    "question": "Comment êtes-vous rémunérés ?",
+    "reponse": "Par des honoraires fixes, définis selon le périmètre et la durée de la mission, complétés par une part variable liée à l'atteinte d'objectifs fixés ensemble au démarrage. Le premier échange est gratuit et sans engagement.",
+    "page": "accueil",
+    "theme": "mission"
+  },
+  {
+    "question": "Pourquoi faire appel à un Operating Partner quand on a déjà une équipe de direction ?",
+    "reponse": "L'Operating Partner apporte une expérience de direction générale sans prendre de poste dans l'organigramme. Il aide à clarifier les priorités, renforce temporairement le comité de direction et accélère un projet précis : croissance, acquisition, levée de fonds, transmission.",
+    "page": "dirigeant",
+    "theme": "dirigeants"
+  },
+  {
+    "question": "Comment savoir si mon entreprise a besoin d'un Operating Partner ?",
+    "reponse": "Cinq situations reviennent souvent : une croissance difficile à maîtriser, une performance qui se dégrade, un changement stratégique à conduire, une étape importante (levée de fonds, acquisition, cession) et un dirigeant qui manque de recul pour décider seul.",
+    "page": "dirigeant",
+    "theme": "dirigeants"
+  },
+  {
+    "question": "Faut-il avoir un fonds au capital pour faire appel à vous ?",
+    "reponse": "Non. Le métier est né dans les fonds d'investissement, et le collectif accompagne aussi des PME et des ETI à actionnariat familial ou dirigeant. Intervenir avant une levée de fonds ou une cession permet de préparer l'entreprise dans de meilleures conditions.",
+    "page": "dirigeant",
+    "theme": "dirigeants"
+  },
+  {
+    "question": "Qui décide pendant la mission ?",
+    "reponse": "Le dirigeant. Les objectifs, les responsabilités et le mode d'intervention sont définis avec lui au démarrage. Selon les besoins, l'Operating Partner participe au comité de direction, anime des groupes de travail ou pilote des chantiers précis.",
+    "page": "dirigeant",
+    "theme": "mission"
+  },
+  {
+    "question": "Connaissez-vous mon secteur ?",
+    "reponse": "Les membres du collectif ont dirigé des entreprises dans des secteurs variés, de l'industrie aux services. Pour chaque mission, l'équipe associe l'expertise nécessaire et un membre qui connaît votre secteur.",
+    "page": "dirigeant",
+    "theme": "dirigeants"
+  },
+  {
+    "question": "Un Operating Partner peut-il m'aider face à la solitude du dirigeant ?",
+    "reponse": "Oui. Il offre une relation de pair à pair avec un ancien dirigeant tenu à la confidentialité, qui challenge les choix, aide à hiérarchiser les priorités et à prendre les décisions difficiles, puis à les mettre en œuvre.",
+    "page": "dirigeant",
+    "theme": "dirigeants"
+  },
+  {
+    "question": "Travaillez-vous avec mes conseils actuels ?",
+    "reponse": "Oui. L'Operating Partner travaille avec votre expert-comptable, votre avocat, votre banque ou votre banque d'affaires, chacun dans son rôle. Sur une cession ou une acquisition, le collectif intervient en complément du conseil M&A, sans commission sur la transaction.",
+    "page": "dirigeant",
+    "theme": "mission"
+  },
+  {
+    "question": "Pour qui travaillez-vous : l'investisseur ou le dirigeant ?",
+    "reponse": "Le cadre est fixé par écrit au démarrage : qui mandate la mission, à qui sont remis les travaux, quel accès à l'entreprise. L'Operating Partner travaille avec le dirigeant de la participation, sur des objectifs partagés avec l'actionnaire.",
+    "page": "investisseur",
+    "theme": "investisseurs"
+  },
+  {
+    "question": "Intervenez-vous avant l'investissement ?",
+    "reponse": "Oui, pour une revue critique du plan d'affaires ou une due diligence opérationnelle : capacité à tenir le plan, hommes clés, synergies, risques d'exécution après le closing, et premiers éléments du plan à 100 jours.",
+    "page": "investisseur",
+    "theme": "investisseurs"
+  },
+  {
+    "question": "Accompagnez-vous un family office, un club deal ou un business angel ?",
+    "reponse": "Oui. Pour un investisseur sans équipe opérationnelle, un Operating Partner suit la participation, siège au board ou au comité de surveillance pour son compte et intervient dans l'entreprise quand la situation l'exige.",
+    "page": "investisseur",
+    "theme": "investisseurs"
+  },
+  {
+    "question": "Que faites-vous quand une participation décroche du plan ?",
+    "reponse": "Un diagnostic rapide (prévisionnel de trésorerie, écarts au plan, causes), des mesures immédiates sur le cash, puis un plan de redressement négocié avec les banques et les partenaires, en procédure amiable si nécessaire. Plusieurs membres du collectif ont conduit des redressements de l'intérieur.",
+    "page": "investisseur",
+    "theme": "investisseurs"
+  },
+  {
+    "question": "Comment est fixée la part variable de la rémunération ?",
+    "reponse": "Les indicateurs sont choisis au démarrage selon l'objet de la mission : EBITDA, chiffre d'affaires, trésorerie, tenue du plan, valorisation à la sortie. Les seuils et le mode de calcul sont écrits dans la lettre de mission.",
+    "page": "investisseur",
+    "theme": "mission"
+  },
+  {
+    "question": "Comment vérifier l'expérience des Operating Partners ?",
+    "reponse": "Tous les associés du collectif sont d'anciens dirigeants, certifiés par l'Operating Partners Academy. Leurs parcours et des exemples de missions réalisées sont présentés sur le site, et chaque mission fait l'objet d'un échange préalable avec les associés mobilisés.",
+    "page": "investisseur",
+    "theme": "metier"
+  }
+]

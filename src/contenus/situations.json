@@ -1,0 +1,241 @@
+{
+  "dirigeant": [
+    {
+      "id": "strategie",
+      "nom": "Stratégie",
+      "suite": "& Modèle économique",
+      "icone": "strategie",
+      "page": null,
+      "points": [
+        "Repositionnement",
+        "Arbitrages de portefeuille",
+        "Clarification de la proposition de valeur",
+        "Amélioration du modèle économique"
+      ]
+    },
+    {
+      "id": "croissance",
+      "nom": "Croissance",
+      "suite": "& Scalabilité",
+      "icone": "croissance",
+      "page": "croissance-entreprise.html",
+      "points": [
+        "Passage à l'échelle",
+        "Structuration de l'organisation",
+        "Professionnalisation des processus",
+        "Préparation à des paliers de croissance"
+      ]
+    },
+    {
+      "id": "finance",
+      "nom": "Finance",
+      "suite": "& Pilotage",
+      "icone": "finance",
+      "page": null,
+      "points": [
+        "Mise sous contrôle",
+        "Indicateurs",
+        "Pilotage de marge, cash et rentabilité",
+        "Structuration de la fonction finance"
+      ]
+    },
+    {
+      "id": "international",
+      "nom": "International",
+      "suite": "& Partenariat",
+      "icone": "international",
+      "page": null,
+      "points": [
+        "Développement export",
+        "Structuration de relais commerciaux",
+        "Recherche de partenaires",
+        "Sécurisation des déploiements"
+      ]
+    },
+    {
+      "id": "transmission",
+      "nom": "Transmission",
+      "suite": "& Cession",
+      "icone": "transmission",
+      "page": "cession-transmission-entreprise.html",
+      "points": [
+        "Préparation à la vente",
+        "Transition de gouvernance",
+        "Continuité de l'entreprise",
+        "Sécurisation de la trajectoire"
+      ]
+    },
+    {
+      "id": "resilience",
+      "nom": "Résilience",
+      "suite": "& Retournement",
+      "icone": "resilience",
+      "page": "retournement-entreprise.html",
+      "points": [
+        "Difficultés de trésorerie",
+        "Redressement",
+        "Réorganisation",
+        "Préservation de valeur",
+        "Sortie de crise"
+      ]
+    },
+    {
+      "id": "innovation",
+      "nom": "Innovation",
+      "suite": "& Digitalisation",
+      "icone": "innovation",
+      "page": null,
+      "points": [
+        "Industrialisation de l'innovation",
+        "Mise sur le marché",
+        "Structuration produit",
+        "Transformation numérique au service du business"
+      ]
+    },
+    {
+      "id": "leadership",
+      "nom": "Leadership",
+      "suite": "& Organisation",
+      "icone": "leadership",
+      "page": null,
+      "points": [
+        "Refonte du comité de direction",
+        "Clarification des responsabilités",
+        "Dynamique managériale",
+        "Remobilisation des équipes"
+      ]
+    },
+    {
+      "id": "gouvernance",
+      "nom": "Gouvernance",
+      "suite": "& Actionnariat",
+      "icone": "gouvernance",
+      "page": null,
+      "points": [
+        "Tensions entre associés",
+        "Clarification des rôles",
+        "Décisions stratégiques bloquées",
+        "Gouvernance à rendre opérante"
+      ]
+    }
+  ],
+  "investisseur": [
+    {
+      "id": "these",
+      "nom": "Thèse",
+      "suite": "& Business model",
+      "icone": "strategie",
+      "page": null,
+      "points": [
+        "Analyse du business model et de ses leviers",
+        "Revue critique du plan d'affaires",
+        "Avis d'un ancien dirigeant sur l'équipe en place",
+        "Identification des leviers de création de valeur"
+      ]
+    },
+    {
+      "id": "due-diligence",
+      "nom": "Due diligence",
+      "suite": "& Opérations",
+      "icone": "loupe",
+      "page": null,
+      "points": [
+        "Capacité opérationnelle et tenue du plan",
+        "Hommes clés et risques de départ",
+        "Synergies réelles, coût et délai de mise en œuvre",
+        "Risques d'exécution après le closing"
+      ]
+    },
+    {
+      "id": "closing",
+      "nom": "Closing",
+      "suite": "& 100 premiers jours",
+      "icone": "horloge",
+      "page": null,
+      "points": [
+        "Plan à 100 jours",
+        "Transition de gouvernance",
+        "Mise en place du reporting",
+        "Premières décisions et premiers résultats"
+      ]
+    },
+    {
+      "id": "gouvernance",
+      "nom": "Gouvernance",
+      "suite": "& Management",
+      "icone": "gouvernance",
+      "page": null,
+      "points": [
+        "Évaluation et renforcement de l'équipe dirigeante",
+        "Relation entre l'actionnaire et le dirigeant",
+        "Siège au board pour un family office, un club deal ou un business angel",
+        "Remplacement ou relais d'un dirigeant"
+      ]
+    },
+    {
+      "id": "pilotage",
+      "nom": "Pilotage",
+      "suite": "& Reporting",
+      "icone": "finance",
+      "page": null,
+      "points": [
+        "Indicateurs fiables et partagés",
+        "Mise sous contrôle du cash et des marges",
+        "Structuration de la fonction finance",
+        "Préparation des comités et des conseils"
+      ]
+    },
+    {
+      "id": "croissance",
+      "nom": "Croissance",
+      "suite": "& Création de valeur",
+      "icone": "croissance",
+      "page": null,
+      "points": [
+        "Exécution du plan de création de valeur",
+        "Accélération commerciale",
+        "Développement international",
+        "Nouvelles offres et nouveaux marchés"
+      ]
+    },
+    {
+      "id": "buy-and-build",
+      "nom": "Buy-and-build",
+      "suite": "& Intégration",
+      "icone": "liens",
+      "page": null,
+      "points": [
+        "Stratégie de croissance externe",
+        "Recherche et revue de cibles",
+        "Intégration post-acquisition",
+        "Harmonisation des organisations et des systèmes"
+      ]
+    },
+    {
+      "id": "tension",
+      "nom": "Tension",
+      "suite": "& Retournement",
+      "icone": "resilience",
+      "page": null,
+      "points": [
+        "Participation qui décroche du plan",
+        "Tension de trésorerie et covenants",
+        "Plan de redressement et négociation avec les banques",
+        "Procédure amiable ou collective"
+      ]
+    },
+    {
+      "id": "sortie",
+      "nom": "Sortie",
+      "suite": "& Cession",
+      "icone": "sortie",
+      "page": null,
+      "points": [
+        "Préparation de la sortie",
+        "Revue opérationnelle avant la mise en vente",
+        "Sécurisation du prix et des garanties",
+        "Transition avec le repreneur"
+      ]
+    }
+  ]
+}

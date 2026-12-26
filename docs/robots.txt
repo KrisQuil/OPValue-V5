@@ -1,0 +1,3 @@
+# Préproduction : chaque page porte une balise noindex.
+User-agent: *
+Allow: /

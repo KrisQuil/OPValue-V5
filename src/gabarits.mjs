@@ -1,0 +1,201 @@
+// Gabarits HTML du site. Les textes viennent de src/contenus.
+const NB = '\u00a0';
+const t = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;').replace(/'/g, '’')
+  .replace(/ ([?:;!»%€])/g, NB + '$1').replace(/« /g, '«' + NB).replace(/(\d) (M€|M\$)/g, '$1' + NB + '$2');
+const duo = ([a, b]) => `<span class="fin">${t(a)}</span> <span class="gras">${t(b)}</span>`;
+
+export function gabarits(c, html) {
+  const S = c.site;
+  const v = encodeURIComponent(S.version);
+  const ico = (n, k = 22) => {
+    if (!c.icones[n]) throw new Error('Icône inconnue : ' + n);
+    return `<svg viewBox="0 0 24 24" width="${k}" height="${k}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${c.icones[n]}"/></svg>`;
+  };
+  const fleche = '<span class="fleche" aria-hidden="true">→</span>';
+  const logo = '<span class="fin">OP</span><span class="gras">Value</span><span class="gras plus">+</span>';
+  const h2 = (d, id = '') => `<h2${id ? ` id="${id}"` : ''}>${duo(d)}</h2>`;
+  const puces = (l) => `<ul class="puces">${l.map((x) => `<li>${t(x)}</li>`).join('')}</ul>`;
+
+  // ---------- Menu ----------
+  const mega = (m, i) => `
+        <li class="entree">
+          <button type="button" class="nav-lien" aria-expanded="false" aria-controls="mega-${i}">${t(m.nom)}<svg class="chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega-${i}"><div class="mega-grille">
+            <div class="phares">${m.phares.map((p) => `<a class="phare" href="${p.lien}"><span class="pastille">${ico(p.icone)}</span><span><strong>${t(p.titre)}</strong><span>${t(p.texte)}</span></span></a>`).join('')}</div>
+            <div class="colonnes">${m.colonnes.map((k) => `<div><p class="mega-titre">${t(k.titre)}</p><ul>${k.liens.map(([n, l]) => `<li><a href="${l}">${t(n)}<span aria-hidden="true">›</span></a></li>`).join('')}</ul></div>`).join('')}</div>
+            ${m.carte ? `<div class="mega-carte"><p class="mega-carte-titre">${duo(m.carte.titre)}</p><p>${t(m.carte.texte)}</p><a class="bouton" href="${m.carte.lien}">${t(m.carte.bouton)} ${fleche}</a></div>` : ''}
+          </div></div>
+        </li>`;
+  const mobile = S.menu.map((m) => m.lien
+    ? `<li><a class="mob-direct" href="${m.lien}">${t(m.nom)}</a></li>`
+    : `<li><details name="mob"><summary>${t(m.nom)}</summary><ul>${[...m.phares.map((p) => [p.titre, p.lien]), ...m.colonnes.flatMap((k) => k.liens)].map(([n, l]) => `<li><a href="${l}">${t(n)}</a></li>`).join('')}</ul></details></li>`).join('');
+  const entete = `
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete">
+  <div class="entete-in">
+    <a class="logo" href="./" aria-label="OPValue+, accueil">${logo}</a>
+    <nav class="nav" aria-label="Navigation principale"><ul>${S.menu.map((m, i) => m.lien ? `<li class="entree"><a class="nav-lien" href="${m.lien}">${t(m.nom)}</a></li>` : mega(m, i)).join('')}</ul></nav>
+    <a class="bouton bouton-entete" href="contact.html">Prendre contact</a>
+    <details class="mobile"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Navigation mobile"><ul>${mobile}<li><a class="bouton" href="contact.html">Prendre contact</a></li></ul></nav></details>
+  </div>
+</header>`;
+  const pied = `
+<footer class="pied"><div class="large">
+  <div class="pied-haut"><a class="logo" href="./" aria-label="OPValue+, accueil">${logo}</a>
+  <nav aria-label="Pied de page"><ul>${[['Dirigeant', 'dirigeant.html'], ['Investisseur', 'investisseur.html'], ['Operating Partner', 'operating-partner.html'], ['Notre démarche', 'offre.html'], ["L'équipe", 'equipe.html'], ['Secteurs et expertises', 'secteurs.html'], ['Exemples de missions', 'references.html'], ['Questions fréquentes', 'questions-frequentes.html'], ['Contact', 'contact.html']].map(([n, l]) => `<li><a href="${l}">${t(n)}</a></li>`).join('')}</ul></nav></div>
+  <p class="pied-bas"><span>© 2026 OPValue+</span><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Politique de confidentialité</a>${S.preprod ? `<span>Préproduction ${S.version} du ${S.date}</span>` : ''}</p>
+</div></footer>`;
+
+  // ---------- Page ----------
+  const page = ({ fichier, titre, description, corps, classe = '', fil = null }) => {
+    const adresse = S.url + (fichier === 'index.html' ? '' : fichier);
+    const donnees = [{ '@context': 'https://schema.org', '@type': 'Organization', name: 'OPValue+', url: S.url, logo: S.url + 'images/apple-touch-icon.png', description: "Collectif d'anciens dirigeants, Operating Partners auprès des dirigeants et des investisseurs de PME et d'ETI.", areaServed: 'FR' }];
+    if (fil) donnees.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Accueil', S.url], ...fil.map(([n, l]) => [n, S.url + l])].map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
+    return `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${t(titre)}</title>
+<meta name="description" content="${t(description)}">
+${S.preprod ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="canonical" href="${adresse}">`}
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="OPValue+">
+<meta property="og:title" content="${t(titre)}"><meta property="og:description" content="${t(description)}">
+<meta property="og:url" content="${adresse}"><meta property="og:image" content="${S.url}images/og-image.jpg">
+<link rel="icon" href="images/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="polices/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=${v}">
+<script>(function(d){d.classList.add('js');try{var r=sessionStorage.getItem('opv-rideau');if(r){sessionStorage.removeItem('opv-rideau');d.classList.add('arrivee','arrivee-'+(r==='inv'?'inv':'dg'))}}catch(e){}})(document.documentElement)</script>
+<script src="js/site.js?v=${v}" defer></script>
+<script type="application/ld+json">${JSON.stringify(donnees)}</script>
+</head>
+<body class="${classe}">
+${entete}
+<main id="contenu">
+${corps}
+</main>
+${pied}
+</body>
+</html>
+`;
+  };
+  const filAriane = (fil) => `<nav class="fil" aria-label="Fil d’Ariane"><ol><li><a href="./">Accueil</a></li>${fil.map(([n, l], i) => i === fil.length - 1 ? `<li aria-current="page">${t(n)}</li>` : `<li><a href="${l}">${t(n)}</a></li>`).join('')}</ol></nav>`;
+  const tetePage = (fil, h1, intro) => `<section class="tete"><div class="large">${filAriane(fil)}<h1>${duo(h1)}</h1>${intro ? `<p class="chapo">${t(intro)}</p>` : ''}</div></section>`;
+
+  // ---------- Blocs ----------
+  const roue = (liste, titre, base) => {
+    const pas = 360 / liste.length;
+    const pt = (deg, r) => { const a = deg * Math.PI / 180; return (50 + r * Math.sin(a)).toFixed(2) + ' ' + (50 - r * Math.cos(a)).toFixed(2); };
+    return `<section class="bloc gris" id="situations"><div class="large">
+  ${h2(titre)}
+  <div class="roue-grille" data-roue>
+    <div class="roue" aria-hidden="true">
+      <img src="images/rose-des-vents.webp" alt="" width="860" height="860" loading="lazy">
+      <svg class="anneau" viewBox="0 0 100 100"><circle cx="50" cy="50" r="33"/>${liste.map((s, i) => `<path d="M ${pt(i * pas - pas / 2 + 3, 46)} A 46 46 0 0 1 ${pt(i * pas + pas / 2 - 3, 46)}"/>`).join('')}</svg>
+      <div class="aiguille"><span></span></div>
+      <div class="moyeu"><p><span class="fin" data-a>${t(liste[0].nom)}</span><br><span class="gras" data-b>${t(liste[0].suite)}</span></p></div>
+      ${liste.map((s) => `<a class="roue-ico" href="#${s.id}" tabindex="-1">${ico(s.icone, 26)}</a>`).join('')}
+    </div>
+    <div class="roue-textes">
+      <div class="onglets" role="group" aria-label="Les ${liste.length} situations">${liste.map((s) => `<a class="onglet" href="#${s.id}">${ico(s.icone, 20)}<span>${t(s.nom)}</span></a>`).join('')}</div>
+      <div class="panneaux">${liste.map((s) => `
+        <article class="panneau" id="${s.id}" data-a="${t(s.nom)}" data-b="${t(s.suite)}">
+          <h3>${duo([s.nom, s.suite])}</h3>
+          ${puces(s.points)}
+          <p class="actions">${s.page ? `<a class="bouton sombre" href="${s.page}">Voir cette situation ${fleche}</a>` : base ? `<a class="bouton sombre" href="${base}#${s.id}">Voir cette situation ${fleche}</a>` : ''}<a class="lien" href="contact.html">En parler avec un associé ${fleche}</a></p>
+        </article>`).join('')}
+      </div>
+    </div>
+  </div>
+</div></section>`;
+  };
+
+  const voie = (liste, tension) => `<ol class="voie${tension ? ' tension' : ''}" style="--n:${liste.length}">${liste.map((e) => `<li><a class="etape${e.tension ? ' en-tension' : ''}" href="#${e.id}"><span class="point">${ico(e.icone, 20)}</span><span>${t(e.nom)}</span></a></li>`).join('')}</ol>`;
+  const parcours = (p, titre) => {
+    const tous = [...p.etapes, ...p.tensions.map((e) => ({ ...e, tension: true }))];
+    return `<section class="bloc" id="parcours"><div class="large" data-parcours>
+  ${h2(titre)}
+  ${voie(p.etapes, false)}
+  ${p.tensions.length ? `<p class="tension-texte"><strong>Périodes de tension.</strong> Elles peuvent survenir à chaque étape. Plus elles sont traitées tôt, plus les solutions amiables restent ouvertes.</p>${voie(p.tensions, true)}` : ''}
+  <div class="details">${tous.map((e) => `
+    <article class="detail${e.tension ? ' en-tension' : ''}" id="${e.id}">
+      <div><h3>${t(e.titre)}</h3>${e.precision ? `<p class="precision">${t(e.precision)}</p>` : e.titre !== e.nom ? `<p class="precision">${t(e.nom)}</p>` : ''}<p>${t(e.texte)}</p></div>
+      <div>${puces(e.actions)}${e.exemple ? `<p class="exemple"><strong>Exemple${NB}:</strong> ${t(e.exemple)}</p>` : ''}</div>
+    </article>`).join('')}
+  </div>
+</div></section>`;
+  };
+
+  const questions = (l) => `<div class="faq">${l.map((q) => `<details><summary><h3>${t(q.question)}</h3><span class="signe" aria-hidden="true"></span></summary><p>${t(q.reponse)}</p></details>`).join('')}</div>`;
+  const faq = (cle, titre) => `<section class="bloc" id="questions"><div class="moyen"><div class="titre-lien">${h2(titre)}<a class="lien" href="questions-frequentes.html">Toutes les questions fréquentes ${fleche}</a></div>${questions(c.faq.filter((q) => q.page === cle))}</div></section>`;
+  const contact = `<section class="bloc nuit appel" id="contact"><div class="moyen">${h2(['Prendre contact avec', 'un Operating Partner'])}<p>Un associé lit chaque demande et compose l’équipe adaptée à votre situation. Le premier échange est gratuit et sans engagement.</p><a class="bouton" href="contact.html">Prendre contact</a></div></section>`;
+
+  const pages = {};
+  const ajouter = (o) => { pages[o.fichier] = page(o); };
+
+  // ---------- Accueil ----------
+  const porte = (cle, href, public_, nom, texte) => `<a class="porte porte-${cle}" href="${href}" data-porte="${cle}"><span class="halo" aria-hidden="true"></span><span class="coeur"><span class="porte-titre">${duo(['Vous êtes', nom])}</span><span class="porte-public">${t(public_)}</span><span class="porte-texte">${t(texte)}</span><span class="porte-lien">Voir votre parcours ${fleche}</span></span></a>`;
+  ajouter({
+    fichier: 'index.html', classe: 'accueil',
+    titre: "OPValue+ | Operating Partners pour dirigeants et investisseurs de PME et ETI",
+    description: "Un collectif d'anciens dirigeants, Operating Partners, aux côtés des dirigeants et des investisseurs de PME et d'ETI : croissance, acquisition, retournement, cession.",
+    corps: `<section class="hero"><div class="hero-photo" aria-hidden="true"><img src="images/hero.webp" alt="" width="666" height="483" fetchpriority="high"></div>
+<div class="large">
+  <h1 class="ligne">Operating Partners pour dirigeants et investisseurs de PME et ETI</h1>
+  <p class="question">${duo(['Où en est', 'votre entreprise ?'])}</p>
+  <p class="chapo">${t("Croissance à structurer, investisseur au capital, acquisition, période de tension, cession ou transmission : d'anciens dirigeants travaillent avec vous dans l'entreprise, à chaque étape, et s'engagent sur les résultats.")}</p>
+  <div class="portes">
+    ${porte('dg', 'dirigeant.html', "PME ou ETI", 'dirigeant', "Créer, financer, croître, acquérir, céder ou transmettre, et tenir la barre dans les périodes de tension.")}
+    ${porte('inv', 'investisseur.html', 'Fonds, family office, club deal, business angel', 'investisseur', "Pré-acquisition, investissement, accélération, périodes de tension, sortie : les étapes clés de la vie d'une participation.")}
+  </div>
+</div></section>
+${roue(c.situations.dirigeant, ['Dans quelle situation', 'êtes-vous ?'], 'dirigeant.html')}
+<section class="bloc" id="intervention"><div class="large"><div class="titre-lien">${h2(['Comment intervient', 'un Operating Partner'])}<a class="lien" href="offre.html">Découvrir notre démarche ${fleche}</a></div>
+  <div class="cartes quatre">${c.intervention.map((x) => `<article class="carte bord"><span class="pastille">${ico(x.icone)}</span><h3>${t(x.titre)}</h3><p>${t(x.texte)}</p></article>`).join('')}</div></div></section>
+<section class="bloc gris" id="exemples"><div class="large"><div class="titre-lien">${h2(['Exemples de missions', 'réalisées'])}<a class="lien" href="references.html">Voir tous les exemples ${fleche}</a></div>
+  <div class="cartes trois">${c.exemples.map((x) => `<article class="carte"><p class="chiffre">${t(x.chiffre)}</p><h3>${t(x.mesure)}</h3><p>${t(x.contexte)}</p><p class="secteur">${t(x.secteur)}</p></article>`).join('')}</div></div></section>
+<section class="bloc" id="equipe"><div class="large"><div class="titre-lien">${h2(["L'équipe", "d'Operating Partners"])}<a class="lien" href="equipe.html">Voir l’équipe ${fleche}</a></div>
+  <p class="chapo sombre">${t("Vous avez un seul interlocuteur : un Operating Partner référent, qui conduit la mission avec vous. Le collectif s'organise autour de lui. Tous les associés sont d'anciens dirigeants, certifiés par l'Operating Partners Academy.")}</p>
+  <ul class="membres">${c.equipe.map((m) => `<li><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><div><h3>${t(m.nom)}</h3><p>${t(m.expertises)}</p><p class="secteur">${t(m.secteurs)}</p></div></li>`).join('')}</ul></div></section>
+${faq('accueil', ['Questions fréquentes', "sur l'Operating Partner"]).replace('class="bloc"', 'class="bloc gris"')}
+${contact}`,
+  });
+
+  // ---------- Dirigeant et Investisseur ----------
+  const entree = (cle, fichier, nom, h1, intro, tParcours, tSit, tFaq, titre, description) => ajouter({
+    fichier, titre, description, classe: 'entree-' + cle, fil: [[nom, fichier]],
+    corps: tetePage([[nom, fichier]], h1, intro) + parcours(c.parcours[cle], tParcours) + roue(c.situations[cle], tSit, null) + faq(cle, tFaq) + contact,
+  });
+  entree('dirigeant', 'dirigeant.html', 'Dirigeant', ['Un Operating Partner aux côtés', "du dirigeant de PME et d'ETI"],
+    "Un ancien dirigeant travaille avec vous dans l'entreprise, de la création à la cession et dans les périodes de tension. Il est votre interlocuteur unique ; le collectif mobilise autour de lui les expertises utiles et la connaissance de votre secteur.",
+    ['De la création à la cession,', 'y compris dans les périodes de tension'], ['Les situations', 'que nous traitons'], ['Questions fréquentes', 'des dirigeants'],
+    "Operating Partner pour dirigeant de PME et d'ETI | OPValue+", "Croissance, financement, acquisition, tension de trésorerie, cession : ce qu'un Operating Partner fait aux côtés du dirigeant à chaque étape de l'entreprise.");
+  entree('investisseur', 'investisseur.html', 'Investisseur', ['Un Operating Partner', 'pour vos participations'],
+    "Fonds d'investissement, family offices, club deals et business angels : un ancien dirigeant travaille avec le management de la participation, de la pré-acquisition à la sortie, sur des objectifs partagés avec l'actionnaire.",
+    ['Sécuriser les étapes clés', "de la vie d'une participation"], ['Les situations', 'de vos participations'], ['Questions fréquentes', 'des investisseurs'],
+    'Operating Partner pour fonds, family office et business angel | OPValue+', "Due diligence opérationnelle, 100 premiers jours, pilotage, retournement, sortie : un Operating Partner auprès de vos participations.");
+
+  // ---------- Questions fréquentes ----------
+  const themes = [['metier', ['Le métier', "d'Operating Partner"]], ['dirigeants', ['Questions', 'des dirigeants']], ['investisseurs', ['Questions', 'des investisseurs']], ['mission', ['Mission', 'et rémunération']]];
+  ajouter({
+    fichier: 'questions-frequentes.html', fil: [['Questions fréquentes', 'questions-frequentes.html']],
+    titre: "Questions fréquentes sur l'Operating Partner | OPValue+", description: "Rôle, différences avec un consultant ou un manager de transition, déroulement d'une mission, rémunération : les réponses des Operating Partners d'OPValue+.",
+    corps: tetePage([['Questions fréquentes', 'questions-frequentes.html']], ['Questions fréquentes', "sur l'Operating Partner"], "Le métier, le déroulement d'une mission, la rémunération, et les questions propres aux dirigeants et aux investisseurs.")
+      + `<div class="bloc"><div class="moyen themes">${themes.map(([k, titre]) => `<section id="${k}">${h2(titre)}${questions(c.faq.filter((q) => q.theme === k))}</section>`).join('')}</div></div>` + contact,
+  });
+
+  // ---------- Pages en préparation ----------
+  for (const p of c['pages-a-venir']) {
+    const fil = [...(p.parent ? [['Dirigeant', p.parent]] : []), [p.court, p.fichier]];
+    ajouter({ fichier: p.fichier, fil, titre: `${p.h1.join(' ')} | OPValue+`, description: `${p.h1.join(' ')}.`,
+      corps: tetePage(fil, p.h1, '') + `<section class="bloc"><div class="moyen preparation"><p>Page en préparation. Sections prévues${NB}:</p><ol>${p.h2.map((x) => `<li>${t(x)}</li>`).join('')}</ol></div></section>` });
+  }
+  // ---------- Pages légales (textes de la V4) ----------
+  for (const [f, n] of [['mentions-legales', 'Mentions légales'], ['politique-confidentialite', 'Politique de confidentialité']]) {
+    ajouter({ fichier: f + '.html', fil: [[n, f + '.html']], titre: `${n} | OPValue+`, description: `${n} du site OPValue+.`,
+      corps: tetePage([[n, f + '.html']], n === 'Mentions légales' ? ['Mentions', 'légales'] : ['Politique de', 'confidentialité'], '') + `<section class="bloc"><div class="moyen legal">${S.preprod ? '<p class="note">Texte repris de la V4, à mettre à jour avant la mise en ligne.</p>' : ''}${html(f)}</div></section>` });
+  }
+  // ---------- Ancienne adresse ----------
+  pages['vos-situations.html'] = '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Vos situations | OPValue+</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=dirigeant.html"></head><body><p><a href="dirigeant.html">Vos situations</a></p></body></html>\n';
+  return pages;
+}
