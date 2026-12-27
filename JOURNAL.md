@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 5.0.0-preprod.4 (27/12/2026)
+- Rose des vents : nord orienté à 30° au lieu de 40°, avec le repère et les pictogrammes alignés
+- Rose des vents : disque central légèrement transparent, traversé par les branches de la rose
+- Parcours dirigeant, étape « Repartir » : exemple remplacé par une mission allant du plan de continuation à la cession
+- Parcours dirigeant, étape « Rebondir » : exemple de la start-up medtech et du mandat ad hoc
+
 ## 5.0.0-preprod.3 (27/12/2026)
 - Logo officiel, tiré du fichier « Logo OPV+ fond bleu » en 2000 × 600, dans l'en-tête et le pied de page (version marine sur fond clair, blanche sur fond sombre)
 - Parcours : la ligne se trace à l'arrivée, puis se colore jusqu'à l'étape choisie

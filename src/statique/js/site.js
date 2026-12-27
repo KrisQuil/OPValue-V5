@@ -54,7 +54,7 @@
   tous('[data-roue]').forEach(function (z) {
     var ongletz = tous('.onglet', z), icos = tous('.roue-ico', z), panneaux = tous('.panneau', z), arcs = tous('.anneau path', z);
     var anneau = z.querySelector('.anneau'), a = z.querySelector('.moyeu [data-a]'), b = z.querySelector('.moyeu [data-b]');
-    var n = panneaux.length, pas = 360 / n, rot = 40, actif = 0;
+    var n = panneaux.length, pas = 360 / n, rot = 30, actif = 0;
     var dessiner = function () {
       anneau.style.transform = 'rotate(' + rot + 'deg)';
       icos.forEach(function (i, k) { var g = k * pas + rot; i.style.transform = 'rotate(' + g + 'deg) translateY(calc(var(--taille) * -.4)) rotate(' + (-g) + 'deg) scale(' + (k === actif ? 1.12 : 1) + ')'; i.classList.toggle('actif', k === actif); });
@@ -64,7 +64,7 @@
       nommer(actif);
     };
     var nommer = function (k) { a.textContent = panneaux[k].dataset.a; b.textContent = panneaux[k].dataset.b; };
-    var choisir = function (k) { var d = 40 - k * pas - rot; rot += ((d % 360) + 540) % 360 - 180; actif = k; dessiner(); };
+    var choisir = function (k) { var d = 30 - k * pas - rot; rot += ((d % 360) + 540) % 360 - 180; actif = k; dessiner(); };
     [ongletz, icos].forEach(function (l) { l.forEach(function (o, k) { o.addEventListener('click', function (e) { e.preventDefault(); choisir(k); }); }); });
     icos.forEach(function (o, k) { o.addEventListener('pointerenter', function () { nommer(k); }); o.addEventListener('pointerleave', function () { nommer(actif); }); });
     var ancre = function () { var k = panneaux.findIndex(function (p) { return '#' + p.id === window.location.hash; }); if (k >= 0) { choisir(k); z.scrollIntoView({ block: 'center' }); } };
