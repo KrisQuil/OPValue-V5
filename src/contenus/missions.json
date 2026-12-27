@@ -1,280 +1,692 @@
 {
-  "secteurs": {
-    "agro": "Agroalimentaire & CHR",
-    "commerce": "Commerce & Distribution",
-    "finance": "Finance & Investissement",
-    "industrie": "Industrie & Ingénierie",
-    "sante": "Santé & Sciences de la vie",
-    "services": "Services & Conseil",
-    "tech": "Tech & IA"
+ "secteurs": {
+  "agro": "Agroalimentaire & CHR",
+  "commerce": "Commerce & Distribution",
+  "finance": "Finance & Investissement",
+  "industrie": "Industrie & Ingénierie",
+  "sante": "Santé & Sciences de la vie",
+  "services": "Services & Conseil",
+  "tech": "Tech & IA"
+ },
+ "situations": {
+  "str": "Stratégie & Modèle économique",
+  "cro": "Croissance & Scalabilité",
+  "fin": "Finance & Pilotage",
+  "int": "International & Partenariat",
+  "tra": "Transmission & Cession",
+  "res": "Résilience & Retournement",
+  "inn": "Innovation & Digitalisation",
+  "lea": "Leadership & Organisation",
+  "gou": "Gouvernance & Actionnariat"
+ },
+ "missions": [
+  {
+   "membre": "nb",
+   "situation": "res",
+   "secteur": "industrie",
+   "contexte": "ETI industrielle détenue par un fonds",
+   "depart": "Trésorerie tendue, ventes en baisse et crise mondiale de la supply chain.",
+   "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %.",
+   "adresse": "redressement-eti-industrielle-fonds",
+   "titre": [
+    "Redressement d'une ETI industrielle",
+    "détenue par un fonds"
+   ],
+   "situation_complete": "Trésorerie tendue, opérations inefficaces, ventes en baisse et organisation à restructurer, dans une crise mondiale de la supply chain. L'actionnaire, un fonds de private equity, attend une amélioration rapide.",
+   "actions": [
+    "Plan de transformation à 3 ans centré sur le cash, les processus, les compétences clés et l'organisation commerciale",
+    "Pilotage mensuel des indicateurs et du cash, avec une communication régulière aux équipes",
+    "Remplacement de plusieurs managers clés et refonte du processus de vente, avec une sélection des appels d'offres",
+    "Mesures d'urgence sur la supply chain : hausse tarifaire, sécurisation des fournisseurs, prévisions jusqu'à 18 mois",
+    "Passage d'une logique de produit à une offre de solutions"
+   ],
+   "resultat_complet": "Cash-flow opérationnel redevenu positif en moins de 6 mois. Prises de commandes en hausse de plus de 70 %, avec des usines remplies pour la suite."
   },
-  "situations": {
-    "str": "Stratégie & Modèle économique",
-    "cro": "Croissance & Scalabilité",
-    "fin": "Finance & Pilotage",
-    "int": "International & Partenariat",
-    "tra": "Transmission & Cession",
-    "res": "Résilience & Retournement",
-    "inn": "Innovation & Digitalisation",
-    "lea": "Leadership & Organisation",
-    "gou": "Gouvernance & Actionnariat"
+  {
+   "membre": "cq",
+   "situation": "res",
+   "secteur": "services",
+   "contexte": "PME de conseil en organisation et informatique",
+   "depart": "Organisation déstructurée, ventes en perte de vitesse, rentabilité négative.",
+   "resultat": "En 24 mois, chiffre d'affaires de 21 à 25 M€ et résultat de –0,4 à +1 M€.",
+   "adresse": "redressement-pme-conseil",
+   "titre": [
+    "Redressement d'une PME",
+    "de conseil et d'informatique"
+   ],
+   "situation_complete": "Organisation déstructurée, dynamique commerciale en perte de vitesse et rentabilité négative.",
+   "actions": [
+    "Organisation revue avec le dirigeant et pilotage adapté",
+    "Relance de la dynamique commerciale",
+    "Travail sur la cohésion du comité de direction"
+   ],
+   "resultat_complet": "En 24 mois, chiffre d'affaires de 21 à 25 M€ et résultat de –0,4 à +1 M€."
   },
-  "missions": [
-    {
-      "membre": "nb",
-      "situation": "res",
-      "secteur": "industrie",
-      "contexte": "ETI industrielle détenue par un fonds",
-      "depart": "Trésorerie tendue, ventes en baisse et crise mondiale de la supply chain.",
-      "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %."
-    },
-    {
-      "membre": "cq",
-      "situation": "res",
-      "secteur": "services",
-      "contexte": "PME de conseil en organisation et informatique",
-      "depart": "Organisation déstructurée, ventes en perte de vitesse, rentabilité négative.",
-      "resultat": "En 24 mois, chiffre d'affaires de 21 à 25 M€ et résultat de –0,4 à +1 M€."
-    },
-    {
-      "membre": "ol",
-      "situation": "cro",
-      "secteur": "industrie",
-      "contexte": "PME d'innovation industrielle",
-      "depart": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec.",
-      "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€."
-    },
-    {
-      "membre": "cq",
-      "situation": "tra",
-      "secteur": "tech",
-      "contexte": "PME de logiciels",
-      "depart": "Marché de niche, peu d'acquéreurs, société non préparée à la vente.",
-      "resultat": "Entreprise cédée en 9 mois, à un prix réaliste."
-    },
-    {
-      "membre": "fg",
-      "situation": "str",
-      "secteur": "agro",
-      "contexte": "Grand groupe de restauration collective",
-      "depart": "Modèle économique daté, prix décalés par rapport à la valeur, contrats à renégocier en masse.",
-      "resultat": "70 M€ de contrats renégociés en 9 mois, retour à la rentabilité en 30 mois."
-    },
-    {
-      "membre": "bdp",
-      "situation": "fin",
-      "secteur": "sante",
-      "contexte": "Medtech France–États-Unis",
-      "depart": "Besoin de capitaux importants pour accélérer le développement.",
-      "resultat": "50 M$ levés du seed à la série B."
-    },
-    {
-      "membre": "fp",
-      "situation": "str",
-      "secteur": "commerce",
-      "contexte": "Start-up e-commerce",
-      "depart": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires, deux mois après une levée de fonds.",
-      "resultat": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte."
-    },
-    {
-      "membre": "nb",
-      "situation": "lea",
-      "secteur": "industrie",
-      "contexte": "Activités françaises d’un groupe industriel international",
-      "depart": "Technologies vieillissantes, marges sous pression, climat social sensible.",
-      "resultat": "Chiffre d'affaires de 186 à 232 M€, EBIT de 25 à 42 M€."
-    },
-    {
-      "membre": "cq",
-      "situation": "gou",
-      "secteur": "commerce",
-      "contexte": "PME de négoce de matériel",
-      "depart": "Un président détenteur de 20 % du capital veut racheter la société, sans trésorerie suffisante.",
-      "resultat": "95 % du capital racheté, à un prix inférieur de 50 % à la demande initiale, avec un crédit vendeur."
-    },
-    {
-      "membre": "cq",
-      "situation": "res",
-      "secteur": "agro",
-      "contexte": "TPE de restauration en sauvegarde",
-      "depart": "Activité en grave difficulté financière, dettes accumulées.",
-      "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds et 100 % des dettes apurées."
-    },
-    {
-      "membre": "bdp",
-      "situation": "res",
-      "secteur": "sante",
-      "contexte": "Start-up medtech proche du dépôt de bilan",
-      "depart": "Technologie en difficulté commerciale, dette accumulée.",
-      "resultat": "Deux mandats ad hoc réussis et entrée au capital d'un industriel de dimension mondiale."
-    },
-    {
-      "membre": "fp",
-      "situation": "cro",
-      "secteur": "commerce",
-      "contexte": "PME de distribution spécialisée",
-      "depart": "Ventes stagnantes et organisation dépassée après un rachat.",
-      "resultat": "Chiffre d'affaires en hausse de 30 % en 24 mois."
-    },
-    {
-      "membre": "nb",
-      "situation": "fin",
-      "secteur": "finance",
-      "contexte": "Société d'investissement",
-      "depart": "Stratégie de buy-and-build à lancer sur des PME industrielles et de services.",
-      "resultat": "Première acquisition réalisée en moins d'un an et cibles qualifiées pour la suite."
-    },
-    {
-      "membre": "bdp",
-      "situation": "int",
-      "secteur": "sante",
-      "contexte": "Scale-up medtech",
-      "depart": "Produit de diagnostic à lancer aux États-Unis, sans équipe ni présence locale.",
-      "resultat": "Lancement commercial, enregistrement FDA et code de remboursement obtenus."
-    },
-    {
-      "membre": "fg",
-      "situation": "res",
-      "secteur": "agro",
-      "contexte": "Direction régionale d'un groupe",
-      "depart": "Activité non rentable, opérations désorganisées, équipes de terrain démobilisées.",
-      "resultat": "Retour à la rentabilité en 18 mois."
-    },
-    {
-      "membre": "fp",
-      "situation": "inn",
-      "secteur": "commerce",
-      "contexte": "ETI de marché de gros",
-      "depart": "Comité de direction à former à l'IA et projets à fort potentiel à identifier.",
-      "resultat": "Feuille de route sur 24 mois et premier projet en production en 9 mois."
-    },
-    {
-      "membre": "ol",
-      "situation": "res",
-      "secteur": "industrie",
-      "contexte": "Business unit industrielle d'un groupe",
-      "depart": "Ingénierie peu performante, opérations internationales complexes, résultat d'exploitation négatif.",
-      "resultat": "EBITDA en hausse de 10,9 % en 36 mois et retards de projet réduits de 78 %."
-    },
-    {
-      "membre": "nb",
-      "situation": "lea",
-      "secteur": "industrie",
-      "contexte": "ETI familiale internationale",
-      "depart": "Groupe de PME en forte croissance, sans pilotage consolidé.",
-      "resultat": "Chiffre d'affaires en hausse de 33 % et EBIT en hausse de 92 %."
-    },
-    {
-      "membre": "ol",
-      "situation": "str",
-      "secteur": "industrie",
-      "contexte": "Start-up de drones",
-      "depart": "Chiffre d'affaires en recul, organisation peu structurée, cibles à revoir.",
-      "resultat": "Chiffre d'affaires doublé en 8 mois."
-    },
-    {
-      "membre": "fp",
-      "situation": "cro",
-      "secteur": "tech",
-      "contexte": "Start-up de logiciel d'IA",
-      "depart": "Équipe d'ingénieurs sans expérience commerciale, marché nouveau.",
-      "resultat": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés."
-    },
-    {
-      "membre": "bdp",
-      "situation": "lea",
-      "secteur": "sante",
-      "contexte": "PME medtech",
-      "depart": "Entité américaine à créer dans un délai serré.",
-      "resultat": "De 0 à 50 salariés en 24 mois, production en place et enregistrement FDA obtenu."
-    },
-    {
-      "membre": "ol",
-      "situation": "cro",
-      "secteur": "tech",
-      "contexte": "Activité tech d’une ETI familiale",
-      "depart": "Marché historique en érosion, diversification à lancer hors du cœur de métier.",
-      "resultat": "10,4 M€ levés et prototype préindustriel en 24 mois."
-    },
-    {
-      "membre": "bdp",
-      "situation": "inn",
-      "secteur": "tech",
-      "contexte": "ETI deeptech",
-      "depart": "Technologie à lancer auprès du grand public, sans canal de distribution.",
-      "resultat": "8 M€ de chiffre d'affaires en 12 mois et 5 % de part de marché."
-    },
-    {
-      "membre": "nb",
-      "situation": "lea",
-      "secteur": "industrie",
-      "contexte": "PME deeptech",
-      "depart": "Trésorerie fragile et dynamique commerciale insuffisante.",
-      "resultat": "Trésorerie stabilisée et croissance de 35 %."
-    },
-    {
-      "membre": "ol",
-      "situation": "gou",
-      "secteur": "commerce",
-      "contexte": "PME de distribution multi-sites",
-      "depart": "17 sites mal coordonnés, gouvernance et pacte d'associés à revoir.",
-      "resultat": "Plan de refonte validé et potentiel d'économies d'achats de 1 M€ identifié."
-    },
-    {
-      "membre": "cq",
-      "situation": "gou",
-      "secteur": "services",
-      "contexte": "TPE de conseil",
-      "depart": "Société en perte de vitesse, trésorerie extrêmement tendue.",
-      "resultat": "En 2 semaines d'audit, deux axes de développement et un plan d'actions sur la trésorerie."
-    },
-    {
-      "membre": "fp",
-      "situation": "cro",
-      "secteur": "industrie",
-      "contexte": "PME industrielle",
-      "depart": "Marché en recul, filiales aux performances inégales.",
-      "resultat": "Retour à la croissance sur un marché en recul."
-    },
-    {
-      "membre": "fg",
-      "situation": "cro",
-      "secteur": "agro",
-      "contexte": "PME de foodtech",
-      "depart": "Croissance bloquée malgré un fort potentiel, après deux acquisitions.",
-      "resultat": "Stratégie clarifiée et plan de croissance visant un chiffre d'affaires multiplié par 3 d'ici à 2029."
-    },
-    {
-      "membre": "fg",
-      "situation": "fin",
-      "secteur": "agro",
-      "contexte": "Start-up intégrée à un grand groupe",
-      "depart": "Modèle de restauration à faire évoluer, portefeuille de clients à rationaliser.",
-      "resultat": "Compte de résultat redressé et modèle économique réorienté."
-    },
-    {
-      "membre": "fg",
-      "situation": "gou",
-      "secteur": "services",
-      "contexte": "Groupe de services à la petite enfance",
-      "depart": "Forte rotation du personnel, trop de niveaux hiérarchiques.",
-      "resultat": "Un niveau hiérarchique supprimé et projet d'entreprise centré sur la fidélisation des équipes."
-    },
-    {
-      "membre": "bdp",
-      "situation": "gou",
-      "secteur": "sante",
-      "contexte": "Medtech française",
-      "depart": "Actionnariat à regrouper aux États-Unis pour accéder au marché américain.",
-      "resultat": "Actionnaires regroupés dans la maison mère américaine en 6 mois."
-    },
-    {
-      "membre": "bdp",
-      "situation": "int",
-      "secteur": "sante",
-      "contexte": "Medtech de diagnostic",
-      "depart": "Accès au marché européen et américain à construire.",
-      "resultat": "Plan de lancement prêt pour la levée de fonds, coordonné avec le développement du produit."
-    }
-  ]
+  {
+   "membre": "ol",
+   "situation": "cro",
+   "secteur": "industrie",
+   "contexte": "PME d'innovation industrielle",
+   "depart": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec.",
+   "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€.",
+   "adresse": "croissance-pme-innovation-industrielle",
+   "titre": [
+    "Relance de la croissance",
+    "d'une PME industrielle"
+   ],
+   "situation_complete": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec, structuration de la R&D et développement international en question.",
+   "actions": [
+    "Refonte du plan produit",
+    "Restructuration de la R&D et de la gestion de projets",
+    "Recentrage des équipes sur le client",
+    "Développement international des ventes et des opérations"
+   ],
+   "resultat_complet": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€, et 95 % de part de marché en Allemagne."
+  },
+  {
+   "membre": "cq",
+   "situation": "tra",
+   "secteur": "tech",
+   "contexte": "PME de logiciels",
+   "depart": "Marché de niche, peu d'acquéreurs, société non préparée à la vente.",
+   "resultat": "Entreprise cédée en 9 mois, à un prix réaliste.",
+   "adresse": "cession-pme-logiciels",
+   "titre": [
+    "Cession d'une PME",
+    "de logiciels"
+   ],
+   "situation_complete": "Marché de niche, peu d'acquéreurs potentiels et société non préparée à la vente.",
+   "actions": [
+    "Valorisation, et accord du dirigeant sur la valeur de marché de l'entreprise",
+    "Préparation à la cession : organisation, comptes, mise en ordre juridique",
+    "Rédaction du dossier de vente",
+    "Recherche d'acquéreurs et d'avocats partenaires",
+    "Préparation et conduite des négociations"
+   ],
+   "resultat_complet": "Entreprise cédée en 9 mois, à un prix réaliste. Le cédant est satisfait des conditions."
+  },
+  {
+   "membre": "fg",
+   "situation": "str",
+   "secteur": "agro",
+   "contexte": "Grand groupe de restauration collective",
+   "depart": "Modèle économique daté, prix décalés par rapport à la valeur, contrats à renégocier en masse.",
+   "resultat": "70 M€ de contrats renégociés en 9 mois, retour à la rentabilité en 30 mois.",
+   "adresse": "transformation-restauration-collective",
+   "titre": [
+    "Transformation du modèle économique",
+    "en restauration collective"
+   ],
+   "situation_complete": "Modèle économique daté, prix décalés par rapport à la valeur, contrats à renégocier en masse.",
+   "actions": [
+    "Transformation du modèle économique",
+    "Revue des prix",
+    "Renégociation des contrats",
+    "Création d'une nouvelle offre de prestation"
+   ],
+   "resultat_complet": "70 M€ de contrats renégociés en 9 mois, 70 centimes de chiffre d'affaires supplémentaires par convive et retour à la rentabilité en 30 mois."
+  },
+  {
+   "membre": "bdp",
+   "situation": "fin",
+   "secteur": "sante",
+   "contexte": "Medtech France–États-Unis",
+   "depart": "Besoin de capitaux importants pour accélérer le développement.",
+   "resultat": "50 M$ levés du seed à la série B.",
+   "adresse": "levee-fonds-medtech",
+   "titre": [
+    "Levées de fonds d'une medtech",
+    "entre la France et les États-Unis"
+   ],
+   "situation_complete": "Besoin de capitaux importants pour accélérer le développement, avec des investisseurs répartis entre les États-Unis et d'autres marchés.",
+   "actions": [
+    "Structuration et négociation des tours de financement, du seed à la série B",
+    "Recherche d'investisseurs stratégiques et de fonds aux États-Unis et en Asie",
+    "Négociation des pactes d'actionnaires",
+    "Transfert de la maison mère de la France vers les États-Unis"
+   ],
+   "resultat_complet": "50 M$ levés du seed à la série B."
+  },
+  {
+   "membre": "fp",
+   "situation": "str",
+   "secteur": "commerce",
+   "contexte": "Start-up e-commerce",
+   "depart": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires, deux mois après une levée de fonds.",
+   "resultat": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte.",
+   "adresse": "pivot-startup-e-commerce",
+   "titre": [
+    "Pivot d'une start-up e-commerce",
+    "après la perte d'un canal de vente"
+   ],
+   "situation_complete": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires, deux mois après une levée de fonds. La société s'était structurée pour une croissance de 100 %.",
+   "actions": [
+    "Passage des places de marché à la vente en ligne directe",
+    "Diversification du trafic vers le référencement naturel et la recommandation",
+    "Mobilisation de toute l'équipe sur la qualité de l'expérience client",
+    "Structuration de l'équipe et refonte de la gouvernance interne"
+   ],
+   "resultat_complet": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte."
+  },
+  {
+   "membre": "nb",
+   "situation": "lea",
+   "secteur": "industrie",
+   "contexte": "Activités françaises d’un groupe industriel international",
+   "depart": "Technologies vieillissantes, marges sous pression, climat social sensible.",
+   "resultat": "Chiffre d'affaires de 186 à 232 M€, EBIT de 25 à 42 M€.",
+   "adresse": "transformation-groupe-industriel-france",
+   "titre": [
+    "Transformation des activités françaises",
+    "d'un groupe industriel"
+   ],
+   "situation_complete": "Technologies vieillissantes, marges sous pression et modèle économique à transformer, dans un environnement social sensible et une organisation multi-sites.",
+   "actions": [
+    "Stratégie à 3-5 ans sur les marchés de la marine, de la défense, de l'énergie et des nouvelles motorisations",
+    "Organisation managériale revue et équipes clés renforcées",
+    "Repositionnement commercial à l'international",
+    "Dialogue social régulier avec les organisations syndicales",
+    "Gestion de l'obsolescence, sécurisation des fournisseurs et mutualisation des équipes projets"
+   ],
+   "resultat_complet": "Chiffre d'affaires de 186 à 232 M€ et EBIT de 25 à 42 M€. Climat social amélioré durablement."
+  },
+  {
+   "membre": "cq",
+   "situation": "gou",
+   "secteur": "commerce",
+   "contexte": "PME de négoce de matériel",
+   "depart": "Un président détenteur de 20 % du capital veut racheter la société, sans trésorerie suffisante.",
+   "resultat": "95 % du capital racheté, à un prix inférieur de 50 % à la demande initiale, avec un crédit vendeur.",
+   "adresse": "rachat-pme-negoce-par-dirigeant",
+   "titre": [
+    "Rachat d'une PME de négoce",
+    "par son président"
+   ],
+   "situation_complete": "Le président, détenteur de 20 % du capital, veut racheter la totalité. Il ne dispose pas de la trésorerie suffisante et les vendeurs attendent un prix élevé.",
+   "actions": [
+    "Travail avec le président sur la faisabilité de l'opération",
+    "Validation de la valeur de l'entreprise, face à l'écart entre vendeurs et acheteur",
+    "Appui à chaque étape de la négociation",
+    "Business plan et stratégie à 5 ans",
+    "Recherche d'un partenaire financier"
+   ],
+   "resultat_complet": "95 % du capital racheté par le président et 5 % par le management. Prix inférieur de 50 % à la demande initiale, financé à 25 % par un crédit vendeur."
+  },
+  {
+   "membre": "cq",
+   "situation": "res",
+   "secteur": "agro",
+   "contexte": "TPE de restauration en sauvegarde",
+   "depart": "Activité en grave difficulté financière, dettes accumulées.",
+   "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds et 100 % des dettes apurées.",
+   "adresse": "sauvegarde-cession-restauration",
+   "titre": [
+    "De la sauvegarde à la cession",
+    "d'une entreprise de restauration"
+   ],
+   "situation_complete": "Activité en grave difficulté financière et dettes accumulées. Il faut redresser l'entreprise et trouver une issue viable.",
+   "actions": [
+    "Appui au dirigeant pendant la procédure de sauvegarde, avec les avocats et au tribunal de commerce chaque mois",
+    "Aide à la négociation avec les fournisseurs",
+    "Développement d'une activité en marque blanche pour relancer les ventes",
+    "Préparation de la cession"
+   ],
+   "resultat_complet": "Plan de continuation obtenu en 12 mois, emplois maintenus, puis cession du fonds de commerce après 5 ans. 100 % des dettes apurées, avec un remboursement substantiel des actionnaires."
+  },
+  {
+   "membre": "bdp",
+   "situation": "res",
+   "secteur": "sante",
+   "contexte": "Start-up medtech proche du dépôt de bilan",
+   "depart": "Technologie en difficulté commerciale, dette accumulée.",
+   "resultat": "Deux mandats ad hoc réussis et entrée au capital d'un industriel de dimension mondiale.",
+   "adresse": "retournement-startup-medtech",
+   "titre": [
+    "Retournement d'une start-up medtech",
+    "proche du dépôt de bilan"
+   ],
+   "situation_complete": "Technologie en difficulté commerciale et à repositionner, dette accumulée.",
+   "actions": [
+    "Repositionnement de la technologie",
+    "Passage d'un projet de R&D à un actif valorisable auprès d'investisseurs internationaux",
+    "Renégociation des dettes dans le cadre de mandats ad hoc"
+   ],
+   "resultat_complet": "Deux mandats ad hoc réussis et entrée au capital d'un industriel de dimension mondiale."
+  },
+  {
+   "membre": "fp",
+   "situation": "cro",
+   "secteur": "commerce",
+   "contexte": "PME de distribution spécialisée",
+   "depart": "Ventes stagnantes et organisation dépassée après un rachat.",
+   "resultat": "Chiffre d'affaires en hausse de 30 % en 24 mois.",
+   "adresse": "croissance-distribution-specialisee",
+   "titre": [
+    "Croissance d'une PME de distribution",
+    "après son rachat"
+   ],
+   "situation_complete": "Après le rachat, le chiffre d'affaires stagne. L'organisation est dépassée et la performance reste en dessous des ambitions du repreneur.",
+   "actions": [
+    "Vision, mission et ambition redéfinies avec les dirigeants",
+    "Optimisation de la production et du commercial, pour alléger les coûts et gagner en réactivité",
+    "Choix des cibles commerciales et mise en place d'un CRM",
+    "Refonte du magasin et de la zone d'exposition",
+    "Lancement d'un site e-commerce"
+   ],
+   "resultat_complet": "Chiffre d'affaires en hausse de 30 % en 24 mois."
+  },
+  {
+   "membre": "nb",
+   "situation": "fin",
+   "secteur": "finance",
+   "contexte": "Société d'investissement",
+   "depart": "Stratégie de buy-and-build à lancer sur des PME industrielles et de services.",
+   "resultat": "Première acquisition réalisée en moins d'un an et cibles qualifiées pour la suite.",
+   "adresse": "buy-and-build-societe-investissement",
+   "titre": [
+    "Lancement d'un buy-and-build",
+    "pour une société d'investissement"
+   ],
+   "situation_complete": "Société d'investissement indépendante qui veut accélérer une stratégie de buy-and-build sur des PME industrielles et de services. Le positionnement est à formaliser et une première opération à sécuriser.",
+   "actions": [
+    "Contribution à la thèse d'investissement et aux axes de croissance externe",
+    "Identification, qualification et rencontre de cibles",
+    "Évaluation stratégique, opérationnelle et financière des sociétés",
+    "Participation aux discussions de valorisation et aux négociations",
+    "Scénarios de rapprochement et synergies entre acquisitions"
+   ],
+   "resultat_complet": "Première acquisition réalisée en moins d'un an et cibles qualifiées pour la suite."
+  },
+  {
+   "membre": "bdp",
+   "situation": "int",
+   "secteur": "sante",
+   "contexte": "Scale-up medtech",
+   "depart": "Produit de diagnostic à lancer aux États-Unis, sans équipe ni présence locale.",
+   "resultat": "Lancement commercial, enregistrement FDA et code de remboursement obtenus.",
+   "adresse": "lancement-medtech-etats-unis",
+   "titre": [
+    "Lancement d'un produit medtech",
+    "aux États-Unis"
+   ],
+   "situation_complete": "Produit de diagnostic innovant à valider commercialement aux États-Unis, sans équipe ni présence locale.",
+   "actions": [
+    "Positionnement : usages, utilisateurs, besoin médical et gain économique",
+    "Préparation de l'entrée sur le marché : études cliniques, experts de référence, salons, coûts",
+    "Modèle économique rentable en 18 mois pour les hôpitaux",
+    "Structuration et pilotage de l'équipe commerciale américaine"
+   ],
+   "resultat_complet": "Lancement commercial, enregistrement FDA et code de remboursement obtenus, avec un modèle rentable pour le client final."
+  },
+  {
+   "membre": "fg",
+   "situation": "res",
+   "secteur": "agro",
+   "contexte": "Direction régionale d'un groupe",
+   "depart": "Activité non rentable, opérations désorganisées, équipes de terrain démobilisées.",
+   "resultat": "Retour à la rentabilité en 18 mois.",
+   "adresse": "redressement-direction-regionale",
+   "titre": [
+    "Redressement d'une direction régionale",
+    "dans l'agroalimentaire"
+   ],
+   "situation_complete": "Activité non rentable, opérations désorganisées, contrats fournisseurs défavorables et équipes de terrain démobilisées.",
+   "actions": [
+    "Réorganisation des opérations",
+    "Renégociation des contrats clients",
+    "Mise en place d'indicateurs de suivi",
+    "Mobilisation de l'encadrement intermédiaire"
+   ],
+   "resultat_complet": "Retour à la rentabilité en 18 mois."
+  },
+  {
+   "membre": "fp",
+   "situation": "inn",
+   "secteur": "commerce",
+   "contexte": "ETI de marché de gros",
+   "depart": "Comité de direction à former à l'IA et projets à fort potentiel à identifier.",
+   "resultat": "Feuille de route sur 24 mois et premier projet en production en 9 mois.",
+   "adresse": "feuille-de-route-ia-eti",
+   "titre": [
+    "Feuille de route IA",
+    "d'une ETI de marché de gros"
+   ],
+   "situation_complete": "Le comité de direction doit monter en compétence sur l'IA et l'organisation peine à identifier les projets à fort potentiel.",
+   "actions": [
+    "Formation de 40 cadres clés et travail collaboratif pour identifier les projets",
+    "Feuille de route IA sur 24 mois, au service des clients et de la productivité interne",
+    "Appel d'offres en marché public",
+    "Mise en production d'un contrôle automatisé de documents"
+   ],
+   "resultat_complet": "Premier projet en production en 9 mois. L'équivalent de 12 postes à temps plein est redirigé vers des activités à plus forte valeur ajoutée."
+  },
+  {
+   "membre": "ol",
+   "situation": "res",
+   "secteur": "industrie",
+   "contexte": "Business unit industrielle d'un groupe",
+   "depart": "Ingénierie peu performante, opérations internationales complexes, résultat d'exploitation négatif.",
+   "resultat": "EBITDA en hausse de 10,9 % en 36 mois et retards de projet réduits de 78 %.",
+   "adresse": "performance-business-unit-industrielle",
+   "titre": [
+    "Redressement d'une business unit",
+    "industrielle internationale"
+   ],
+   "situation_complete": "Après un LBO, l'ingénierie est peu performante, les opérations internationales sont complexes, les prix de marché tendus et le résultat d'exploitation négatif.",
+   "actions": [
+    "Structuration de l'ingénierie et amélioration de sa performance",
+    "Travail sur les opérations industrielles internationales",
+    "Révision des prix de vente"
+   ],
+   "resultat_complet": "EBITDA en hausse de 10,9 % en 36 mois et retards de projet réduits de 78 %."
+  },
+  {
+   "membre": "nb",
+   "situation": "lea",
+   "secteur": "industrie",
+   "contexte": "ETI familiale internationale",
+   "depart": "Groupe de PME en forte croissance, sans pilotage consolidé.",
+   "resultat": "Chiffre d'affaires en hausse de 33 % et EBIT en hausse de 92 %.",
+   "adresse": "structuration-groupe-familial-industriel",
+   "titre": [
+    "Structuration d'un groupe familial",
+    "industriel en forte croissance"
+   ],
+   "situation_complete": "Plusieurs PME internationales en forte croissance, avec peu de pilotage consolidé, des indicateurs non harmonisés et un portefeuille de produits à rationaliser.",
+   "actions": [
+    "Programme de transformation et organisation fonctionnelle transverse",
+    "Gouvernance mensuelle et indicateurs consolidés",
+    "Rationalisation des gammes de produits et nouvelle marque internationale",
+    "Planification des ventes, des opérations et des grands projets",
+    "Intégration de sociétés acquises et conduite d'une acquisition"
+   ],
+   "resultat_complet": "Chiffre d'affaires en hausse de 33 % et EBIT en hausse de 92 %."
+  },
+  {
+   "membre": "ol",
+   "situation": "str",
+   "secteur": "industrie",
+   "contexte": "Start-up de drones",
+   "depart": "Chiffre d'affaires en recul, organisation peu structurée, cibles à revoir.",
+   "resultat": "Chiffre d'affaires doublé en 8 mois.",
+   "adresse": "pivot-startup-drones",
+   "titre": [
+    "Pivot d'une start-up",
+    "de drones industriels"
+   ],
+   "situation_complete": "Chiffre d'affaires en recul, risque sur les fonds propres, organisation peu structurée et cibles de marché à revoir.",
+   "actions": [
+    "Repositionnement sur l'industrie pétrolière et pétrochimique",
+    "Passage de la vente d'équipements à la vente de services",
+    "Structuration des équipes et des méthodes, en marketing et en qualité",
+    "Partenariats aux États-Unis et structuration des prix"
+   ],
+   "resultat_complet": "Chiffre d'affaires doublé en 8 mois."
+  },
+  {
+   "membre": "fp",
+   "situation": "cro",
+   "secteur": "tech",
+   "contexte": "Start-up de logiciel d'IA",
+   "depart": "Équipe d'ingénieurs sans expérience commerciale, marché nouveau.",
+   "resultat": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés.",
+   "adresse": "lancement-commercial-logiciel-ia",
+   "titre": [
+    "Lancement commercial",
+    "d'un logiciel d'IA"
+   ],
+   "situation_complete": "Équipe composée d'ingénieurs et de docteurs en IA, sans expérience commerciale, sur un marché nouveau.",
+   "actions": [
+    "Lancement d'une plateforme de vente en ligne : 2 000 inscrits en 6 mois",
+    "Après un changement de produit, développement des ventes directes aux grands groupes en 18 mois"
+   ],
+   "resultat_complet": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés."
+  },
+  {
+   "membre": "bdp",
+   "situation": "lea",
+   "secteur": "sante",
+   "contexte": "PME medtech",
+   "depart": "Entité américaine à créer dans un délai serré.",
+   "resultat": "De 0 à 50 salariés en 24 mois, production en place et enregistrement FDA obtenu.",
+   "adresse": "creation-filiale-americaine-medtech",
+   "titre": [
+    "Création de l'entité américaine",
+    "d'une PME medtech"
+   ],
+   "situation_complete": "Entité américaine à créer dans un délai serré, sous l'attente du conseil d'administration.",
+   "actions": [
+    "Recrutement de toute l'équipe : production, R&D, commercial, finance, RH",
+    "Pilotage hebdomadaire et reporting financier au conseil et aux investisseurs",
+    "Procédures d'achats, de frais, de suivi RH, de réglementation FDA et de production"
+   ],
+   "resultat_complet": "De 0 à 50 salariés en 24 mois, production en place et enregistrement FDA obtenu."
+  },
+  {
+   "membre": "ol",
+   "situation": "cro",
+   "secteur": "tech",
+   "contexte": "Activité tech d’une ETI familiale",
+   "depart": "Marché historique en érosion, diversification à lancer hors du cœur de métier.",
+   "resultat": "10,4 M€ levés et prototype préindustriel en 24 mois.",
+   "adresse": "diversification-tech-eti-familiale",
+   "titre": [
+    "Diversification technologique",
+    "d'une ETI familiale"
+   ],
+   "situation_complete": "Érosion du marché historique, en prix et en volume. L'entreprise lance une activité technologique hors de son cœur de métier.",
+   "actions": [
+    "Stratégie et réorientation vers la mobilité électrique",
+    "Structuration des équipes et développement de la technologie",
+    "Solutions connectées avec services, et réseau de partenaires externes"
+   ],
+   "resultat_complet": "10,4 M€ levés et prototype préindustriel en 24 mois."
+  },
+  {
+   "membre": "bdp",
+   "situation": "inn",
+   "secteur": "tech",
+   "contexte": "ETI deeptech",
+   "depart": "Technologie à lancer auprès du grand public, sans canal de distribution.",
+   "resultat": "8 M€ de chiffre d'affaires en 12 mois et 5 % de part de marché.",
+   "adresse": "lancement-offre-grand-public-deeptech",
+   "titre": [
+    "Lancement d'une offre grand public",
+    "pour une ETI deeptech"
+   ],
+   "situation_complete": "Technologie à valoriser auprès du grand public, sans canal de distribution ni offre packagée, face à l'opérateur historique.",
+   "actions": [
+    "Création et lancement d'une offre télécom grand public",
+    "Négociation de la distribution, en magasin et en ligne",
+    "Positionnement marketing",
+    "Coordination de la technique, du support client et du marketing"
+   ],
+   "resultat_complet": "8 M€ de chiffre d'affaires en 12 mois et 5 % de part de marché."
+  },
+  {
+   "membre": "nb",
+   "situation": "lea",
+   "secteur": "industrie",
+   "contexte": "PME deeptech",
+   "depart": "Trésorerie fragile et dynamique commerciale insuffisante.",
+   "resultat": "Trésorerie stabilisée et croissance de 35 %.",
+   "adresse": "stabilisation-pme-deeptech",
+   "titre": [
+    "Stabilisation financière et commerciale",
+    "d'une PME deeptech"
+   ],
+   "situation_complete": "Trésorerie fragile, mise sur le marché peu structurée et dynamique commerciale insuffisante pour soutenir la croissance.",
+   "actions": [
+    "Diagnostic opérationnel des leviers financiers et commerciaux",
+    "Suivi régulier des ventes, de l'activité et de la trésorerie",
+    "Animation des réunions commerciales et contrats",
+    "Développement des réseaux de distribution et des partenaires"
+   ],
+   "resultat_complet": "Trésorerie stabilisée et croissance de 35 %, avec une meilleure visibilité commerciale."
+  },
+  {
+   "membre": "ol",
+   "situation": "gou",
+   "secteur": "commerce",
+   "contexte": "PME de distribution multi-sites",
+   "depart": "17 sites mal coordonnés, gouvernance et pacte d'associés à revoir.",
+   "resultat": "Plan de refonte validé et potentiel d'économies d'achats de 1 M€ identifié.",
+   "adresse": "gouvernance-distribution-multi-sites",
+   "titre": [
+    "Refonte de la gouvernance",
+    "d'une PME multi-sites"
+   ],
+   "situation_complete": "17 sites mal coordonnés, gouvernance et pacte d'associés non alignés, charges à examiner.",
+   "actions": [
+    "Diagnostic multi-sites avec audit sur le terrain",
+    "Plan de refonte de la gouvernance et de la direction générale",
+    "Étude de la centralisation des achats"
+   ],
+   "resultat_complet": "Plan de refonte validé et 1 M€ d'économies d'achats possibles identifiées sous 18 mois."
+  },
+  {
+   "membre": "cq",
+   "situation": "gou",
+   "secteur": "services",
+   "contexte": "TPE de conseil",
+   "depart": "Société en perte de vitesse, trésorerie extrêmement tendue.",
+   "resultat": "En 2 semaines d'audit, deux axes de développement et un plan d'actions sur la trésorerie.",
+   "adresse": "audit-strategique-tpe-conseil",
+   "titre": [
+    "Audit stratégique",
+    "d'une société de conseil"
+   ],
+   "situation_complete": "Société en perte de vitesse, gouvernance à clarifier, pilotage défaillant et trésorerie extrêmement tendue.",
+   "actions": [
+    "Cadrage avec le président",
+    "Entretiens avec les parties prenantes clés",
+    "Diagnostic croisé de l'activité, de l'organisation et du pilotage",
+    "Restitution avec recommandations et alerte sur la trésorerie"
+   ],
+   "resultat_complet": "En 2 semaines, deux axes de développement identifiés (modèle économique et pilotage de l'activité) et un plan d'actions immédiat sur la trésorerie."
+  },
+  {
+   "membre": "fp",
+   "situation": "cro",
+   "secteur": "industrie",
+   "contexte": "PME industrielle",
+   "depart": "Marché en recul, filiales aux performances inégales.",
+   "resultat": "Retour à la croissance sur un marché en recul.",
+   "adresse": "organisation-commerciale-groupe-industriel",
+   "titre": [
+    "Réorganisation commerciale",
+    "d'une PME industrielle"
+   ],
+   "situation_complete": "Marché en recul, filiales aux performances inégales et portefeuille de marques à revoir.",
+   "actions": [
+    "Diagnostic de l'organisation commerciale des filiales et des stratégies de marques",
+    "Restructuration du portefeuille de marques",
+    "Optimisation de l'organisation commerciale du groupe et des filiales",
+    "Appui à l'équipe dirigeante d'une filiale pour son plan d'action"
+   ],
+   "resultat_complet": "Retour à la croissance sur un marché en recul."
+  },
+  {
+   "membre": "fg",
+   "situation": "cro",
+   "secteur": "agro",
+   "contexte": "PME de foodtech",
+   "depart": "Croissance bloquée malgré un fort potentiel, après deux acquisitions.",
+   "resultat": "Stratégie clarifiée et plan de croissance visant un chiffre d'affaires multiplié par 3 d'ici à 2029.",
+   "adresse": "plan-croissance-foodtech",
+   "titre": [
+    "Plan de croissance d'une PME",
+    "de foodtech"
+   ],
+   "situation_complete": "Après deux acquisitions, la stratégie est floue, les segments sont mal ciblés et la croissance bloquée malgré un fort potentiel.",
+   "actions": [
+    "Clarification de la stratégie et choix des segments",
+    "Travail sur la plateforme de marques",
+    "Préparation et pilotage du plan de croissance"
+   ],
+   "resultat_complet": "Stratégie clarifiée et plan de croissance visant un chiffre d'affaires multiplié par 3 d'ici à 2029."
+  },
+  {
+   "membre": "fg",
+   "situation": "fin",
+   "secteur": "agro",
+   "contexte": "Start-up intégrée à un grand groupe",
+   "depart": "Modèle de restauration à faire évoluer, portefeuille de clients à rationaliser.",
+   "resultat": "Compte de résultat redressé et modèle économique réorienté.",
+   "adresse": "integration-startup-grand-groupe",
+   "titre": [
+    "Intégration d'une start-up",
+    "dans un grand groupe"
+   ],
+   "situation_complete": "Modèle de restauration à faire évoluer et à digitaliser, compte de résultat à redresser, portefeuille de clients à rationaliser.",
+   "actions": [
+    "Rachat d'une start-up de la foodtech",
+    "Rationalisation du portefeuille de clients",
+    "Réorganisation des opérations",
+    "Réorientation stratégique"
+   ],
+   "resultat_complet": "Compte de résultat redressé et modèle économique réorienté."
+  },
+  {
+   "membre": "fg",
+   "situation": "gou",
+   "secteur": "services",
+   "contexte": "Groupe de services à la petite enfance",
+   "depart": "Forte rotation du personnel, trop de niveaux hiérarchiques.",
+   "resultat": "Un niveau hiérarchique supprimé et projet d'entreprise centré sur la fidélisation des équipes.",
+   "adresse": "organisation-services-petite-enfance",
+   "titre": [
+    "Simplification de l'organisation",
+    "d'un groupe de services"
+   ],
+   "situation_complete": "Forte rotation du personnel, gouvernance complexe et niveaux opérationnels redondants dans un groupe de services à la petite enfance.",
+   "actions": [
+    "Recommandation de supprimer un échelon hiérarchique",
+    "Bases d'un projet d'entreprise pour réduire la rotation du personnel",
+    "Revue des missions et des processus des services centraux"
+   ],
+   "resultat_complet": "Un niveau hiérarchique supprimé et projet d'entreprise centré sur la fidélisation des équipes."
+  },
+  {
+   "membre": "bdp",
+   "situation": "gou",
+   "secteur": "sante",
+   "contexte": "Medtech française",
+   "depart": "Actionnariat à regrouper aux États-Unis pour accéder au marché américain.",
+   "resultat": "Actionnaires regroupés dans la maison mère américaine en 6 mois.",
+   "adresse": "actionnariat-medtech-etats-unis",
+   "titre": [
+    "Regroupement de l'actionnariat",
+    "d'une medtech aux États-Unis"
+   ],
+   "situation_complete": "Société française qui doit passer par une structure américaine pour accéder au marché des États-Unis et préparer une sortie.",
+   "actions": [
+    "Transfert de la maison mère de la France vers les États-Unis, avec des avocats des deux pays",
+    "Structuration de la documentation juridique",
+    "Explication du projet aux actionnaires français"
+   ],
+   "resultat_complet": "Actionnaires regroupés dans la maison mère américaine en 6 mois."
+  },
+  {
+   "membre": "bdp",
+   "situation": "int",
+   "secteur": "sante",
+   "contexte": "Medtech de diagnostic",
+   "depart": "Accès au marché européen et américain à construire.",
+   "resultat": "Plan de lancement prêt pour la levée de fonds, coordonné avec le développement du produit.",
+   "adresse": "mise-sur-le-marche-medtech-diagnostic",
+   "titre": [
+    "Plan de mise sur le marché",
+    "d'une medtech de diagnostic"
+   ],
+   "situation_complete": "Accès aux marchés européen et américain à construire et à coordonner avec le développement technologique.",
+   "actions": [
+    "Étude des usages, des clients, des prix et du remboursement sur chaque marché",
+    "Plan de lancement en Europe et aux États-Unis : étapes, coûts, projection de revenus",
+    "Vérification du parcours réglementaire",
+    "Coordination avec le développement du produit"
+   ],
+   "resultat_complet": "Plan de lancement prêt pour la levée de fonds, coordonné avec le développement du produit."
+  }
+ ]
 }

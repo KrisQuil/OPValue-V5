@@ -1,7 +1,7 @@
 [
   {
     "question": "Qu'est-ce qu'un Operating Partner ?",
-    "reponse": "Un ancien dirigeant qui travaille aux côtés du chef d'entreprise ou de l'actionnaire sur un objectif de création de valeur défini ensemble. Il intervient sur la stratégie et sur sa mise en œuvre, avec les équipes. Une partie de sa rémunération dépend des résultats obtenus.",
+    "reponse": "Un ancien dirigeant qui travaille aux côtés du chef d'entreprise ou de l'actionnaire sur un objectif de création de valeur défini ensemble. Il aide à repérer les points faibles de l'entreprise, intervient sur la stratégie et sur sa mise en œuvre, avec les équipes. Une partie de sa rémunération dépend des résultats obtenus.",
     "page": "accueil",
     "theme": "metier"
   },
@@ -108,8 +108,14 @@
     "theme": "mission"
   },
   {
+    "question": "Faut-il avoir été dirigeant pour être Operating Partner ?",
+    "reponse": "Pour OPValue+, oui : tous les membres ont dirigé une entreprise avant d'exercer ce métier. L'expérience de direction permet de travailler de pair à pair avec le dirigeant. Elle est complétée par une certification au métier, délivrée par l'Operating Partners Academy.",
+    "page": "",
+    "theme": "metier"
+  },
+  {
     "question": "Comment vérifier l'expérience des Operating Partners ?",
-    "reponse": "Tous les associés du collectif sont d'anciens dirigeants, certifiés par l'Operating Partners Academy. Leurs parcours et des exemples de missions réalisées sont présentés sur le site, et chaque mission fait l'objet d'un échange préalable avec les associés mobilisés.",
+    "reponse": "Tous les associés du collectif sont d'anciens dirigeants, certifiés par l'Operating Partners Academy. Leurs parcours et des cas clients sont présentés sur le site, et chaque mission fait l'objet d'un échange préalable avec les associés mobilisés.",
     "page": "investisseur",
     "theme": "metier"
   },

@@ -1,5 +1,5 @@
 {
-  "version": "5.0.0-preprod.5",
+  "version": "5.0.0-preprod.6",
   "date": "27/12/2026",
   "preprod": true,
   "url": "https://opvalueplus.com/",
@@ -7,37 +7,362 @@
     {
       "nom": "Vos situations",
       "phares": [
-        { "icone": "dirigeant", "titre": "Vous êtes dirigeant", "texte": "De la création à la cession, et dans les périodes de tension.", "lien": "dirigeant.html" },
-        { "icone": "finance", "titre": "Vous êtes investisseur", "texte": "Fonds, family office, club deal, business angel : sécuriser les étapes clés d'une participation.", "lien": "investisseur.html" }
+        {
+          "icone": "dirigeant",
+          "titre": "Vous êtes dirigeant",
+          "texte": "De la création à la cession, et dans les périodes de tension.",
+          "lien": "dirigeant.html"
+        },
+        {
+          "icone": "finance",
+          "titre": "Vous êtes investisseur",
+          "texte": "Fonds, family office, club deal, business angel : sécuriser les étapes clés d'une participation.",
+          "lien": "investisseur.html"
+        }
       ],
       "colonnes": [
-        { "titre": "Développer", "liens": [["Stratégie & Modèle économique", "dirigeant.html#strategie"], ["Croissance & Scalabilité", "croissance-entreprise.html"], ["International & Partenariat", "dirigeant.html#international"], ["Innovation & Digitalisation", "dirigeant.html#innovation"], ["Transmission & Cession", "cession-transmission-entreprise.html"]] },
-        { "titre": "Structurer et sécuriser", "liens": [["Gouvernance & Actionnariat", "dirigeant.html#gouvernance"], ["Leadership & Organisation", "dirigeant.html#leadership"], ["Finance & Pilotage", "dirigeant.html#finance"], ["Résilience & Retournement", "retournement-entreprise.html"]] }
+        {
+          "titre": "Développer",
+          "liens": [
+            [
+              "Stratégie & Modèle économique",
+              "dirigeant.html#strategie"
+            ],
+            [
+              "Croissance & Scalabilité",
+              "croissance-entreprise.html"
+            ],
+            [
+              "International & Partenariat",
+              "dirigeant.html#international"
+            ],
+            [
+              "Innovation & Digitalisation",
+              "dirigeant.html#innovation"
+            ],
+            [
+              "Transmission & Cession",
+              "cession-transmission-entreprise.html"
+            ]
+          ]
+        },
+        {
+          "titre": "Structurer et sécuriser",
+          "liens": [
+            [
+              "Gouvernance & Actionnariat",
+              "dirigeant.html#gouvernance"
+            ],
+            [
+              "Leadership & Organisation",
+              "dirigeant.html#leadership"
+            ],
+            [
+              "Finance & Pilotage",
+              "dirigeant.html#finance"
+            ],
+            [
+              "Résilience & Retournement",
+              "retournement-entreprise.html"
+            ]
+          ]
+        }
       ],
-      "carte": { "titre": ["Parler de", "votre situation"], "texte": "Un associé lit chaque demande et compose l'équipe adaptée.", "bouton": "Prendre contact", "lien": "contact.html" }
+      "carte": {
+        "titre": [
+          "Parler de",
+          "votre situation"
+        ],
+        "texte": "Un associé lit chaque demande et compose l'équipe adaptée.",
+        "bouton": "Prendre contact",
+        "lien": "contact.html"
+      }
+    },
+    {
+      "nom": "Expertises et secteurs",
+      "phares": [
+        {
+          "icone": "boussole",
+          "titre": "Nos expertises",
+          "texte": "Les domaines dans lesquels les membres interviennent.",
+          "lien": "secteurs.html#expertises"
+        },
+        {
+          "icone": "loupe",
+          "titre": "Nos secteurs",
+          "texte": "Les secteurs que les membres connaissent de l'intérieur.",
+          "lien": "secteurs.html#secteurs"
+        },
+        {
+          "icone": "article",
+          "titre": "Cas clients",
+          "texte": "La situation de départ, l'intervention et le résultat.",
+          "lien": "cas-clients.html"
+        }
+      ],
+      "colonnes": [
+        {
+          "titre": "Expertises",
+          "liens": [
+            [
+              "Stratégie et modèle économique",
+              "secteurs.html#exp-strategie"
+            ],
+            [
+              "Vente et marketing",
+              "secteurs.html#exp-commercial"
+            ],
+            [
+              "Opérations, R&D et passage à l'échelle",
+              "secteurs.html#exp-operations"
+            ],
+            [
+              "Finance et pilotage",
+              "secteurs.html#exp-pilotage"
+            ],
+            [
+              "Fusions, acquisitions et cessions",
+              "secteurs.html#exp-acquisitions"
+            ],
+            [
+              "Retournement et restructuration",
+              "secteurs.html#exp-restructuration"
+            ],
+            [
+              "Organisation et management",
+              "secteurs.html#exp-organisation"
+            ],
+            [
+              "Développement international",
+              "secteurs.html#exp-export"
+            ],
+            [
+              "Intelligence artificielle et e-commerce",
+              "secteurs.html#exp-ia"
+            ]
+          ]
+        },
+        {
+          "titre": "Secteurs",
+          "liens": [
+            [
+              "Agroalimentaire & CHR",
+              "secteurs.html#agro"
+            ],
+            [
+              "Commerce & Distribution",
+              "secteurs.html#commerce"
+            ],
+            [
+              "Finance & Investissement",
+              "secteurs.html#finance"
+            ],
+            [
+              "Industrie & Ingénierie",
+              "secteurs.html#industrie"
+            ],
+            [
+              "Santé & Sciences de la vie",
+              "secteurs.html#sante"
+            ],
+            [
+              "Services & Conseil",
+              "secteurs.html#services"
+            ],
+            [
+              "Tech & IA",
+              "secteurs.html#tech"
+            ]
+          ]
+        }
+      ],
+      "carte": {
+        "titre": [
+          "Redressement d'une PME",
+          "de conseil et d'informatique"
+        ],
+        "texte": "Cas client : résultat passé de –0,4 à +1 M€ en 24 mois.",
+        "bouton": "Lire le cas client",
+        "lien": "cas-client-redressement-pme-conseil.html"
+      }
     },
     {
       "nom": "Le collectif",
       "phares": [
-        { "icone": "boussole", "titre": "Notre démarche", "texte": "Dans l'entreprise, avec le dirigeant, engagés sur les résultats.", "lien": "offre.html" },
-        { "icone": "equipe", "titre": "L'équipe", "texte": "Des expertises et une connaissance des secteurs, combinées pour chaque mission.", "lien": "equipe.html" }
+        {
+          "icone": "boussole",
+          "titre": "Notre démarche",
+          "texte": "Dans l'entreprise, avec le dirigeant, engagés sur les résultats.",
+          "lien": "offre.html"
+        },
+        {
+          "icone": "equipe",
+          "titre": "L'équipe",
+          "texte": "Des expertises et une connaissance des secteurs, combinées pour chaque mission.",
+          "lien": "equipe.html"
+        }
       ],
       "colonnes": [
-        { "titre": "Le métier", "liens": [["Qu'est-ce qu'un Operating Partner ?", "operating-partner.html"], ["Rémunération liée aux résultats", "questions-frequentes.html#mission"]] },
-        { "titre": "Les expertises", "liens": [["Secteurs et expertises", "secteurs.html"], ["Exemples de missions réalisées", "references.html"]] }
+        {
+          "titre": "Le métier",
+          "liens": [
+            [
+              "Qu'est-ce qu'un Operating Partner ?",
+              "operating-partner.html"
+            ],
+            [
+              "Différences avec les autres métiers",
+              "operating-partner.html#differences"
+            ],
+            [
+              "Rémunération liée aux résultats",
+              "questions-frequentes.html#mission"
+            ]
+          ]
+        },
+        {
+          "titre": "La certification",
+          "liens": [
+            [
+              "Operating Partners Academy",
+              "operating-partner.html#certification"
+            ]
+          ]
+        }
       ],
-      "carte": { "titre": ["Exemples de", "missions réalisées"], "texte": "Croissance, redressement, acquisition, cession : ce que les membres du collectif ont conduit.", "bouton": "Voir les exemples", "lien": "references.html" }
+      "carte": {
+        "titre": [
+          "D'anciens dirigeants,",
+          "tous certifiés"
+        ],
+        "texte": "Les membres ont dirigé des entreprises avant de se former au métier d'Operating Partner.",
+        "bouton": "Voir l'équipe",
+        "lien": "equipe.html"
+      }
     },
-    { "nom": "Exemples de missions", "lien": "references.html" },
     {
       "nom": "Ressources",
       "phares": [
-        { "icone": "article", "titre": "Articles", "texte": "Les analyses des membres du collectif.", "lien": "articles.html" }
+        {
+          "icone": "article",
+          "titre": "Publications",
+          "texte": "Les articles des membres du collectif.",
+          "lien": "publications.html"
+        },
+        {
+          "icone": "loupe",
+          "titre": "Revue de presse et interventions",
+          "texte": "Articles de presse, études et tables rondes.",
+          "lien": "revue-de-presse.html"
+        }
       ],
       "colonnes": [
-        { "titre": "Pour avancer", "liens": [["Questions fréquentes", "questions-frequentes.html"], ["Revue de presse", "revue-de-presse.html"]] }
+        {
+          "titre": "Derniers articles",
+          "liens": [
+            [
+              "Copilote de rallye et Operating Partner",
+              "copilote-de-rallye-et-operating-partner.html"
+            ],
+            [
+              "Étiopathe et Operating Partner",
+              "etiopathe-et-operating-partner.html"
+            ]
+          ]
+        },
+        {
+          "titre": "Pour avancer",
+          "liens": [
+            [
+              "Questions fréquentes",
+              "questions-frequentes.html"
+            ]
+          ]
+        }
       ],
       "carte": null
     }
+  ],
+  "pied": [
+    [
+      "Vos situations",
+      [
+        [
+          "Dirigeant",
+          "dirigeant.html"
+        ],
+        [
+          "Investisseur",
+          "investisseur.html"
+        ],
+        [
+          "Croissance",
+          "croissance-entreprise.html"
+        ],
+        [
+          "Retournement",
+          "retournement-entreprise.html"
+        ],
+        [
+          "Cession et transmission",
+          "cession-transmission-entreprise.html"
+        ]
+      ]
+    ],
+    [
+      "Expertises et secteurs",
+      [
+        [
+          "Expertises",
+          "secteurs.html#expertises"
+        ],
+        [
+          "Secteurs",
+          "secteurs.html#secteurs"
+        ],
+        [
+          "Cas clients",
+          "cas-clients.html"
+        ]
+      ]
+    ],
+    [
+      "Le collectif",
+      [
+        [
+          "Notre démarche",
+          "offre.html"
+        ],
+        [
+          "L'équipe",
+          "equipe.html"
+        ],
+        [
+          "Operating Partner",
+          "operating-partner.html"
+        ],
+        [
+          "Contact",
+          "contact.html"
+        ]
+      ]
+    ],
+    [
+      "Ressources",
+      [
+        [
+          "Publications",
+          "publications.html"
+        ],
+        [
+          "Presse et interventions",
+          "revue-de-presse.html"
+        ],
+        [
+          "Questions fréquentes",
+          "questions-frequentes.html"
+        ]
+      ]
+    ]
   ]
 }

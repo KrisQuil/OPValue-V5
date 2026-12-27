@@ -1,61 +1,225 @@
 [
   {
-    "cle": "croissance", "fichier": "croissance-entreprise.html", "court": "Croissance",
-    "h1": ["Structurer la croissance", "de votre entreprise"],
+    "cle": "croissance",
+    "fichier": "croissance-entreprise.html",
+    "court": "Croissance",
+    "h1": [
+      "Structurer la croissance",
+      "de votre entreprise"
+    ],
     "titre": "Structurer la croissance d'une PME | OPValue+",
     "description": "Le chiffre d'affaires progresse plus vite que l'organisation, ou il stagne : ce que fait un Operating Partner pour structurer la croissance d'une PME ou d'une ETI.",
     "intro": "Le chiffre d'affaires progresse plus vite que l'organisation, ou il stagne malgré un marché porteur. Un Operating Partner, ancien dirigeant, travaille avec vous et vos équipes pour choisir les priorités, structurer l'entreprise et relancer la dynamique commerciale.",
-    "signes": ["Toutes les décisions remontent au dirigeant.", "Les ventes augmentent, la marge et la trésorerie ne suivent pas.", "Le chiffre d'affaires stagne alors que le marché progresse.", "Les nouveaux produits ou les nouveaux marchés tardent à donner des résultats.", "Après un rachat, les organisations continuent de fonctionner séparément."],
-    "actions": [
-      ["Choisir les priorités", "Revue des offres, des segments de clients et des marchés, puis arbitrage sur ceux qui méritent les moyens de l'entreprise."],
-      ["Structurer l'organisation", "Clarification des responsabilités, comité de direction qui décide, processus adaptés à la nouvelle taille."],
-      ["Relancer le commercial", "Ciblage des clients, méthode de vente, outil de suivi, ouverture de nouveaux canaux ou de nouveaux pays."],
-      ["Suivre l'exécution", "Quelques indicateurs partagés, une revue régulière avec le dirigeant et des ajustements quand un chantier dérive."]
+    "signes": [
+      "Toutes les décisions remontent au dirigeant.",
+      "Les ventes augmentent, la marge et la trésorerie ne suivent pas.",
+      "Le chiffre d'affaires stagne alors que le marché progresse.",
+      "Les nouveaux produits ou les nouveaux marchés tardent à donner des résultats.",
+      "Après un rachat, les organisations continuent de fonctionner séparément."
     ],
-    "cadre": [["Durée", "Fixée au démarrage. Dans les exemples ci-dessous, les résultats ont été obtenus en 18 mois à 3 ans."], ["Format", "Un Operating Partner référent travaille dans l'entreprise, à un rythme convenu avec vous."], ["Équipe mobilisée", "Le référent, une expertise commerciale ou opérations du collectif et un membre qui connaît votre secteur."]],
+    "actions": [
+      [
+        "Choisir les priorités",
+        "Revue des offres, des segments de clients et des marchés, puis arbitrage sur ceux qui méritent les moyens de l'entreprise."
+      ],
+      [
+        "Structurer l'organisation",
+        "Clarification des responsabilités, comité de direction qui décide, processus adaptés à la nouvelle taille."
+      ],
+      [
+        "Relancer le commercial",
+        "Ciblage des clients, méthode de vente, outil de suivi, ouverture de nouveaux canaux ou de nouveaux pays."
+      ],
+      [
+        "Suivre l'exécution",
+        "Quelques indicateurs partagés, une revue régulière avec le dirigeant et des ajustements quand un chantier dérive."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Dans les exemples ci-dessous, les résultats ont été obtenus en 18 mois à 3 ans."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise commerciale ou opérations du collectif et un membre qui connaît votre secteur."
+      ]
+    ],
     "exemples": [
-      { "contexte": "PME d'innovation industrielle", "situation": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec.", "intervention": "Refonte du plan produit, réorganisation de la R&D, développement international.", "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€.", "membre": "Olivier Lasseigne" },
-      { "contexte": "PME de distribution spécialisée", "situation": "Ventes stagnantes et organisation dépassée après un rachat.", "intervention": "Optimisation de la production et du commercial, CRM, refonte du magasin, site e-commerce.", "resultat": "Chiffre d'affaires en hausse de 30 % en 24 mois.", "membre": "Frédéric Ploix" },
-      { "contexte": "Start-up de logiciel d'IA", "situation": "Équipe d'ingénieurs sans expérience commerciale, marché nouveau.", "intervention": "Lancement de la vente en ligne, puis des ventes directes aux grands groupes en 18 mois.", "resultat": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés.", "membre": "Frédéric Ploix" }
+      {
+        "contexte": "PME d'innovation industrielle",
+        "situation": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec.",
+        "intervention": "Refonte du plan produit, réorganisation de la R&D, développement international.",
+        "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€.",
+        "membre": "Olivier Lasseigne",
+        "adresse": "croissance-pme-innovation-industrielle"
+      },
+      {
+        "contexte": "PME de distribution spécialisée",
+        "situation": "Ventes stagnantes et organisation dépassée après un rachat.",
+        "intervention": "Optimisation de la production et du commercial, CRM, refonte du magasin, site e-commerce.",
+        "resultat": "Chiffre d'affaires en hausse de 30 % en 24 mois.",
+        "membre": "Frédéric Ploix",
+        "adresse": "croissance-distribution-specialisee"
+      },
+      {
+        "contexte": "Start-up de logiciel d'IA",
+        "situation": "Équipe d'ingénieurs sans expérience commerciale, marché nouveau.",
+        "intervention": "Lancement de la vente en ligne, puis des ventes directes aux grands groupes en 18 mois.",
+        "resultat": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés.",
+        "membre": "Frédéric Ploix",
+        "adresse": "lancement-commercial-logiciel-ia"
+      }
     ]
   },
   {
-    "cle": "retournement", "fichier": "retournement-entreprise.html", "court": "Retournement",
-    "h1": ["Redresser une entreprise", "en difficulté"],
+    "cle": "retournement",
+    "fichier": "retournement-entreprise.html",
+    "court": "Retournement",
+    "h1": [
+      "Redresser une entreprise",
+      "en difficulté"
+    ],
     "titre": "Retournement d'entreprise : redresser une PME ou une ETI | OPValue+",
     "description": "Trésorerie tendue, résultats en baisse : ce que fait un Operating Partner aux côtés du dirigeant pour redresser l'entreprise, à l'amiable ou en procédure.",
     "intro": "Les résultats décrochent, la trésorerie se tend, les fournisseurs et la banque deviennent plus exigeants. Un Operating Partner qui a déjà conduit des redressements travaille avec vous pour sécuriser la trésorerie, prioriser les actions et tenir le plan. Vous restez le dirigeant.",
-    "signes": ["L'EBITDA décroche depuis deux ou trois trimestres, sans explication conjoncturelle claire.", "La trésorerie se tend : découvert récurrent, retards de paiement aux fournisseurs ou aux organismes sociaux et fiscaux.", "Le carnet de commandes baisse et les marges sont sous pression.", "La banque, l'assureur-crédit ou des fournisseurs clés durcissent leurs conditions.", "Des cadres partent et le comité de direction ne tranche plus."],
-    "actions": [
-      ["Sécuriser la trésorerie", "Prévisionnel à 13 semaines, mesures d'urgence sur le cash, priorisation des paiements et dialogue avec la banque et les créanciers."],
-      ["Établir un diagnostic", "Identifier en quelques semaines ce qui détruit de la valeur : activités, clients, coûts, organisation."],
-      ["Choisir le bon cadre", "Négociation amiable, mandat ad hoc, conciliation ou sauvegarde : préparer les échanges avec les avocats, les mandataires et le tribunal de commerce."],
-      ["Piloter le plan", "Indicateurs suivis chaque mois, décisions tenues dans le temps, équipe de direction remobilisée."]
+    "signes": [
+      "L'EBITDA décroche depuis deux ou trois trimestres, sans explication conjoncturelle claire.",
+      "La trésorerie se tend : découvert récurrent, retards de paiement aux fournisseurs ou aux organismes sociaux et fiscaux.",
+      "Le carnet de commandes baisse et les marges sont sous pression.",
+      "La banque, l'assureur-crédit ou des fournisseurs clés durcissent leurs conditions.",
+      "Des cadres partent et le comité de direction ne tranche plus."
     ],
-    "cadre": [["Durée", "Les premières mesures de trésorerie se prennent dans les premières semaines. Le retour à l'équilibre demande en général de 6 à 18 mois."], ["Format", "Un Operating Partner référent travaille dans l'entreprise, à un rythme calé sur la situation de trésorerie."], ["Équipe mobilisée", "Le référent, une expertise finance ou opérations du collectif et un membre qui connaît votre secteur, en lien avec vos avocats."]],
+    "actions": [
+      [
+        "Sécuriser la trésorerie",
+        "Prévisionnel à 13 semaines, mesures d'urgence sur le cash, priorisation des paiements et dialogue avec la banque et les créanciers."
+      ],
+      [
+        "Établir un diagnostic",
+        "Identifier en quelques semaines ce qui détruit de la valeur : activités, clients, coûts, organisation."
+      ],
+      [
+        "Choisir le bon cadre",
+        "Négociation amiable, mandat ad hoc, conciliation ou sauvegarde : préparer les échanges avec les avocats, les mandataires et le tribunal de commerce."
+      ],
+      [
+        "Piloter le plan",
+        "Indicateurs suivis chaque mois, décisions tenues dans le temps, équipe de direction remobilisée."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Les premières mesures de trésorerie se prennent dans les premières semaines. Le retour à l'équilibre demande en général de 6 à 18 mois."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise, à un rythme calé sur la situation de trésorerie."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise finance ou opérations du collectif et un membre qui connaît votre secteur, en lien avec vos avocats."
+      ]
+    ],
     "exemples": [
-      { "contexte": "ETI industrielle détenue par un fonds", "situation": "Trésorerie tendue, ventes en baisse, crise mondiale de la supply chain.", "intervention": "Plan de transformation centré sur le cash, réorganisation commerciale, sécurisation des fournisseurs.", "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %.", "membre": "Nicolas Bally" },
-      { "contexte": "TPE de restauration en sauvegarde", "situation": "Activité en grave difficulté financière, dettes accumulées.", "intervention": "Pilotage de la procédure avec le dirigeant, négociation avec les fournisseurs, nouvelle activité en marque blanche.", "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds de commerce et 100 % des dettes apurées.", "membre": "Christophe Quille" },
-      { "contexte": "Business unit d'un groupe agroalimentaire", "situation": "Activité non rentable, opérations désorganisées, équipes démobilisées.", "intervention": "Réorganisation des opérations, renégociation des contrats, indicateurs de suivi.", "resultat": "Retour à la rentabilité en 18 mois.", "membre": "Frédéric Galliath" }
+      {
+        "contexte": "ETI industrielle détenue par un fonds",
+        "situation": "Trésorerie tendue, ventes en baisse, crise mondiale de la supply chain.",
+        "intervention": "Plan de transformation centré sur le cash, réorganisation commerciale, sécurisation des fournisseurs.",
+        "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %.",
+        "membre": "Nicolas Bally",
+        "adresse": "redressement-eti-industrielle-fonds"
+      },
+      {
+        "contexte": "TPE de restauration en sauvegarde",
+        "situation": "Activité en grave difficulté financière, dettes accumulées.",
+        "intervention": "Pilotage de la procédure avec le dirigeant, négociation avec les fournisseurs, nouvelle activité en marque blanche.",
+        "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds de commerce et 100 % des dettes apurées.",
+        "membre": "Christophe Quille",
+        "adresse": "sauvegarde-cession-restauration"
+      },
+      {
+        "contexte": "Business unit d'un groupe agroalimentaire",
+        "situation": "Activité non rentable, opérations désorganisées, équipes démobilisées.",
+        "intervention": "Réorganisation des opérations, renégociation des contrats, indicateurs de suivi.",
+        "resultat": "Retour à la rentabilité en 18 mois.",
+        "membre": "Frédéric Galliath",
+        "adresse": "redressement-direction-regionale"
+      }
     ]
   },
   {
-    "cle": "cession", "fichier": "cession-transmission-entreprise.html", "court": "Cession et transmission",
-    "h1": ["Préparer la cession ou la transmission", "de votre entreprise"],
+    "cle": "cession",
+    "fichier": "cession-transmission-entreprise.html",
+    "court": "Cession et transmission",
+    "h1": [
+      "Préparer la cession ou la transmission",
+      "de votre entreprise"
+    ],
     "titre": "Préparer la cession ou la transmission de son entreprise | OPValue+",
     "description": "Valorisation, mise en ordre, choix des acquéreurs, transition : ce que fait un Operating Partner pour préparer la cession ou la transmission d'une PME ou d'une ETI.",
     "intro": "Vous envisagez de vendre ou de transmettre, et l'entreprise n'est pas encore prête. Un Operating Partner travaille avec vous en amont sur la valeur et l'organisation, pendant le processus, puis dans la transition avec le repreneur, en complément de votre conseil M&A.",
-    "signes": ["L'activité repose encore largement sur le dirigeant.", "Le prix attendu n'a pas été confronté au marché.", "Les comptes, les contrats ou les sujets juridiques demandent une mise en ordre.", "Aucun successeur ni acquéreur n'est identifié.", "Une offre arrive alors que rien n'est préparé."],
-    "actions": [
-      ["Fixer une valeur réaliste", "Valorisation de l'entreprise et échange avec vous sur ce que le marché peut accepter."],
-      ["Préparer l'entreprise", "Organisation moins dépendante du dirigeant, comptes et contrats en ordre, points faibles traités avant les audits."],
-      ["Conduire le processus", "Dossier de présentation, recherche d'acquéreurs, négociations, avec votre conseil M&A et vos avocats."],
-      ["Réussir la transition", "Passage de relais avec le repreneur ou le successeur, équipes informées, premiers mois suivis."]
+    "signes": [
+      "L'activité repose encore largement sur le dirigeant.",
+      "Le prix attendu n'a pas été confronté au marché.",
+      "Les comptes, les contrats ou les sujets juridiques demandent une mise en ordre.",
+      "Aucun successeur ni acquéreur n'est identifié.",
+      "Une offre arrive alors que rien n'est préparé."
     ],
-    "cadre": [["Durée", "Elle dépend du niveau de préparation. Dans l'exemple ci-dessous, la vente a pris 9 mois, de la mise sur le marché à la signature."], ["Format", "Un Operating Partner référent travaille avec vous, sans commission sur la transaction."], ["Équipe mobilisée", "Le référent, une expertise finance ou M&A du collectif et un membre qui connaît votre secteur, avec votre conseil M&A et vos avocats."]],
+    "actions": [
+      [
+        "Fixer une valeur réaliste",
+        "Valorisation de l'entreprise et échange avec vous sur ce que le marché peut accepter."
+      ],
+      [
+        "Préparer l'entreprise",
+        "Organisation moins dépendante du dirigeant, comptes et contrats en ordre, points faibles traités avant les audits."
+      ],
+      [
+        "Conduire le processus",
+        "Dossier de présentation, recherche d'acquéreurs, négociations, avec votre conseil M&A et vos avocats."
+      ],
+      [
+        "Réussir la transition",
+        "Passage de relais avec le repreneur ou le successeur, équipes informées, premiers mois suivis."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Elle dépend du niveau de préparation. Dans l'exemple ci-dessous, la vente a pris 9 mois, de la mise sur le marché à la signature."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille avec vous, sans commission sur la transaction."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise finance ou M&A du collectif et un membre qui connaît votre secteur, avec votre conseil M&A et vos avocats."
+      ]
+    ],
     "exemples": [
-      { "contexte": "PME de logiciels", "situation": "Marché de niche, peu d'acquéreurs, société non préparée à la vente.", "intervention": "Valorisation, mise en ordre des comptes et du juridique, dossier de vente, recherche d'acquéreurs, négociations.", "resultat": "Entreprise cédée en 9 mois, à un prix réaliste.", "membre": "Christophe Quille" },
-      { "contexte": "TPE de restauration", "situation": "Entreprise sortie de sauvegarde, à céder dans de bonnes conditions.", "intervention": "Redressement de l'activité et préparation de la cession du fonds de commerce.", "resultat": "Fonds cédé 5 ans après l'entrée en sauvegarde, 100 % des dettes apurées.", "membre": "Christophe Quille" }
+      {
+        "contexte": "PME de logiciels",
+        "situation": "Marché de niche, peu d'acquéreurs, société non préparée à la vente.",
+        "intervention": "Valorisation, mise en ordre des comptes et du juridique, dossier de vente, recherche d'acquéreurs, négociations.",
+        "resultat": "Entreprise cédée en 9 mois, à un prix réaliste.",
+        "membre": "Christophe Quille",
+        "adresse": "cession-pme-logiciels"
+      },
+      {
+        "contexte": "TPE de restauration",
+        "situation": "Entreprise sortie de sauvegarde, à céder dans de bonnes conditions.",
+        "intervention": "Redressement de l'activité et préparation de la cession du fonds de commerce.",
+        "resultat": "Fonds cédé 5 ans après l'entrée en sauvegarde, 100 % des dettes apurées.",
+        "membre": "Christophe Quille",
+        "adresse": "sauvegarde-cession-restauration"
+      }
     ]
   }
 ]

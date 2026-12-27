@@ -1,5 +1,14 @@
 # Journal des versions
 
+## 5.0.0-preprod.6 (27/12/2026)
+- Menu : Vos situations, Expertises et secteurs, Le collectif, Ressources
+- « Exemples de missions » devient « Cas clients » sur tout le site. L'ancienne adresse references.html renvoie vers cas-clients.html
+- Une page par cas client (32 pages) : situation de départ, intervention, résultat, image de partage LinkedIn
+- Page Expertises et secteurs : neuf expertises avec les membres et des cas clients, puis les secteurs. Titres de page sur 2 lignes au plus sur ordinateur
+- Page Operating Partner : définition OPValue+, identification des points faibles, suivi des résultats, certification par l'Operating Partners Academy
+- Ressources : page Publications, articles « Copilote de rallye » et « Étiopathe » ; la revue de presse devient « Revue de presse et interventions »
+- Pied de page en colonnes alignées
+
 ## 5.0.0-preprod.5 (27/12/2026)
 - Pages Operating Partner, Notre démarche, L'équipe, Exemples de missions, Secteurs et Revue de presse
 - Exemples de missions : filtres par secteur, par situation et par membre, sans nom de client ni décompte

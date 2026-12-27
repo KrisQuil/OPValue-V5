@@ -3,18 +3,21 @@
     "secteur": "Industrie · Actionnaire private equity",
     "chiffre": "+70 %",
     "mesure": "de prises de commandes",
-    "contexte": "Business unit en crise de supply chain : cash-flow opérationnel redevenu positif en moins de 6 mois."
+    "contexte": "Business unit en crise de supply chain : cash-flow opérationnel redevenu positif en moins de 6 mois.",
+    "adresse": "redressement-eti-industrielle-fonds"
   },
   {
     "secteur": "Conseil · PME de 21 M€",
     "chiffre": "+1,4 M€",
     "mesure": "de résultat en 24 mois",
-    "contexte": "De –0,4 M€ à +1 M€ de résultat, et de 21 à 25 M€ de chiffre d'affaires, après la refonte de l'organisation."
+    "contexte": "De –0,4 M€ à +1 M€ de résultat, et de 21 à 25 M€ de chiffre d'affaires, après la refonte de l'organisation.",
+    "adresse": "redressement-pme-conseil"
   },
   {
     "secteur": "Logiciel · Cession",
     "chiffre": "9 mois",
     "mesure": "de la mise sur le marché à la signature",
-    "contexte": "Marché de niche, peu d'acquéreurs, société non préparée : cession conclue à un prix réaliste."
+    "contexte": "Marché de niche, peu d'acquéreurs, société non préparée : cession conclue à un prix réaliste.",
+    "adresse": "cession-pme-logiciels"
   }
 ]

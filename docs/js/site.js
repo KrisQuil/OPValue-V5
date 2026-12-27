@@ -94,7 +94,7 @@
     voies.forEach(function (v) { io.observe(v); });
   });
 
-  // Exemples de missions : filtres, repris dans l'adresse de la page
+  // Cas clients : filtres, repris dans l'adresse de la page
   tous('[data-filtres]').forEach(function (f) {
     var lignes = tous('.missions li'), aucun = document.querySelector('.aucun'), cles = ['secteur', 'situation', 'membre'];
     var params = new URLSearchParams(window.location.search);

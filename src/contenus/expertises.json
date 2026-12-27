@@ -1,0 +1,130 @@
+[
+ {
+  "id": "strategie",
+  "icone": "strategie",
+  "nom": "Stratégie et modèle économique",
+  "texte": "Choix des priorités, repositionnement, évolution de l'offre et du modèle.",
+  "membres": [
+   "bdp",
+   "fg",
+   "fp"
+  ],
+  "cas": [
+   "pivot-startup-e-commerce",
+   "transformation-restauration-collective"
+  ]
+ },
+ {
+  "id": "commercial",
+  "icone": "croissance",
+  "nom": "Vente et marketing",
+  "texte": "Organisation commerciale, mise sur le marché, prix, vente en ligne.",
+  "membres": [
+   "bdp",
+   "fg",
+   "fp",
+   "ol"
+  ],
+  "cas": [
+   "croissance-distribution-specialisee",
+   "lancement-commercial-logiciel-ia"
+  ]
+ },
+ {
+  "id": "operations",
+  "icone": "engagement",
+  "nom": "Opérations, R&D et passage à l'échelle",
+  "texte": "Performance industrielle, ingénierie, supply chain, structuration de la croissance.",
+  "membres": [
+   "nb",
+   "ol"
+  ],
+  "cas": [
+   "performance-business-unit-industrielle",
+   "croissance-pme-innovation-industrielle"
+  ]
+ },
+ {
+  "id": "pilotage",
+  "icone": "finance",
+  "nom": "Finance et pilotage",
+  "texte": "Trésorerie, indicateurs, plan financier, suivi de la performance.",
+  "membres": [
+   "cq",
+   "fg"
+  ],
+  "cas": [
+   "audit-strategique-tpe-conseil",
+   "integration-startup-grand-groupe"
+  ]
+ },
+ {
+  "id": "acquisitions",
+  "icone": "transmission",
+  "nom": "Fusions, acquisitions et cessions",
+  "texte": "Préparation de l'entreprise, valorisation, recherche de cibles ou d'acquéreurs, négociation.",
+  "membres": [
+   "bdp",
+   "cq",
+   "nb"
+  ],
+  "cas": [
+   "cession-pme-logiciels",
+   "rachat-pme-negoce-par-dirigeant"
+  ]
+ },
+ {
+  "id": "restructuration",
+  "icone": "resilience",
+  "nom": "Retournement et restructuration",
+  "texte": "Plan de redressement, relations avec les créanciers, mandat ad hoc, sauvegarde.",
+  "membres": [
+   "cq"
+  ],
+  "cas": [
+   "sauvegarde-cession-restauration",
+   "redressement-pme-conseil"
+  ]
+ },
+ {
+  "id": "organisation",
+  "icone": "leadership",
+  "nom": "Organisation et management",
+  "texte": "Comité de direction, gouvernance, répartition des responsabilités, conduite du changement.",
+  "membres": [
+   "cq",
+   "fg"
+  ],
+  "cas": [
+   "redressement-pme-conseil",
+   "organisation-services-petite-enfance"
+  ]
+ },
+ {
+  "id": "export",
+  "icone": "international",
+  "nom": "Développement international",
+  "texte": "Entrée sur un marché étranger, création de filiale, partenariats.",
+  "membres": [
+   "bdp",
+   "nb"
+  ],
+  "cas": [
+   "lancement-medtech-etats-unis",
+   "creation-filiale-americaine-medtech"
+  ]
+ },
+ {
+  "id": "ia",
+  "icone": "innovation",
+  "nom": "Intelligence artificielle et e-commerce",
+  "texte": "Formation des dirigeants, feuille de route, premiers projets, vente en ligne.",
+  "membres": [
+   "fp"
+  ],
+  "cas": [
+   "feuille-de-route-ia-eti",
+   "pivot-startup-e-commerce"
+  ]
+ }
+]
