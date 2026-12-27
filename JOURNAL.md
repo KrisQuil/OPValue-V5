@@ -1,5 +1,16 @@
 # Journal des versions
 
+## 5.0.0-preprod.3 (27/12/2026)
+- Logo officiel, tiré du fichier « Logo OPV+ fond bleu » en 2000 × 600, dans l'en-tête et le pied de page (version marine sur fond clair, blanche sur fond sombre)
+- Parcours : la ligne se trace à l'arrivée, puis se colore jusqu'à l'étape choisie
+- Parcours : le bloc explicatif change au clic uniquement
+
+## 5.0.0-preprod.2 (26/12/2026)
+- Pages Croissance, Retournement, Cession et transmission
+- Page Contact : formulaire « Vous êtes » / « Votre situation » et coordonnées des six membres. Aucun envoi en préproduction.
+- Questions fréquentes : 9 questions ajoutées sur la croissance, le retournement et la cession
+- Accueil : le texte d'introduction ne passe plus sur la photo sur tablette
+
 ## 5.0.0-preprod.1 (26/12/2026)
 - Nouvelle page d'accueil, sur la base de la maquette V3
 - Pages Dirigeant et Investisseur : parcours, 9 situations, questions fréquentes

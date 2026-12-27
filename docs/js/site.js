@@ -71,18 +71,45 @@
     dessiner(); ancre(); window.addEventListener('hashchange', ancre);
   });
 
-  // Parcours
+  // Parcours : la ligne se trace à l'arrivée, puis se colore jusqu'à l'étape cliquée
   tous('[data-parcours]').forEach(function (z) {
-    var etapes = tous('.etape', z), details = tous('.detail', z);
-    var choisir = function (k) {
-      etapes.forEach(function (e, i) { e.classList.toggle('actif', i === k); if (i === k) e.setAttribute('aria-current', 'step'); else e.removeAttribute('aria-current'); });
-      details.forEach(function (d, i) { d.classList.toggle('actif', i === k); });
+    var details = tous('.detail', z), voies = tous('.voie', z);
+    var choisir = function (cible) {
+      voies.forEach(function (v) {
+        var etapes = tous('.etape', v), k = etapes.indexOf(cible);
+        v.style.setProperty('--p', k > 0 ? k / (etapes.length - 1) : 0);
+        etapes.forEach(function (e, i) { e.classList.toggle('actif', i === k); e.classList.toggle('passee', i < k); if (i === k) e.setAttribute('aria-current', 'step'); else e.removeAttribute('aria-current'); });
+      });
+      details.forEach(function (d) { d.classList.toggle('actif', '#' + d.id === cible.getAttribute('href')); });
     };
-    etapes.forEach(function (e, k) {
-      e.addEventListener('click', function (ev) { ev.preventDefault(); choisir(k); if (window.innerWidth <= 760) details[k].scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'center' }); });
-      e.addEventListener('pointerenter', function (ev) { if (ev.pointerType === 'mouse') choisir(k); });
-      e.addEventListener('focus', function () { if (e.matches(':focus-visible')) choisir(k); });
+    tous('.etape', z).forEach(function (e) {
+      e.addEventListener('click', function (ev) {
+        ev.preventDefault(); choisir(e);
+        if (window.innerWidth <= 760) z.querySelector('.detail.actif').scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'center' });
+      });
     });
-    choisir(0);
+    choisir(z.querySelector('.etape'));
+    if (reduit || !('IntersectionObserver' in window)) { voies.forEach(function (v) { v.classList.add('vu'); }); return; }
+    var io = new IntersectionObserver(function (l) { l.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('vu'); io.unobserve(x.target); } }); }, { threshold: 0.3 });
+    voies.forEach(function (v) { io.observe(v); });
   });
+
+  // Formulaire de contact
+  var f = document.getElementById('formulaire');
+  if (f) {
+    var params = new URLSearchParams(window.location.search), retour = f.querySelector('.retour');
+    var o = f.querySelector('option[data-cle="' + (params.get('situation') || '').replace(/[^a-z]/g, '') + '"]'); if (o) o.selected = true;
+    f.elements.t.value = Date.now(); f.elements.origine.value = document.referrer.slice(0, 200);
+    var dire = function (texte, erreur) { retour.textContent = texte; retour.classList.toggle('erreur', !!erreur); };
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var invalide = ['nom', 'email', 'message'].map(function (n) { return f.elements[n]; }).filter(function (c) { var ko = !c.value.trim() || !c.checkValidity(); c.setAttribute('aria-invalid', ko); return ko; })[0];
+      if (invalide) { dire(invalide.name === 'email' && invalide.value.trim() ? "L’adresse e-mail ne semble pas valide." : 'Merci de renseigner votre nom, votre e-mail et votre message.', true); invalide.focus(); return; }
+      if (f.hasAttribute('data-preprod')) { dire('Préproduction : le formulaire est complet, mais aucun message n’est envoyé.'); return; }
+      var b = f.querySelector('button'); b.disabled = true; dire('Envoi en cours…');
+      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } }).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j.ok) throw new Error(); f.reset(); dire('Votre message est envoyé. Un associé vous répondra.');
+      }).catch(function () { dire('L’envoi n’a pas abouti. Vous pouvez écrire directement à l’un des membres, dont l’adresse figure sur cette page.', true); }).then(function () { b.disabled = false; });
+    });
+  }
 })();

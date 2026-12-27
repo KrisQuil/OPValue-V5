@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contacter un Operating Partner | OPValue+</title>
-<meta name="description" content="Contacter un Operating Partner.">
+<meta name="description" content="Écrire au collectif OPValue+ ou contacter directement l’un des six Operating Partners.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="OPValue+">
-<meta property="og:title" content="Contacter un Operating Partner | OPValue+"><meta property="og:description" content="Contacter un Operating Partner.">
+<meta property="og:title" content="Contacter un Operating Partner | OPValue+"><meta property="og:description" content="Écrire au collectif OPValue+ ou contacter directement l’un des six Operating Partners.">
 <meta property="og:url" content="https://opvalueplus.com/contact.html"><meta property="og:image" content="https://opvalueplus.com/images/og-image.jpg">
 <link rel="icon" href="images/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preload" href="polices/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=5.0.0-preprod.1">
+<link rel="stylesheet" href="css/site.css?v=5.0.0-preprod.3">
 <script>(function(d){d.classList.add('js');try{var r=sessionStorage.getItem('opv-rideau');if(r){sessionStorage.removeItem('opv-rideau');d.classList.add('arrivee','arrivee-'+(r==='inv'?'inv':'dg'))}}catch(e){}})(document.documentElement)</script>
-<script src="js/site.js?v=5.0.0-preprod.1" defer></script>
+<script src="js/site.js?v=5.0.0-preprod.3" defer></script>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"OPValue+","url":"https://opvalueplus.com/","logo":"https://opvalueplus.com/images/apple-touch-icon.png","description":"Collectif d'anciens dirigeants, Operating Partners auprès des dirigeants et des investisseurs de PME et d'ETI.","areaServed":"FR"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://opvalueplus.com/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://opvalueplus.com/contact.html"}]}]</script>
 </head>
 <body class="">
@@ -21,7 +21,7 @@
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="entete">
   <div class="entete-in">
-    <a class="logo" href="./" aria-label="OPValue+, accueil"><span class="fin">OP</span><span class="gras">Value</span><span class="gras plus">+</span></a>
+    <a class="logo" href="./" aria-label="OPValue+, accueil"><img class="logo-clair" src="images/logo-opvalue-clair.webp" alt="" width="681" height="180"><img class="logo-sombre" src="images/logo-opvalue-sombre.webp" alt="" width="681" height="180"></a>
     <nav class="nav" aria-label="Navigation principale"><ul>
         <li class="entree">
           <button type="button" class="nav-lien" aria-expanded="false" aria-controls="mega-0">Vos situations<svg class="chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -52,13 +52,23 @@
   </div>
 </header>
 <main id="contenu">
-<section class="tete"><div class="large"><nav class="fil" aria-label="Fil d’Ariane"><ol><li><a href="./">Accueil</a></li><li aria-current="page">Contact</li></ol></nav><h1><span class="fin">Contacter</span> <span class="gras">un Operating Partner</span></h1></div></section><section class="bloc"><div class="moyen preparation"><p>Page en préparation. Sections prévues :</p><ol><li>Écrire au collectif</li><li>Contacter directement un membre</li></ol></div></section>
+<section class="tete"><div class="large"><nav class="fil" aria-label="Fil d’Ariane"><ol><li><a href="./">Accueil</a></li><li aria-current="page">Contact</li></ol></nav><h1><span class="fin">Contacter</span> <span class="gras">un Operating Partner</span></h1><p class="chapo">Un associé lit chaque demande et compose l’équipe adaptée à votre situation. Le premier échange est gratuit, confidentiel et sans engagement.</p></div></section><section class="bloc"><div class="large contact-grille"><div><h2><span class="fin">Écrire</span> <span class="gras">au collectif</span></h2>
+<form class="formulaire" id="formulaire" method="post" action="contact.html" data-preprod novalidate>
+<div class="champ"><label for="c-profil">Vous êtes</label><select id="c-profil" name="profil"><option value="">Choisir</option><option value="Dirigeant">Dirigeant</option><option value="Investisseur">Investisseur</option><option value="Conseil ou prescripteur">Conseil ou prescripteur</option><option value="Autre">Autre</option></select></div>
+<div class="champ"><label for="c-sujet">Votre situation</label><select id="c-sujet" name="sujet"><option value="">Choisir</option><option value="Croissance à structurer" data-cle="croissance">Croissance à structurer</option><option value="Tension ou retournement" data-cle="retournement">Tension ou retournement</option><option value="Cession ou transmission" data-cle="cession">Cession ou transmission</option><option value="Acquisition ou intégration" data-cle="acquisition">Acquisition ou intégration</option><option value="Investissement ou suivi d’une participation" data-cle="investissement">Investissement ou suivi d’une participation</option><option value="Autre situation" data-cle="autre">Autre situation</option></select></div>
+<div class="champ"><label for="c-nom">Nom</label><input id="c-nom" name="nom" type="text" required autocomplete="name"></div><div class="champ"><label for="c-email">E-mail</label><input id="c-email" name="email" type="email" required autocomplete="email"></div><div class="champ"><label for="c-societe">Société <span>(facultatif)</span></label><input id="c-societe" name="societe" type="text" autocomplete="organization"></div>
+<div class="champ entier"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="5" required></textarea></div>
+<div class="piege" aria-hidden="true"><label for="c-site">Ne pas remplir</label><input id="c-site" name="site_web" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="t"><input type="hidden" name="origine">
+<div class="entier"><button class="bouton" type="submit">Envoyer</button><p class="retour" role="status"></p></div>
+</form></div>
+<div><h2><span class="fin">Contacter directement</span> <span class="gras">un membre</span></h2><ul class="annuaire"><li><img src="images/portraits/bdp.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Bertrand Le Conte de Poly</h3><a href="mailto:bertrand.depoly@opvalueplus.com">bertrand.depoly@opvalueplus.com</a><p><a href="tel:+33752060204">+33 7 52 06 02 04</a><a href="https://www.linkedin.com/in/bertrand-de-poly/" rel="noopener" target="_blank" aria-label="LinkedIn de Bertrand Le Conte de Poly">LinkedIn</a></p></div></li><li><img src="images/portraits/cq.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Christophe Quille</h3><a href="mailto:christophe.quille@opvalueplus.com">christophe.quille@opvalueplus.com</a><p><a href="tel:+33661764681">+33 6 61 76 46 81</a><a href="https://www.linkedin.com/in/christophe-quille-55866a104/" rel="noopener" target="_blank" aria-label="LinkedIn de Christophe Quille">LinkedIn</a></p></div></li><li><img src="images/portraits/fg.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Frédéric Galliath</h3><a href="mailto:frederic.galliath@opvalueplus.com">frederic.galliath@opvalueplus.com</a><p><a href="tel:+33674580979">+33 6 74 58 09 79</a><a href="https://www.linkedin.com/in/fredericgalliath-130b814a/" rel="noopener" target="_blank" aria-label="LinkedIn de Frédéric Galliath">LinkedIn</a></p></div></li><li><img src="images/portraits/fp.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Frédéric Ploix</h3><a href="mailto:frederic.ploix@opvalueplus.com">frederic.ploix@opvalueplus.com</a><p><a href="tel:+33616763462">+33 6 16 76 34 62</a><a href="https://www.linkedin.com/in/fredericploix/" rel="noopener" target="_blank" aria-label="LinkedIn de Frédéric Ploix">LinkedIn</a></p></div></li><li><img src="images/portraits/nb.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Nicolas Bally</h3><a href="mailto:nicolas.bally@opvalueplus.com">nicolas.bally@opvalueplus.com</a><p><a href="tel:+41782101315">+41 782 10 13 15</a><a href="https://www.linkedin.com/in/nicolasbally/" rel="noopener" target="_blank" aria-label="LinkedIn de Nicolas Bally">LinkedIn</a></p></div></li><li><img src="images/portraits/ol.webp" alt="" width="160" height="160" loading="lazy"><div><h3>Olivier Lasseigne</h3><a href="mailto:olivier.lasseigne@opvalueplus.com">olivier.lasseigne@opvalueplus.com</a><p><a href="tel:+33626946230">+33 6 26 94 62 30</a><a href="https://www.linkedin.com/in/olivierlasseigne/" rel="noopener" target="_blank" aria-label="LinkedIn de Olivier Lasseigne">LinkedIn</a></p></div></li></ul></div></div></section>
 </main>
 
 <footer class="pied"><div class="large">
-  <div class="pied-haut"><a class="logo" href="./" aria-label="OPValue+, accueil"><span class="fin">OP</span><span class="gras">Value</span><span class="gras plus">+</span></a>
+  <div class="pied-haut"><a class="logo" href="./" aria-label="OPValue+, accueil"><img class="logo-sombre" src="images/logo-opvalue-sombre.webp" alt="" width="681" height="180"></a>
   <nav aria-label="Pied de page"><ul><li><a href="dirigeant.html">Dirigeant</a></li><li><a href="investisseur.html">Investisseur</a></li><li><a href="operating-partner.html">Operating Partner</a></li><li><a href="offre.html">Notre démarche</a></li><li><a href="equipe.html">L’équipe</a></li><li><a href="secteurs.html">Secteurs et expertises</a></li><li><a href="references.html">Exemples de missions</a></li><li><a href="questions-frequentes.html">Questions fréquentes</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div>
-  <p class="pied-bas"><span>© 2026 OPValue+</span><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Politique de confidentialité</a><span>Préproduction 5.0.0-preprod.1 du 26/12/2026</span></p>
+  <p class="pied-bas"><span>© 2026 OPValue+</span><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Politique de confidentialité</a><span>Préproduction 5.0.0-preprod.3 du 27/12/2026</span></p>
 </div></footer>
 </body>
 </html>

@@ -12,7 +12,8 @@ export function gabarits(c, html) {
     return `<svg viewBox="0 0 24 24" width="${k}" height="${k}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${c.icones[n]}"/></svg>`;
   };
   const fleche = '<span class="fleche" aria-hidden="true">→</span>';
-  const logo = '<span class="fin">OP</span><span class="gras">Value</span><span class="gras plus">+</span>';
+  const img = (v, l, h) => `<img class="logo-${v}" src="images/logo-opvalue-${v}.webp" alt="" width="${l}" height="${h}">`;
+  const logoClair = img('clair', 681, 180), logoSombre = img('sombre', 681, 180);
   const h2 = (d, id = '') => `<h2${id ? ` id="${id}"` : ''}>${duo(d)}</h2>`;
   const puces = (l) => `<ul class="puces">${l.map((x) => `<li>${t(x)}</li>`).join('')}</ul>`;
 
@@ -33,7 +34,7 @@ export function gabarits(c, html) {
 <a class="evitement" href="#contenu">Aller au contenu</a>
 <header class="entete">
   <div class="entete-in">
-    <a class="logo" href="./" aria-label="OPValue+, accueil">${logo}</a>
+    <a class="logo" href="./" aria-label="OPValue+, accueil">${logoClair}${logoSombre}</a>
     <nav class="nav" aria-label="Navigation principale"><ul>${S.menu.map((m, i) => m.lien ? `<li class="entree"><a class="nav-lien" href="${m.lien}">${t(m.nom)}</a></li>` : mega(m, i)).join('')}</ul></nav>
     <a class="bouton bouton-entete" href="contact.html">Prendre contact</a>
     <details class="mobile"><summary aria-label="Menu"><span></span><span></span><span></span></summary><nav aria-label="Navigation mobile"><ul>${mobile}<li><a class="bouton" href="contact.html">Prendre contact</a></li></ul></nav></details>
@@ -41,7 +42,7 @@ export function gabarits(c, html) {
 </header>`;
   const pied = `
 <footer class="pied"><div class="large">
-  <div class="pied-haut"><a class="logo" href="./" aria-label="OPValue+, accueil">${logo}</a>
+  <div class="pied-haut"><a class="logo" href="./" aria-label="OPValue+, accueil">${logoSombre}</a>
   <nav aria-label="Pied de page"><ul>${[['Dirigeant', 'dirigeant.html'], ['Investisseur', 'investisseur.html'], ['Operating Partner', 'operating-partner.html'], ['Notre démarche', 'offre.html'], ["L'équipe", 'equipe.html'], ['Secteurs et expertises', 'secteurs.html'], ['Exemples de missions', 'references.html'], ['Questions fréquentes', 'questions-frequentes.html'], ['Contact', 'contact.html']].map(([n, l]) => `<li><a href="${l}">${t(n)}</a></li>`).join('')}</ul></nav></div>
   <p class="pied-bas"><span>© 2026 OPValue+</span><a href="mentions-legales.html">Mentions légales</a><a href="politique-confidentialite.html">Politique de confidentialité</a>${S.preprod ? `<span>Préproduction ${S.version} du ${S.date}</span>` : ''}</p>
 </div></footer>`;
@@ -110,7 +111,7 @@ ${pied}
 </div></section>`;
   };
 
-  const voie = (liste, tension) => `<ol class="voie${tension ? ' tension' : ''}" style="--n:${liste.length}">${liste.map((e) => `<li><a class="etape${e.tension ? ' en-tension' : ''}" href="#${e.id}"><span class="point">${ico(e.icone, 20)}</span><span>${t(e.nom)}</span></a></li>`).join('')}</ol>`;
+  const voie = (liste, tension) => `<ol class="voie${tension ? ' tension' : ''}" style="--n:${liste.length}">${liste.map((e, i) => `<li style="--i:${i}"><a class="etape${e.tension ? ' en-tension' : ''}" href="#${e.id}"><span class="point">${ico(e.icone, 20)}</span><span>${t(e.nom)}</span></a></li>`).join('')}</ol>`;
   const parcours = (p, titre) => {
     const tous = [...p.etapes, ...p.tensions.map((e) => ({ ...e, tension: true }))];
     return `<section class="bloc" id="parcours"><div class="large" data-parcours>
@@ -128,7 +129,8 @@ ${pied}
 
   const questions = (l) => `<div class="faq">${l.map((q) => `<details><summary><h3>${t(q.question)}</h3><span class="signe" aria-hidden="true"></span></summary><p>${t(q.reponse)}</p></details>`).join('')}</div>`;
   const faq = (cle, titre) => `<section class="bloc" id="questions"><div class="moyen"><div class="titre-lien">${h2(titre)}<a class="lien" href="questions-frequentes.html">Toutes les questions fréquentes ${fleche}</a></div>${questions(c.faq.filter((q) => q.page === cle))}</div></section>`;
-  const contact = `<section class="bloc nuit appel" id="contact"><div class="moyen">${h2(['Prendre contact avec', 'un Operating Partner'])}<p>Un associé lit chaque demande et compose l’équipe adaptée à votre situation. Le premier échange est gratuit et sans engagement.</p><a class="bouton" href="contact.html">Prendre contact</a></div></section>`;
+  const appel = (cle) => `<section class="bloc nuit appel" id="contact"><div class="moyen">${h2(['Prendre contact avec', 'un Operating Partner'])}<p>Un associé lit chaque demande et compose l’équipe adaptée à votre situation. Le premier échange est gratuit et sans engagement.</p><a class="bouton" href="contact.html${cle ? '?situation=' + cle : ''}">Prendre contact</a></div></section>`;
+  const contact = appel('');
 
   const pages = {};
   const ajouter = (o) => { pages[o.fichier] = page(o); };
@@ -176,13 +178,43 @@ ${contact}`,
     'Operating Partner pour fonds, family office et business angel | OPValue+', "Due diligence opérationnelle, 100 premiers jours, pilotage, retournement, sortie : un Operating Partner auprès de vos participations.");
 
   // ---------- Questions fréquentes ----------
-  const themes = [['metier', ['Le métier', "d'Operating Partner"]], ['dirigeants', ['Questions', 'des dirigeants']], ['investisseurs', ['Questions', 'des investisseurs']], ['mission', ['Mission', 'et rémunération']]];
+  const themes = [['metier', ['Le métier', "d'Operating Partner"]], ['dirigeants', ['Questions', 'des dirigeants']], ['investisseurs', ['Questions', 'des investisseurs']], ['situations', ['Croissance, retournement', 'et cession']], ['mission', ['Mission', 'et rémunération']]];
   ajouter({
     fichier: 'questions-frequentes.html', fil: [['Questions fréquentes', 'questions-frequentes.html']],
     titre: "Questions fréquentes sur l'Operating Partner | OPValue+", description: "Rôle, différences avec un consultant ou un manager de transition, déroulement d'une mission, rémunération : les réponses des Operating Partners d'OPValue+.",
     corps: tetePage([['Questions fréquentes', 'questions-frequentes.html']], ['Questions fréquentes', "sur l'Operating Partner"], "Le métier, le déroulement d'une mission, la rémunération, et les questions propres aux dirigeants et aux investisseurs.")
       + `<div class="bloc"><div class="moyen themes">${themes.map(([k, titre]) => `<section id="${k}">${h2(titre)}${questions(c.faq.filter((q) => q.theme === k))}</section>`).join('')}</div></div>` + contact,
   });
+
+  // ---------- Pages de situation ----------
+  for (const p of c['pages-situation']) {
+    const fil = [['Dirigeant', 'dirigeant.html'], [p.court, p.fichier]];
+    ajouter({ fichier: p.fichier, fil, titre: p.titre, description: p.description,
+      corps: tetePage(fil, p.h1, p.intro)
++ `<section class="bloc"><div class="large deux">${h2(['Les signes', 'à repérer'])}${puces(p.signes)}</div></section>
+<section class="bloc gris"><div class="large">${h2(['Ce que fait', "l'Operating Partner"])}<ol class="actions-op">${p.actions.map(([a, b]) => `<li><h3>${t(a)}</h3><p>${t(b)}</p></li>`).join('')}</ol></div></section>
+<section class="bloc"><div class="large">${h2(['Durée, format', 'et équipe mobilisée'])}<dl class="cadre">${p.cadre.map(([a, b]) => `<div><dt>${t(a)}</dt><dd>${t(b)}</dd></div>`).join('')}</dl></div></section>
+<section class="bloc gris"><div class="large"><div class="titre-lien">${h2(['Exemples', 'de missions'])}<a class="lien" href="references.html">Voir tous les exemples ${fleche}</a></div>
+<div class="cartes ${p.exemples.length === 2 ? 'deux-cartes' : 'trois'}">${p.exemples.map((x) => `<article class="carte cas"><h3>${t(x.contexte)}</h3><dl><dt>Situation</dt><dd>${t(x.situation)}</dd><dt>Intervention</dt><dd>${t(x.intervention)}</dd><dt>Résultat</dt><dd class="fort">${t(x.resultat)}</dd></dl><p class="secteur">${t(x.membre)}</p></article>`).join('')}</div></div></section>`
++ faq(p.cle, ['Questions', 'fréquentes']) + appel(p.cle) });
+  }
+
+  // ---------- Contact ----------
+  const champ = (id, nom, type, requis, auto) => `<div class="champ"><label for="c-${id}">${t(nom)}${requis ? '' : ' <span>(facultatif)</span>'}</label><input id="c-${id}" name="${id}" type="${type}"${requis ? ' required' : ''} autocomplete="${auto}"></div>`;
+  const liste = (id, nom, options) => `<div class="champ"><label for="c-${id}">${t(nom)}</label><select id="c-${id}" name="${id}"><option value="">Choisir</option>${options.map(([k, n]) => `<option value="${t(n)}"${k ? ` data-cle="${k}"` : ''}>${t(n)}</option>`).join('')}</select></div>`;
+  ajouter({ fichier: 'contact.html', fil: [['Contact', 'contact.html']], titre: 'Contacter un Operating Partner | OPValue+', description: "Écrire au collectif OPValue+ ou contacter directement l'un des six Operating Partners.",
+    corps: tetePage([['Contact', 'contact.html']], ['Contacter', 'un Operating Partner'], "Un associé lit chaque demande et compose l'équipe adaptée à votre situation. Le premier échange est gratuit, confidentiel et sans engagement.")
++ `<section class="bloc"><div class="large contact-grille"><div>${h2(['Écrire', 'au collectif'])}
+<form class="formulaire" id="formulaire" method="post" action="${S.preprod ? 'contact.html' : 'contact.php'}"${S.preprod ? ' data-preprod' : ''} novalidate>
+${liste('profil', 'Vous êtes', [['', 'Dirigeant'], ['', 'Investisseur'], ['', "Conseil ou prescripteur"], ['', 'Autre']])}
+${liste('sujet', 'Votre situation', [['croissance', 'Croissance à structurer'], ['retournement', 'Tension ou retournement'], ['cession', 'Cession ou transmission'], ['acquisition', 'Acquisition ou intégration'], ['investissement', "Investissement ou suivi d'une participation"], ['autre', 'Autre situation']])}
+${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', true, 'email')}${champ('societe', 'Société', 'text', false, 'organization')}
+<div class="champ entier"><label for="c-message">Message</label><textarea id="c-message" name="message" rows="5" required></textarea></div>
+<div class="piege" aria-hidden="true"><label for="c-site">Ne pas remplir</label><input id="c-site" name="site_web" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="t"><input type="hidden" name="origine">
+<div class="entier"><button class="bouton" type="submit">Envoyer</button><p class="retour" role="status"></p></div>
+</form></div>
+<div>${h2(['Contacter directement', 'un membre'])}<ul class="annuaire">${c.equipe.map((m) => `<li><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><div><h3>${t(m.nom)}</h3><a href="mailto:${m.email}">${m.email}</a><p><a href="tel:${m.tel.replace(/ /g, '')}">${m.tel}</a><a href="${m.linkedin}" rel="noopener" target="_blank" aria-label="LinkedIn de ${t(m.nom)}">LinkedIn</a></p></div></li>`).join('')}</ul></div></div></section>` });
 
   // ---------- Pages en préparation ----------
   for (const p of c['pages-a-venir']) {

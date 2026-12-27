@@ -112,5 +112,59 @@
     "reponse": "Tous les associés du collectif sont d'anciens dirigeants, certifiés par l'Operating Partners Academy. Leurs parcours et des exemples de missions réalisées sont présentés sur le site, et chaque mission fait l'objet d'un échange préalable avec les associés mobilisés.",
     "page": "investisseur",
     "theme": "metier"
+  },
+  {
+    "question": "À partir de quelle taille faire appel à un Operating Partner pour la croissance ?",
+    "reponse": "La taille compte moins que le moment. Le besoin apparaît quand l'organisation ne suit plus le rythme des ventes ou quand la croissance s'arrête. Les membres du collectif sont intervenus dans des start-up, des PME et des ETI.",
+    "page": "croissance",
+    "theme": "situations"
+  },
+  {
+    "question": "L'Operating Partner remplace-t-il un directeur commercial ou un directeur général ?",
+    "reponse": "Non. Il reste en dehors de l'organigramme. Il aide le dirigeant et les responsables en place à structurer leur activité et, si un poste manque, à définir le besoin et à préparer le recrutement.",
+    "page": "croissance",
+    "theme": "situations"
+  },
+  {
+    "question": "Intervenez-vous sur la croissance externe ?",
+    "reponse": "Oui : stratégie d'acquisition, due diligence opérationnelle et intégration après le rachat. L'Operating Partner travaille en complément de votre conseil M&A et de vos avocats.",
+    "page": "croissance",
+    "theme": "situations"
+  },
+  {
+    "question": "À quel moment faire appel à un Operating Partner dans une situation de retournement ?",
+    "reponse": "Le plus tôt possible : dès que la trésorerie se tend ou que les résultats décrochent plusieurs trimestres de suite. Plus l'intervention est précoce, plus les solutions amiables restent ouvertes (négociation avec les partenaires, mandat ad hoc, conciliation).",
+    "page": "retournement",
+    "theme": "situations"
+  },
+  {
+    "question": "Quelle différence avec un administrateur judiciaire ou un mandataire ?",
+    "reponse": "L'administrateur judiciaire et le mandataire sont désignés par le tribunal et ont une mission légale. L'Operating Partner est choisi par le dirigeant : il travaille à ses côtés sur l'opérationnel, prépare les échanges avec les mandataires, les avocats et le tribunal, et pilote l'exécution du plan.",
+    "page": "retournement",
+    "theme": "situations"
+  },
+  {
+    "question": "Comment financer un Operating Partner quand la trésorerie est tendue ?",
+    "reponse": "Le premier échange est gratuit. Une partie de la rémunération est liée aux résultats obtenus. Le format et le rythme d'intervention sont calibrés sur la situation de trésorerie.",
+    "page": "retournement",
+    "theme": "situations"
+  },
+  {
+    "question": "Quand commencer à préparer la cession de son entreprise ?",
+    "reponse": "Dès que l'idée se précise. Plus la préparation commence tôt, plus il est possible de réduire la dépendance au dirigeant, de mettre les comptes et les contrats en ordre et d'améliorer les résultats qui serviront à la valorisation.",
+    "page": "cession",
+    "theme": "situations"
+  },
+  {
+    "question": "Quel est le rôle de l'Operating Partner par rapport au conseil M&A ?",
+    "reponse": "Le conseil M&A conduit la transaction. L'Operating Partner prépare l'entreprise en amont, reste aux côtés du dirigeant pendant les négociations et suit la transition après la signature. Il ne perçoit pas de commission sur la transaction.",
+    "page": "cession",
+    "theme": "situations"
+  },
+  {
+    "question": "Accompagnez-vous une transmission familiale ou une reprise par les salariés ?",
+    "reponse": "Oui. Le travail porte sur la préparation du successeur, le partage des rôles pendant la transition et la continuité de l'entreprise, avec votre notaire, votre avocat et votre expert-comptable.",
+    "page": "cession",
+    "theme": "situations"
   }
 ]

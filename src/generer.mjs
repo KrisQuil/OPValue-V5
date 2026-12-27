@@ -9,11 +9,13 @@ const ici = path.dirname(fileURLToPath(import.meta.url));
 const sortie = path.join(ici, '..', 'docs');
 const lire = (n) => JSON.parse(fs.readFileSync(path.join(ici, 'contenus', n + '.json'), 'utf8'));
 const c = {};
-for (const n of ['site', 'icones', 'situations', 'parcours', 'intervention', 'exemples', 'faq', 'equipe', 'pages-a-venir']) c[n] = lire(n);
+for (const n of ['site', 'icones', 'situations', 'parcours', 'intervention', 'exemples', 'faq', 'equipe', 'pages-situation', 'pages-a-venir']) c[n] = lire(n);
 const html = (n) => fs.readFileSync(path.join(ici, 'contenus', n + '.html'), 'utf8');
 
 fs.mkdirSync(sortie, { recursive: true });
 fs.cpSync(path.join(ici, 'statique'), sortie, { recursive: true });
+
+if (!c.site.preprod) fs.copyFileSync(path.join(ici, 'serveur', 'contact.php'), path.join(sortie, 'contact.php'));
 
 const pages = gabarits(c, html);
 for (const [fichier, contenu] of Object.entries(pages)) fs.writeFileSync(path.join(sortie, fichier), contenu);

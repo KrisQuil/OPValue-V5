@@ -1,8 +1,56 @@
 [
-  { "id": "bdp", "nom": "Bertrand Le Conte de Poly", "expertises": "International, Go To Market, Stratégie, M&A", "secteurs": "Biotech, Medtech, Deeptech" },
-  { "id": "cq", "nom": "Christophe Quille", "expertises": "Pilotage, M&A, Restructuring, Organisation", "secteurs": "ESN et Conseil, Restauration, Négoce" },
-  { "id": "fg", "nom": "Frédéric Galliath", "expertises": "Stratégie, Management, Finance, Vente", "secteurs": "Catering, services BtoCtoB, environnement" },
-  { "id": "fp", "nom": "Frédéric Ploix", "expertises": "Stratégie, IA, Marketing, Vente, E-commerce", "secteurs": "Agroalimentaire, Jouets, Tourisme, Logiciels IA, E-commerce" },
-  { "id": "nb", "nom": "Nicolas Bally", "expertises": "Opérations, Scale-up, M&A, International", "secteurs": "Industrie tech, Énergie, Marine" },
-  { "id": "ol", "nom": "Olivier Lasseigne", "expertises": "Scale-up, Perfo R&D, Opérations, Vente", "secteurs": "Industrie tech, Ingénierie, Services" }
+  {
+    "id": "bdp",
+    "nom": "Bertrand Le Conte de Poly",
+    "expertises": "International, Go To Market, Stratégie, M&A",
+    "secteurs": "Biotech, Medtech, Deeptech",
+    "email": "bertrand.depoly@opvalueplus.com",
+    "tel": "+33 7 52 06 02 04",
+    "linkedin": "https://www.linkedin.com/in/bertrand-de-poly/"
+  },
+  {
+    "id": "cq",
+    "nom": "Christophe Quille",
+    "expertises": "Pilotage, M&A, Restructuring, Organisation",
+    "secteurs": "ESN et Conseil, Restauration, Négoce",
+    "email": "christophe.quille@opvalueplus.com",
+    "tel": "+33 6 61 76 46 81",
+    "linkedin": "https://www.linkedin.com/in/christophe-quille-55866a104/"
+  },
+  {
+    "id": "fg",
+    "nom": "Frédéric Galliath",
+    "expertises": "Stratégie, Management, Finance, Vente",
+    "secteurs": "Catering, services BtoCtoB, environnement",
+    "email": "frederic.galliath@opvalueplus.com",
+    "tel": "+33 6 74 58 09 79",
+    "linkedin": "https://www.linkedin.com/in/fredericgalliath-130b814a/"
+  },
+  {
+    "id": "fp",
+    "nom": "Frédéric Ploix",
+    "expertises": "Stratégie, IA, Marketing, Vente, E-commerce",
+    "secteurs": "Agroalimentaire, Jouets, Tourisme, Logiciels IA, E-commerce",
+    "email": "frederic.ploix@opvalueplus.com",
+    "tel": "+33 6 16 76 34 62",
+    "linkedin": "https://www.linkedin.com/in/fredericploix/"
+  },
+  {
+    "id": "nb",
+    "nom": "Nicolas Bally",
+    "expertises": "Opérations, Scale-up, M&A, International",
+    "secteurs": "Industrie tech, Énergie, Marine",
+    "email": "nicolas.bally@opvalueplus.com",
+    "tel": "+41 782 10 13 15",
+    "linkedin": "https://www.linkedin.com/in/nicolasbally/"
+  },
+  {
+    "id": "ol",
+    "nom": "Olivier Lasseigne",
+    "expertises": "Scale-up, Perfo R&D, Opérations, Vente",
+    "secteurs": "Industrie tech, Ingénierie, Services",
+    "email": "olivier.lasseigne@opvalueplus.com",
+    "tel": "+33 6 26 94 62 30",
+    "linkedin": "https://www.linkedin.com/in/olivierlasseigne/"
+  }
 ]
