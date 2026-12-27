@@ -1,73 +1,5 @@
 [
   {
-    "fichier": "operating-partner.html",
-    "court": "Operating Partner",
-    "h1": [
-      "Qu'est-ce qu'un",
-      "Operating Partner ?"
-    ],
-    "h2": [
-      "Son rôle auprès du dirigeant",
-      "Différences avec un consultant, un coach et un manager de transition",
-      "Questions fréquentes"
-    ]
-  },
-  {
-    "fichier": "offre.html",
-    "court": "Notre démarche",
-    "h1": [
-      "Comment se déroule une mission",
-      "d'Operating Partner"
-    ],
-    "h2": [
-      "Les 4 étapes d'une mission",
-      "Le diagnostic de départ",
-      "Une rémunération liée aux résultats",
-      "Questions fréquentes"
-    ]
-  },
-  {
-    "fichier": "equipe.html",
-    "court": "L'équipe",
-    "h1": [
-      "Une équipe d'anciens dirigeants",
-      "devenus Operating Partners"
-    ],
-    "h2": [
-      "Un référent unique, un collectif autour de lui",
-      "Les membres du collectif"
-    ]
-  },
-  {
-    "fichier": "references.html",
-    "court": "Exemples de missions",
-    "h1": [
-      "Exemples de missions",
-      "d'Operating Partner"
-    ],
-    "h2": [
-      "Missions détaillées",
-      "Tous les exemples par secteur et par situation"
-    ]
-  },
-  {
-    "fichier": "secteurs.html",
-    "court": "Secteurs et expertises",
-    "h1": [
-      "Les secteurs que connaissent",
-      "nos Operating Partners"
-    ],
-    "h2": [
-      "Agroalimentaire & CHR",
-      "Commerce & Distribution",
-      "Finance & Investissement",
-      "Industrie & Ingénierie",
-      "Santé & Sciences de la vie",
-      "Services & Conseil",
-      "Tech & IA"
-    ]
-  },
-  {
     "fichier": "articles.html",
     "court": "Articles",
     "h1": [
@@ -76,17 +8,6 @@
     ],
     "h2": [
       "Une section par thème"
-    ]
-  },
-  {
-    "fichier": "revue-de-presse.html",
-    "court": "Revue de presse",
-    "h1": [
-      "L'Operating Partner",
-      "dans la presse"
-    ],
-    "h2": [
-      "Une section par année"
     ]
   }
 ]

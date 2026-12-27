@@ -1,0 +1,280 @@
+{
+  "secteurs": {
+    "agro": "Agroalimentaire & CHR",
+    "commerce": "Commerce & Distribution",
+    "finance": "Finance & Investissement",
+    "industrie": "Industrie & Ingénierie",
+    "sante": "Santé & Sciences de la vie",
+    "services": "Services & Conseil",
+    "tech": "Tech & IA"
+  },
+  "situations": {
+    "str": "Stratégie & Modèle économique",
+    "cro": "Croissance & Scalabilité",
+    "fin": "Finance & Pilotage",
+    "int": "International & Partenariat",
+    "tra": "Transmission & Cession",
+    "res": "Résilience & Retournement",
+    "inn": "Innovation & Digitalisation",
+    "lea": "Leadership & Organisation",
+    "gou": "Gouvernance & Actionnariat"
+  },
+  "missions": [
+    {
+      "membre": "nb",
+      "situation": "res",
+      "secteur": "industrie",
+      "contexte": "ETI industrielle détenue par un fonds",
+      "depart": "Trésorerie tendue, ventes en baisse et crise mondiale de la supply chain.",
+      "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %."
+    },
+    {
+      "membre": "cq",
+      "situation": "res",
+      "secteur": "services",
+      "contexte": "PME de conseil en organisation et informatique",
+      "depart": "Organisation déstructurée, ventes en perte de vitesse, rentabilité négative.",
+      "resultat": "En 24 mois, chiffre d'affaires de 21 à 25 M€ et résultat de –0,4 à +1 M€."
+    },
+    {
+      "membre": "ol",
+      "situation": "cro",
+      "secteur": "industrie",
+      "contexte": "PME d'innovation industrielle",
+      "depart": "Chiffre d'affaires bloqué à 15 M€, nouveaux produits en échec.",
+      "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans, à 45 M€."
+    },
+    {
+      "membre": "cq",
+      "situation": "tra",
+      "secteur": "tech",
+      "contexte": "PME de logiciels",
+      "depart": "Marché de niche, peu d'acquéreurs, société non préparée à la vente.",
+      "resultat": "Entreprise cédée en 9 mois, à un prix réaliste."
+    },
+    {
+      "membre": "fg",
+      "situation": "str",
+      "secteur": "agro",
+      "contexte": "Grand groupe de restauration collective",
+      "depart": "Modèle économique daté, prix décalés par rapport à la valeur, contrats à renégocier en masse.",
+      "resultat": "70 M€ de contrats renégociés en 9 mois, retour à la rentabilité en 30 mois."
+    },
+    {
+      "membre": "bdp",
+      "situation": "fin",
+      "secteur": "sante",
+      "contexte": "Medtech France–États-Unis",
+      "depart": "Besoin de capitaux importants pour accélérer le développement.",
+      "resultat": "50 M$ levés du seed à la série B."
+    },
+    {
+      "membre": "fp",
+      "situation": "str",
+      "secteur": "commerce",
+      "contexte": "Start-up e-commerce",
+      "depart": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires, deux mois après une levée de fonds.",
+      "resultat": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte."
+    },
+    {
+      "membre": "nb",
+      "situation": "lea",
+      "secteur": "industrie",
+      "contexte": "Activités françaises d’un groupe industriel international",
+      "depart": "Technologies vieillissantes, marges sous pression, climat social sensible.",
+      "resultat": "Chiffre d'affaires de 186 à 232 M€, EBIT de 25 à 42 M€."
+    },
+    {
+      "membre": "cq",
+      "situation": "gou",
+      "secteur": "commerce",
+      "contexte": "PME de négoce de matériel",
+      "depart": "Un président détenteur de 20 % du capital veut racheter la société, sans trésorerie suffisante.",
+      "resultat": "95 % du capital racheté, à un prix inférieur de 50 % à la demande initiale, avec un crédit vendeur."
+    },
+    {
+      "membre": "cq",
+      "situation": "res",
+      "secteur": "agro",
+      "contexte": "TPE de restauration en sauvegarde",
+      "depart": "Activité en grave difficulté financière, dettes accumulées.",
+      "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds et 100 % des dettes apurées."
+    },
+    {
+      "membre": "bdp",
+      "situation": "res",
+      "secteur": "sante",
+      "contexte": "Start-up medtech proche du dépôt de bilan",
+      "depart": "Technologie en difficulté commerciale, dette accumulée.",
+      "resultat": "Deux mandats ad hoc réussis et entrée au capital d'un industriel de dimension mondiale."
+    },
+    {
+      "membre": "fp",
+      "situation": "cro",
+      "secteur": "commerce",
+      "contexte": "PME de distribution spécialisée",
+      "depart": "Ventes stagnantes et organisation dépassée après un rachat.",
+      "resultat": "Chiffre d'affaires en hausse de 30 % en 24 mois."
+    },
+    {
+      "membre": "nb",
+      "situation": "fin",
+      "secteur": "finance",
+      "contexte": "Société d'investissement",
+      "depart": "Stratégie de buy-and-build à lancer sur des PME industrielles et de services.",
+      "resultat": "Première acquisition réalisée en moins d'un an et cibles qualifiées pour la suite."
+    },
+    {
+      "membre": "bdp",
+      "situation": "int",
+      "secteur": "sante",
+      "contexte": "Scale-up medtech",
+      "depart": "Produit de diagnostic à lancer aux États-Unis, sans équipe ni présence locale.",
+      "resultat": "Lancement commercial, enregistrement FDA et code de remboursement obtenus."
+    },
+    {
+      "membre": "fg",
+      "situation": "res",
+      "secteur": "agro",
+      "contexte": "Direction régionale d'un groupe",
+      "depart": "Activité non rentable, opérations désorganisées, équipes de terrain démobilisées.",
+      "resultat": "Retour à la rentabilité en 18 mois."
+    },
+    {
+      "membre": "fp",
+      "situation": "inn",
+      "secteur": "commerce",
+      "contexte": "ETI de marché de gros",
+      "depart": "Comité de direction à former à l'IA et projets à fort potentiel à identifier.",
+      "resultat": "Feuille de route sur 24 mois et premier projet en production en 9 mois."
+    },
+    {
+      "membre": "ol",
+      "situation": "res",
+      "secteur": "industrie",
+      "contexte": "Business unit industrielle d'un groupe",
+      "depart": "Ingénierie peu performante, opérations internationales complexes, résultat d'exploitation négatif.",
+      "resultat": "EBITDA en hausse de 10,9 % en 36 mois et retards de projet réduits de 78 %."
+    },
+    {
+      "membre": "nb",
+      "situation": "lea",
+      "secteur": "industrie",
+      "contexte": "ETI familiale internationale",
+      "depart": "Groupe de PME en forte croissance, sans pilotage consolidé.",
+      "resultat": "Chiffre d'affaires en hausse de 33 % et EBIT en hausse de 92 %."
+    },
+    {
+      "membre": "ol",
+      "situation": "str",
+      "secteur": "industrie",
+      "contexte": "Start-up de drones",
+      "depart": "Chiffre d'affaires en recul, organisation peu structurée, cibles à revoir.",
+      "resultat": "Chiffre d'affaires doublé en 8 mois."
+    },
+    {
+      "membre": "fp",
+      "situation": "cro",
+      "secteur": "tech",
+      "contexte": "Start-up de logiciel d'IA",
+      "depart": "Équipe d'ingénieurs sans expérience commerciale, marché nouveau.",
+      "resultat": "1,2 M€ de chiffre d'affaires récurrent et 3 M€ levés."
+    },
+    {
+      "membre": "bdp",
+      "situation": "lea",
+      "secteur": "sante",
+      "contexte": "PME medtech",
+      "depart": "Entité américaine à créer dans un délai serré.",
+      "resultat": "De 0 à 50 salariés en 24 mois, production en place et enregistrement FDA obtenu."
+    },
+    {
+      "membre": "ol",
+      "situation": "cro",
+      "secteur": "tech",
+      "contexte": "Activité tech d’une ETI familiale",
+      "depart": "Marché historique en érosion, diversification à lancer hors du cœur de métier.",
+      "resultat": "10,4 M€ levés et prototype préindustriel en 24 mois."
+    },
+    {
+      "membre": "bdp",
+      "situation": "inn",
+      "secteur": "tech",
+      "contexte": "ETI deeptech",
+      "depart": "Technologie à lancer auprès du grand public, sans canal de distribution.",
+      "resultat": "8 M€ de chiffre d'affaires en 12 mois et 5 % de part de marché."
+    },
+    {
+      "membre": "nb",
+      "situation": "lea",
+      "secteur": "industrie",
+      "contexte": "PME deeptech",
+      "depart": "Trésorerie fragile et dynamique commerciale insuffisante.",
+      "resultat": "Trésorerie stabilisée et croissance de 35 %."
+    },
+    {
+      "membre": "ol",
+      "situation": "gou",
+      "secteur": "commerce",
+      "contexte": "PME de distribution multi-sites",
+      "depart": "17 sites mal coordonnés, gouvernance et pacte d'associés à revoir.",
+      "resultat": "Plan de refonte validé et potentiel d'économies d'achats de 1 M€ identifié."
+    },
+    {
+      "membre": "cq",
+      "situation": "gou",
+      "secteur": "services",
+      "contexte": "TPE de conseil",
+      "depart": "Société en perte de vitesse, trésorerie extrêmement tendue.",
+      "resultat": "En 2 semaines d'audit, deux axes de développement et un plan d'actions sur la trésorerie."
+    },
+    {
+      "membre": "fp",
+      "situation": "cro",
+      "secteur": "industrie",
+      "contexte": "PME industrielle",
+      "depart": "Marché en recul, filiales aux performances inégales.",
+      "resultat": "Retour à la croissance sur un marché en recul."
+    },
+    {
+      "membre": "fg",
+      "situation": "cro",
+      "secteur": "agro",
+      "contexte": "PME de foodtech",
+      "depart": "Croissance bloquée malgré un fort potentiel, après deux acquisitions.",
+      "resultat": "Stratégie clarifiée et plan de croissance visant un chiffre d'affaires multiplié par 3 d'ici à 2029."
+    },
+    {
+      "membre": "fg",
+      "situation": "fin",
+      "secteur": "agro",
+      "contexte": "Start-up intégrée à un grand groupe",
+      "depart": "Modèle de restauration à faire évoluer, portefeuille de clients à rationaliser.",
+      "resultat": "Compte de résultat redressé et modèle économique réorienté."
+    },
+    {
+      "membre": "fg",
+      "situation": "gou",
+      "secteur": "services",
+      "contexte": "Groupe de services à la petite enfance",
+      "depart": "Forte rotation du personnel, trop de niveaux hiérarchiques.",
+      "resultat": "Un niveau hiérarchique supprimé et projet d'entreprise centré sur la fidélisation des équipes."
+    },
+    {
+      "membre": "bdp",
+      "situation": "gou",
+      "secteur": "sante",
+      "contexte": "Medtech française",
+      "depart": "Actionnariat à regrouper aux États-Unis pour accéder au marché américain.",
+      "resultat": "Actionnaires regroupés dans la maison mère américaine en 6 mois."
+    },
+    {
+      "membre": "bdp",
+      "situation": "int",
+      "secteur": "sante",
+      "contexte": "Medtech de diagnostic",
+      "depart": "Accès au marché européen et américain à construire.",
+      "resultat": "Plan de lancement prêt pour la levée de fonds, coordonné avec le développement du produit."
+    }
+  ]
+}

@@ -216,6 +216,86 @@ ${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', 
 </form></div>
 <div>${h2(['Contacter directement', 'un membre'])}<ul class="annuaire">${c.equipe.map((m) => `<li><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><div><h3>${t(m.nom)}</h3><a href="mailto:${m.email}">${m.email}</a><p><a href="tel:${m.tel.replace(/ /g, '')}">${m.tel}</a><a href="${m.linkedin}" rel="noopener" target="_blank" aria-label="LinkedIn de ${t(m.nom)}">LinkedIn</a></p></div></li>`).join('')}</ul></div></div></section>` });
 
+  // ---------- Qu'est-ce qu'un Operating Partner ? ----------
+  const sections = (l) => l.join('\n');
+  const listeFaq = (theme, gris) => `<section class="bloc${gris ? ' gris' : ''}" id="questions"><div class="moyen"><div class="titre-lien">${h2(['Questions', 'fréquentes'])}<a class="lien" href="questions-frequentes.html#${theme}">Toutes les questions fréquentes ${fleche}</a></div>${questions(c.faq.filter((q) => q.theme === theme))}</div></section>`;
+  const metiers = ['Operating Partner', 'Cabinet de conseil', 'Coach', 'Manager de transition', 'Expert-comptable', 'Administrateur'];
+  const lignes = [['Diagnostic stratégique', 'pop.po'], ['Décisions opérationnelles', 'op.o.p'], ['Pilotage de la performance', 'o..opp'], ['Transformation du modèle', 'op.p..'], ['Engagement dans la durée', 'o.o.oo'], ['Engagement sur les résultats', 'o.....']];
+  const signe = { o: ['oui', 'Oui'], p: ['partiel', 'En partie'], '.': ['non', 'Non'] };
+  ajouter({ fichier: 'operating-partner.html', fil: [['Operating Partner', 'operating-partner.html']], titre: "Qu'est-ce qu'un Operating Partner ? Rôle et différences | OPValue+",
+    description: "Définition du métier d'Operating Partner, rôle auprès du dirigeant et de l'investisseur, différences avec un consultant, un coach et un manager de transition.",
+    corps: sections([tetePage([['Operating Partner', 'operating-partner.html']], ["Qu'est-ce qu'un", 'Operating Partner ?'], "Un Operating Partner est un ancien dirigeant qui travaille aux côtés d'un chef d'entreprise ou d'un actionnaire, sur la stratégie et sur sa mise en œuvre. Il reste en dehors de l'organigramme et une partie de sa rémunération dépend des résultats obtenus."),
+`<section class="bloc"><div class="large">${h2(['Son rôle', 'auprès du dirigeant'])}<ol class="actions-op">${[
+  ['Prendre du recul avec le dirigeant', "Il a déjà dirigé une entreprise. Il aide à hiérarchiser les priorités et à préparer les décisions difficiles, dans une relation de pair à pair."],
+  ['Construire le plan', "Il établit un diagnostic avec les équipes, puis un plan d'action chiffré que le dirigeant valide."],
+  ["Accompagner l'exécution", "Il participe au comité de direction, anime des groupes de travail ou pilote un chantier précis, jusqu'aux résultats."],
+  ['Faire le lien avec les partenaires', "Il travaille avec les actionnaires, les banques, l'expert-comptable et les avocats, chacun dans son rôle."]].map(([a, b]) => `<li><h3>${t(a)}</h3><p>${t(b)}</p></li>`).join('')}</ol>
+<p class="complement">${t("Le métier est né dans les fonds d'investissement, pour accompagner leurs participations. Il s'est ouvert aux PME et aux ETI familiales ou détenues par leur dirigeant.")}</p></div></section>`,
+`<section class="bloc gris"><div class="large">${h2(['Différences avec un consultant,', 'un coach et un manager de transition'])}
+<div class="defile" tabindex="0" role="region" aria-label="Tableau comparatif"><table class="comparatif"><thead><tr><td></td>${metiers.map((m) => `<th scope="col">${t(m)}</th>`).join('')}</tr></thead><tbody>${lignes.map(([n, v]) => `<tr><th scope="row">${t(n)}</th>${[...v].map((x) => `<td><span class="${signe[x][0]}">${signe[x][1]}</span></td>`).join('')}</tr>`).join('')}</tbody></table></div>
+<p class="complement">${t("Ces métiers sont complémentaires. L'Operating Partner travaille avec eux et relie la stratégie, l'exécution et le suivi des résultats dans la durée.")}</p></div></section>`, listeFaq('metier'), contact]) });
+
+  // ---------- Notre démarche ----------
+  ajouter({ fichier: 'offre.html', fil: [['Notre démarche', 'offre.html']], titre: "Comment se déroule une mission d'Operating Partner | OPValue+",
+    description: "Premier échange gratuit, diagnostic flash, plan d'action, exécution : les étapes, les durées et la rémunération d'une mission d'Operating Partner.",
+    corps: sections([tetePage([['Notre démarche', 'offre.html']], ['Comment se déroule une mission', "d'Operating Partner"], "Une mission commence par un échange gratuit et avance par étapes. Vous décidez de la suite à chaque étape, avec un seul interlocuteur : votre Operating Partner référent."),
+`<section class="bloc"><div class="large">${h2(['Les 4 étapes', "d'une mission"])}<ol class="demarche">${[
+  ['Premier échange', 'Deux fois une heure, gratuit', "Comprendre votre situation et vérifier que le collectif peut vous être utile.", 'Un avis sur votre situation et sur la suite à donner'],
+  ['Diagnostic flash', '1 à 2 jours, selon le besoin', "Entretiens avec vous et 4 à 5 de vos collaborateurs.", 'Les points clés, les besoins et les améliorations possibles'],
+  ["Diagnostic et plan d'action", '2 à 4 semaines', "Analyse de l'entreprise et choix des priorités avec vous.", "Un plan d'action précis et des objectifs chiffrés"],
+  ['Exécution', '3 à 9 mois', "Mise en œuvre du plan avec vos équipes et suivi des indicateurs.", 'Des résultats mesurés, comparés aux objectifs fixés']].map(([a, d, b, l]) => `<li><h3>${t(a)}</h3><p class="duree">${t(d)}</p><p>${t(b)}</p><p class="livrable"><strong>${t('Vous obtenez :')}</strong> ${t(l.charAt(0).toLowerCase() + l.slice(1))}.</p></li>`).join('')}</ol></div></section>`,
+`<section class="bloc gris"><div class="large deux">${h2(['Le diagnostic', 'de départ'])}<div class="texte"><p>${t("Le diagnostic flash convient quand la situation est floue ou urgente. En un à deux jours, l'Operating Partner rencontre le dirigeant et 4 à 5 collaborateurs, puis restitue ce qu'il a compris.")}</p>${puces(['Les points clés de la situation', "Les besoins identifiés, du plus urgent au moins urgent", 'Les améliorations possibles et la façon de les obtenir'])}<p>${t("Vous pouvez vous arrêter là, traiter le sujet avec vos équipes ou poursuivre avec un diagnostic approfondi.")}</p></div></div></section>`,
+`<section class="bloc"><div class="large">${h2(['Une rémunération', 'liée aux résultats'])}<dl class="cadre">${[
+  ['Une part fixe', "Des honoraires définis selon le périmètre et la durée de la mission."],
+  ['Une part variable', "Elle dépend d'objectifs fixés ensemble au démarrage : EBITDA, chiffre d'affaires, trésorerie, tenue du plan."],
+  ['Un cadre écrit', "Les seuils et le mode de calcul figurent dans la lettre de mission."]].map(([a, b]) => `<div><dt>${t(a)}</dt><dd>${t(b)}</dd></div>`).join('')}</dl></div></section>`, listeFaq('mission', true), contact]) });
+
+  // ---------- L'équipe ----------
+  const R = c.missions;
+  const nomDe = (id) => c.equipe.find((m) => m.id === id).nom;
+  const conduit = (id, s) => R.missions.some((m) => m.membre === id && m.situation === s);
+  ajouter({ fichier: 'equipe.html', fil: [["L'équipe", 'equipe.html']], titre: "Une équipe d'anciens dirigeants devenus Operating Partners | OPValue+",
+    description: "Six anciens dirigeants, certifiés par l'Operating Partners Academy, qui combinent leurs expertises et leur connaissance des secteurs pour chaque mission.",
+    corps: sections([tetePage([["L'équipe", 'equipe.html']], ["Une équipe d'anciens dirigeants", 'devenus Operating Partners'], "Six anciens dirigeants, certifiés par l'Operating Partners Academy, réunissent leurs expertises et leur connaissance des secteurs pour chaque mission."),
+`<section class="bloc"><div class="large"><div class="collectif"><div>${h2(['Un référent unique,', 'un collectif autour de lui'])}<p>${t("Chaque mission est conduite par un Operating Partner référent. C'est votre seul interlocuteur, du premier échange à la fin de la mission.")}</p><p>${t("Selon le sujet, il mobilise un ou plusieurs membres du collectif : une expertise qui complète la sienne, ou une bonne connaissance de votre secteur. Des avocats, des banques d'affaires et des experts-comptables partenaires peuvent aussi intervenir.")}</p></div><img src="images/collectif.webp" alt="Les six Operating Partners du collectif OPValue+" width="1024" height="680" loading="lazy"></div>
+<div class="defile" tabindex="0" role="region" aria-label="Situations déjà traitées par chaque membre"><table class="matrice"><caption>Situations déjà traitées par chaque membre, d’après les exemples de missions présentés sur ce site</caption><thead><tr><td></td>${c.equipe.map((m) => `<th scope="col"><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><span>${t(m.nom)}</span></th>`).join('')}</tr></thead><tbody>${Object.entries(R.situations).map(([k, n]) => `<tr><th scope="row">${t(n)}</th>${c.equipe.map((m) => `<td>${conduit(m.id, k) ? '<span class="oui">Oui</span>' : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div></section>`,
+`<section class="bloc gris"><div class="large">${h2(['Les membres', 'du collectif'])}<ul class="fiches">${c.equipe.map((m) => `<li id="${m.id}"><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><div><h3>${t(m.nom)}</h3><dl><dt>Expertises</dt><dd>${t(m.expertises)}</dd><dt>Secteurs</dt><dd>${t(m.secteurs)}</dd><dt>Entreprises</dt><dd>${t(m.entreprises)}</dd></dl><p class="actions"><a class="lien" href="references.html?membre=${m.id}">Exemples de missions ${fleche}</a><a href="${m.linkedin}" rel="noopener" target="_blank" aria-label="LinkedIn de ${t(m.nom)}">LinkedIn</a></p></div></li>`).join('')}</ul></div></section>`, contact]) });
+
+  // ---------- Exemples de missions ----------
+  const vedettes = ['retournement', 'croissance', 'cession'].map((k) => c['pages-situation'].find((p) => p.cle === k).exemples[0]);
+  const cas = (x) => `<article class="carte cas"><h3>${t(x.contexte)}</h3><dl><dt>Situation</dt><dd>${t(x.situation)}</dd><dt>Intervention</dt><dd>${t(x.intervention)}</dd><dt>Résultat</dt><dd class="fort">${t(x.resultat)}</dd></dl><p class="secteur">${t(x.membre)}</p></article>`;
+  const filtre = (id, nom, tout, l) => `<div class="champ"><label for="f-${id}">${t(nom)}</label><select id="f-${id}" name="${id}"><option value="">${t(tout)}</option>${l.map(([k, n]) => `<option value="${k}">${t(n)}</option>`).join('')}</select></div>`;
+  ajouter({ fichier: 'references.html', fil: [['Exemples de missions', 'references.html']], titre: "Exemples de missions d'Operating Partner | OPValue+",
+    description: "Retournement, croissance, cession, levée de fonds : des exemples de missions réalisées par les Operating Partners, avec la situation de départ et le résultat.",
+    corps: sections([tetePage([['Exemples de missions', 'references.html']], ['Exemples de missions', "d'Operating Partner"], "Ces missions ont été conduites par les membres du collectif. Les entreprises ne sont pas nommées, par confidentialité."),
+`<section class="bloc"><div class="large">${h2(['Missions', 'détaillées'])}<div class="cartes trois sur-gris">${vedettes.map(cas).join('')}</div></div></section>`,
+`<section class="bloc gris" id="tous"><div class="large">${h2(['Tous les exemples', 'par secteur et par situation'])}
+<form class="filtres" data-filtres>${filtre('secteur', 'Secteur', 'Tous les secteurs', Object.entries(R.secteurs))}${filtre('situation', 'Situation', 'Toutes les situations', Object.entries(R.situations))}${filtre('membre', 'Membre du collectif', 'Tous les membres', c.equipe.map((m) => [m.id, m.nom]))}<button type="reset" class="effacer">Effacer les filtres</button></form>
+<p class="aucun" role="status" hidden>${t("Aucun exemple ne correspond à ces critères. Vous pouvez en élargir un, ou nous décrire votre situation.")}</p>
+<ul class="missions">${R.missions.map((m) => `<li data-secteur="${m.secteur}" data-situation="${m.situation}" data-membre="${m.membre}"><div><h3>${t(m.contexte)}</h3><p class="etiquettes">${t(R.situations[m.situation])}<br>${t(R.secteurs[m.secteur])}</p></div><p>${t(m.depart)}</p><p class="fort">${t(m.resultat)}<span>${t(nomDe(m.membre))}</span></p></li>`).join('')}</ul></div></section>`, contact]) });
+
+  // ---------- Secteurs ----------
+  const intros = {
+    agro: "Restauration, foodtech et groupes de l'agroalimentaire : redressement d'activités, évolution du modèle économique, procédure de sauvegarde.",
+    commerce: "Négoce, distribution spécialisée, marché de gros et e-commerce : organisation commerciale, reprise d'entreprise, projets d'intelligence artificielle.",
+    finance: "Sociétés d'investissement : stratégie de buy-and-build, recherche et évaluation de cibles.",
+    industrie: "Équipement industriel, énergie, ingénierie et drones : performance des opérations, réorganisation, développement international.",
+    sante: "Medtech et sciences de la vie : lancement aux États-Unis, levées de fonds, structuration de l'entreprise.",
+    services: "Conseil et services aux entreprises ou aux familles : organisation, gouvernance, retour à la rentabilité.",
+    tech: "Logiciels, intelligence artificielle et deeptech : lancement commercial, levée de fonds, cession." };
+  const membresDe = (s) => c.equipe.filter((m) => R.missions.some((x) => x.membre === m.id && x.secteur === s));
+  ajouter({ fichier: 'secteurs.html', fil: [['Secteurs et expertises', 'secteurs.html']], titre: 'Les secteurs que connaissent nos Operating Partners | OPValue+',
+    description: "Industrie, tech et IA, santé, agroalimentaire, distribution, services, finance : les secteurs où les Operating Partners du collectif sont intervenus.",
+    corps: sections([tetePage([['Secteurs et expertises', 'secteurs.html']], ['Les secteurs que connaissent', 'nos Operating Partners'], "Pour chaque mission, le collectif associe une expertise et un membre qui connaît votre secteur. Voici les secteurs où nous sommes intervenus, et les sujets que nous y avons traités."),
+`<div class="bloc"><div class="large secteurs">${Object.entries(R.secteurs).map(([k, n]) => `<section id="${k}"><div><h2>${t(n)}</h2><p>${t(intros[k])}</p><a class="lien" href="references.html?secteur=${k}#tous" aria-label="Exemples de missions, ${t(n)}">Exemples de missions ${fleche}</a></div><ul>${membresDe(k).map((m) => `<li><img src="images/portraits/${m.id}.webp" alt="" width="160" height="160" loading="lazy"><div><h3>${t(m.nom)}</h3><p>${[...new Set(R.missions.filter((x) => x.membre === m.id && x.secteur === k).map((x) => R.situations[x.situation]))].map(t).join('<br>')}</p></div></li>`).join('')}</ul></section>`).join('')}</div></div>`, contact]) });
+
+  // ---------- Revue de presse ----------
+  const annees = [...new Set(c.presse.map((p) => p.date.slice(-4)))];
+  ajouter({ fichier: 'revue-de-presse.html', fil: [['Revue de presse', 'revue-de-presse.html']], titre: "L'Operating Partner dans la presse | OPValue+",
+    description: "Articles, études et tables rondes sur le métier d'Operating Partner, dont plusieurs avec des membres du collectif OPValue+.",
+    corps: sections([tetePage([['Revue de presse', 'revue-de-presse.html']], ["L'Operating Partner", 'dans la presse'], "Articles, études et tables rondes sur le métier d'Operating Partner, dont plusieurs avec des membres du collectif."),
+`<div class="bloc"><div class="moyen presse">${annees.map((a) => `<section><h2>${a}</h2><ul>${c.presse.filter((p) => p.date.endsWith(a)).map((p) => `<li><h3><a href="${t(p.lien)}" rel="noopener" target="_blank">${t(p.titre)}</a></h3><p>${t(p.source)}, ${t(p.date.toLowerCase())}${p.avec ? `. Avec ${t(p.avec)}` : ''}</p></li>`).join('')}</ul></section>`).join('')}</div></div>`, contact]) });
+
   // ---------- Pages en préparation ----------
   for (const p of c['pages-a-venir']) {
     const fil = [...(p.parent ? [['Dirigeant', p.parent]] : []), [p.court, p.fichier]];

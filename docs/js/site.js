@@ -94,6 +94,25 @@
     voies.forEach(function (v) { io.observe(v); });
   });
 
+  // Exemples de missions : filtres, repris dans l'adresse de la page
+  tous('[data-filtres]').forEach(function (f) {
+    var lignes = tous('.missions li'), aucun = document.querySelector('.aucun'), cles = ['secteur', 'situation', 'membre'];
+    var params = new URLSearchParams(window.location.search);
+    cles.forEach(function (k) { var v = params.get(k) || '', o = tous('option', f.elements[k]).filter(function (x) { return v && (x.value === v || x.textContent === v); })[0]; if (o) o.selected = true; });
+    var filtrer = function (ev) {
+      var vus = 0;
+      lignes.forEach(function (l) { var ok = cles.every(function (k) { var v = f.elements[k].value; return !v || l.dataset[k] === v; }); l.hidden = !ok; if (ok) vus++; });
+      aucun.hidden = vus > 0;
+      if (!ev) return;
+      var q = new URLSearchParams(); cles.forEach(function (k) { if (f.elements[k].value) q.set(k, f.elements[k].value); });
+      window.history.replaceState(null, '', window.location.pathname + (q.toString() ? '?' + q : ''));
+    };
+    f.addEventListener('change', filtrer); f.addEventListener('submit', function (e) { e.preventDefault(); });
+    f.addEventListener('reset', function (e) { setTimeout(function () { cles.forEach(function (k) { f.elements[k].value = ''; }); filtrer(e); }); });
+    filtrer();
+    if (cles.some(function (k) { return f.elements[k].value; })) document.getElementById('tous').scrollIntoView();
+  });
+
   // Formulaire de contact
   var f = document.getElementById('formulaire');
   if (f) {

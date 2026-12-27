@@ -1,5 +1,10 @@
 # Journal des versions
 
+## 5.0.0-preprod.5 (27/12/2026)
+- Pages Operating Partner, Notre démarche, L'équipe, Exemples de missions, Secteurs et Revue de presse
+- Exemples de missions : filtres par secteur, par situation et par membre, sans nom de client ni décompte
+- Question « Comment se déroule une mission ? » : réponse alignée sur les étapes de Notre démarche
+
 ## 5.0.0-preprod.4 (27/12/2026)
 - Rose des vents : nord orienté à 30° au lieu de 40°, avec le repère et les pictogrammes alignés
 - Rose des vents : disque central légèrement transparent, traversé par les branches de la rose

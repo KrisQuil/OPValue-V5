@@ -6,7 +6,8 @@
     "secteurs": "Biotech, Medtech, Deeptech",
     "email": "bertrand.depoly@opvalueplus.com",
     "tel": "+33 7 52 06 02 04",
-    "linkedin": "https://www.linkedin.com/in/bertrand-de-poly/"
+    "linkedin": "https://www.linkedin.com/in/bertrand-de-poly/",
+    "entreprises": "PME, ETI, start-up"
   },
   {
     "id": "cq",
@@ -15,7 +16,8 @@
     "secteurs": "ESN et Conseil, Restauration, Négoce",
     "email": "christophe.quille@opvalueplus.com",
     "tel": "+33 6 61 76 46 81",
-    "linkedin": "https://www.linkedin.com/in/christophe-quille-55866a104/"
+    "linkedin": "https://www.linkedin.com/in/christophe-quille-55866a104/",
+    "entreprises": "ETI cotées, PME, TPE"
   },
   {
     "id": "fg",
@@ -24,7 +26,8 @@
     "secteurs": "Catering, services BtoCtoB, environnement",
     "email": "frederic.galliath@opvalueplus.com",
     "tel": "+33 6 74 58 09 79",
-    "linkedin": "https://www.linkedin.com/in/fredericgalliath-130b814a/"
+    "linkedin": "https://www.linkedin.com/in/fredericgalliath-130b814a/",
+    "entreprises": "Grands groupes"
   },
   {
     "id": "fp",
@@ -33,7 +36,8 @@
     "secteurs": "Agroalimentaire, Jouets, Tourisme, Logiciels IA, E-commerce",
     "email": "frederic.ploix@opvalueplus.com",
     "tel": "+33 6 16 76 34 62",
-    "linkedin": "https://www.linkedin.com/in/fredericploix/"
+    "linkedin": "https://www.linkedin.com/in/fredericploix/",
+    "entreprises": "PME, ETI, start-up"
   },
   {
     "id": "nb",
@@ -42,7 +46,8 @@
     "secteurs": "Industrie tech, Énergie, Marine",
     "email": "nicolas.bally@opvalueplus.com",
     "tel": "+41 782 10 13 15",
-    "linkedin": "https://www.linkedin.com/in/nicolasbally/"
+    "linkedin": "https://www.linkedin.com/in/nicolasbally/",
+    "entreprises": "Groupes, ETI, PME"
   },
   {
     "id": "ol",
@@ -51,6 +56,7 @@
     "secteurs": "Industrie tech, Ingénierie, Services",
     "email": "olivier.lasseigne@opvalueplus.com",
     "tel": "+33 6 26 94 62 30",
-    "linkedin": "https://www.linkedin.com/in/olivierlasseigne/"
+    "linkedin": "https://www.linkedin.com/in/olivierlasseigne/",
+    "entreprises": "PME, ETI, start-up B2B"
   }
 ]
