@@ -1,5 +1,11 @@
 # Journal des versions
 
+## 5.0.0-preprod.9 (28/12/2026)
+- Portrait de Frédéric Ploix tiré de la photo du collectif (même jour, même tenue), détouré et placé sur le fond des autres portraits. Le bas de l'épaule gauche, caché sur la photo d'origine, est complété
+- Page Operating Partner : rôles précisés et bloc « Les compétences évaluées par le titre RNCP », d'après la fiche RNCP42935
+- Tableau comparatif : l'Operating Partner passe de « En partie » à « Oui » sur le diagnostic stratégique
+- Notre démarche : contenu de la lettre de mission et étape d'exécution précisés
+
 ## 5.0.0-preprod.8 (28/12/2026)
 - Cas clients : douze cas dans une bande qui défile lentement, sur l'accueil et sur la page Cas clients (pause, flèches, arrêt au survol)
 - L'équipe : les membres défilent dans la même bande, sur l'accueil et sur la page L'équipe
