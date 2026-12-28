@@ -25,13 +25,13 @@
   },
   {
     "question": "Comment se déroule une mission ?",
-    "reponse": "En quatre étapes : un premier échange gratuit, un diagnostic flash d'un à deux jours si la situation le demande, un diagnostic approfondi avec un plan d'action, puis l'accompagnement de l'exécution avec les équipes. La durée et le rythme d'intervention sont fixés au démarrage.",
+    "reponse": "En quatre étapes : des premiers échanges gratuits, un diagnostic flash d'une journée si la situation le demande, un diagnostic approfondi avec un plan d'action, puis l'accompagnement de l'exécution avec les équipes. La durée et le rythme d'intervention sont fixés au démarrage.",
     "page": "accueil",
     "theme": "mission"
   },
   {
     "question": "Comment êtes-vous rémunérés ?",
-    "reponse": "Par des honoraires fixes, définis selon le périmètre et la durée de la mission, complétés par une part variable liée à l'atteinte d'objectifs fixés ensemble au démarrage. Le premier échange est gratuit et sans engagement.",
+    "reponse": "Par des honoraires fixes, définis selon le périmètre et la durée de la mission, complétés par une part variable liée à l'atteinte d'objectifs fixés ensemble au démarrage. Les premiers échanges sont gratuits et sans engagement.",
     "page": "accueil",
     "theme": "mission"
   },
@@ -73,7 +73,7 @@
   },
   {
     "question": "Travaillez-vous avec mes conseils actuels ?",
-    "reponse": "Oui. L'Operating Partner travaille avec votre expert-comptable, votre avocat, votre banque ou votre banque d'affaires, chacun dans son rôle. Sur une cession ou une acquisition, le collectif intervient en complément du conseil M&A, sans commission sur la transaction.",
+    "reponse": "Oui. L'Operating Partner travaille avec votre expert-comptable, votre avocat, votre banque ou votre banque d'affaires, chacun dans son rôle. Sur une cession ou une acquisition, le collectif intervient en complément du conseil M&A.",
     "page": "dirigeant",
     "theme": "mission"
   },
@@ -151,7 +151,7 @@
   },
   {
     "question": "Comment financer un Operating Partner quand la trésorerie est tendue ?",
-    "reponse": "Le premier échange est gratuit. Une partie de la rémunération est liée aux résultats obtenus. Le format et le rythme d'intervention sont calibrés sur la situation de trésorerie.",
+    "reponse": "Les premiers échanges sont gratuits. Une partie de la rémunération est liée aux résultats obtenus. Le format et le rythme d'intervention sont calibrés sur la situation de trésorerie.",
     "page": "retournement",
     "theme": "situations"
   },
@@ -163,7 +163,7 @@
   },
   {
     "question": "Quel est le rôle de l'Operating Partner par rapport au conseil M&A ?",
-    "reponse": "Le conseil M&A conduit la transaction. L'Operating Partner prépare l'entreprise en amont, reste aux côtés du dirigeant pendant les négociations et suit la transition après la signature. Il ne perçoit pas de commission sur la transaction.",
+    "reponse": "Le conseil M&A conduit la transaction. L'Operating Partner prépare l'entreprise en amont, reste aux côtés du dirigeant pendant les négociations et suit la transition après la signature. Le mode de rémunération, avec ou sans part liée à la transaction, est fixé avec le dirigeant au démarrage.",
     "page": "cession",
     "theme": "situations"
   },

@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0-preprod.6",
-  "date": "27/12/2026",
+  "version": "5.0.0-preprod.8",
+  "date": "28/12/2026",
   "preprod": true,
   "url": "https://opvalueplus.com/",
   "menu": [
@@ -79,19 +79,19 @@
       }
     },
     {
-      "nom": "Expertises et secteurs",
+      "nom": "Secteurs et expertises",
       "phares": [
-        {
-          "icone": "boussole",
-          "titre": "Nos expertises",
-          "texte": "Les domaines dans lesquels les membres interviennent.",
-          "lien": "secteurs.html#expertises"
-        },
         {
           "icone": "loupe",
           "titre": "Nos secteurs",
           "texte": "Les secteurs que les membres connaissent de l'intérieur.",
           "lien": "secteurs.html#secteurs"
+        },
+        {
+          "icone": "boussole",
+          "titre": "Nos expertises",
+          "texte": "Les domaines dans lesquels les membres interviennent.",
+          "lien": "secteurs.html#expertises"
         },
         {
           "icone": "article",
@@ -101,6 +101,39 @@
         }
       ],
       "colonnes": [
+        {
+          "titre": "Secteurs",
+          "liens": [
+            [
+              "Agroalimentaire & CHR",
+              "secteurs.html#agro"
+            ],
+            [
+              "Commerce & Distribution",
+              "secteurs.html#commerce"
+            ],
+            [
+              "Finance & Investissement",
+              "secteurs.html#finance"
+            ],
+            [
+              "Industrie & Ingénierie",
+              "secteurs.html#industrie"
+            ],
+            [
+              "Santé & Sciences de la vie",
+              "secteurs.html#sante"
+            ],
+            [
+              "Services & Conseil",
+              "secteurs.html#services"
+            ],
+            [
+              "Tech & IA",
+              "secteurs.html#tech"
+            ]
+          ]
+        },
         {
           "titre": "Expertises",
           "liens": [
@@ -139,39 +172,6 @@
             [
               "Intelligence artificielle et e-commerce",
               "secteurs.html#exp-ia"
-            ]
-          ]
-        },
-        {
-          "titre": "Secteurs",
-          "liens": [
-            [
-              "Agroalimentaire & CHR",
-              "secteurs.html#agro"
-            ],
-            [
-              "Commerce & Distribution",
-              "secteurs.html#commerce"
-            ],
-            [
-              "Finance & Investissement",
-              "secteurs.html#finance"
-            ],
-            [
-              "Industrie & Ingénierie",
-              "secteurs.html#industrie"
-            ],
-            [
-              "Santé & Sciences de la vie",
-              "secteurs.html#sante"
-            ],
-            [
-              "Services & Conseil",
-              "secteurs.html#services"
-            ],
-            [
-              "Tech & IA",
-              "secteurs.html#tech"
             ]
           ]
         }
@@ -254,6 +254,12 @@
           "titre": "Revue de presse et interventions",
           "texte": "Articles de presse, études et tables rondes.",
           "lien": "revue-de-presse.html"
+        },
+        {
+          "icone": "boussole",
+          "titre": "Questions fréquentes",
+          "texte": "Les réponses classées par famille.",
+          "lien": "questions-frequentes.html"
         }
       ],
       "colonnes": [
@@ -271,11 +277,27 @@
           ]
         },
         {
-          "titre": "Pour avancer",
+          "titre": "Questions fréquentes",
           "liens": [
             [
-              "Questions fréquentes",
-              "questions-frequentes.html"
+              "Le métier",
+              "questions-frequentes.html#metier"
+            ],
+            [
+              "Dirigeants",
+              "questions-frequentes.html#dirigeants"
+            ],
+            [
+              "Investisseurs",
+              "questions-frequentes.html#investisseurs"
+            ],
+            [
+              "Croissance, retournement, cession",
+              "questions-frequentes.html#situations"
+            ],
+            [
+              "Mission et rémunération",
+              "questions-frequentes.html#mission"
             ]
           ]
         }
@@ -310,15 +332,15 @@
       ]
     ],
     [
-      "Expertises et secteurs",
+      "Secteurs et expertises",
       [
-        [
-          "Expertises",
-          "secteurs.html#expertises"
-        ],
         [
           "Secteurs",
           "secteurs.html#secteurs"
+        ],
+        [
+          "Expertises",
+          "secteurs.html#expertises"
         ],
         [
           "Cas clients",

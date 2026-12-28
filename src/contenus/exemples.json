@@ -1,23 +1,86 @@
 [
   {
-    "secteur": "Industrie · Actionnaire private equity",
+    "adresse": "redressement-eti-industrielle-fonds",
     "chiffre": "+70 %",
     "mesure": "de prises de commandes",
-    "contexte": "Business unit en crise de supply chain : cash-flow opérationnel redevenu positif en moins de 6 mois.",
-    "adresse": "redressement-eti-industrielle-fonds"
+    "contexte": "ETI industrielle en crise de supply chain : cash-flow opérationnel redevenu positif en moins de 6 mois.",
+    "secteur": "Industrie, retournement"
   },
   {
-    "secteur": "Conseil · PME de 21 M€",
+    "adresse": "redressement-pme-conseil",
     "chiffre": "+1,4 M€",
     "mesure": "de résultat en 24 mois",
-    "contexte": "De –0,4 M€ à +1 M€ de résultat, et de 21 à 25 M€ de chiffre d'affaires, après la refonte de l'organisation.",
-    "adresse": "redressement-pme-conseil"
+    "contexte": "PME de conseil : de –0,4 à +1 M€ de résultat, et de 21 à 25 M€ de chiffre d'affaires, après la refonte de l'organisation.",
+    "secteur": "Conseil, retournement"
   },
   {
-    "secteur": "Logiciel · Cession",
+    "adresse": "levee-fonds-medtech",
+    "chiffre": "50 M$",
+    "mesure": "levés, du seed à la série B",
+    "contexte": "Medtech entre la France et les États-Unis, financée par des investisseurs stratégiques et des fonds.",
+    "secteur": "Santé, levée de fonds"
+  },
+  {
+    "adresse": "croissance-pme-innovation-industrielle",
+    "chiffre": "× 3",
+    "mesure": "de chiffre d'affaires en 3 ans",
+    "contexte": "PME industrielle bloquée à 15 M€ : 45 M€ après la refonte du plan produit et le développement international.",
+    "secteur": "Industrie, croissance"
+  },
+  {
+    "adresse": "transformation-restauration-collective",
+    "chiffre": "70 M€",
+    "mesure": "de contrats renégociés en 9 mois",
+    "contexte": "Restauration collective : retour à la rentabilité en 30 mois, avec un modèle économique revu.",
+    "secteur": "Agroalimentaire, stratégie"
+  },
+  {
+    "adresse": "pivot-startup-e-commerce",
+    "chiffre": "+40 %",
+    "mesure": "de croissance retrouvée",
+    "contexte": "Start-up e-commerce privée de 65 % de ses ventes : passage à la vente en ligne directe en 9 mois.",
+    "secteur": "E-commerce, stratégie"
+  },
+  {
+    "adresse": "cession-pme-logiciels",
     "chiffre": "9 mois",
     "mesure": "de la mise sur le marché à la signature",
-    "contexte": "Marché de niche, peu d'acquéreurs, société non préparée : cession conclue à un prix réaliste.",
-    "adresse": "cession-pme-logiciels"
+    "contexte": "PME de logiciels sur un marché de niche, avec peu d'acquéreurs : cession conclue à un prix réaliste.",
+    "secteur": "Logiciel, cession"
+  },
+  {
+    "adresse": "structuration-groupe-familial-industriel",
+    "chiffre": "+92 %",
+    "mesure": "d'EBIT",
+    "contexte": "Groupe familial international en forte croissance : gouvernance, indicateurs consolidés et acquisitions.",
+    "secteur": "Industrie, organisation"
+  },
+  {
+    "adresse": "creation-filiale-americaine-medtech",
+    "chiffre": "0 à 50",
+    "mesure": "salariés en 24 mois",
+    "contexte": "Création de l'entité américaine d'une PME medtech, avec la production et l'enregistrement FDA.",
+    "secteur": "Santé, international"
+  },
+  {
+    "adresse": "pivot-startup-drones",
+    "chiffre": "× 2",
+    "mesure": "de chiffre d'affaires en 8 mois",
+    "contexte": "Start-up de drones industriels : passage de la vente d'équipements à la vente de services.",
+    "secteur": "Industrie, stratégie"
+  },
+  {
+    "adresse": "redressement-direction-regionale",
+    "chiffre": "18 mois",
+    "mesure": "pour revenir à la rentabilité",
+    "contexte": "Direction régionale d'un groupe agroalimentaire : opérations réorganisées et contrats renégociés.",
+    "secteur": "Agroalimentaire, retournement"
+  },
+  {
+    "adresse": "croissance-distribution-specialisee",
+    "chiffre": "+30 %",
+    "mesure": "de chiffre d'affaires en 24 mois",
+    "contexte": "PME de distribution spécialisée après son rachat : organisation, cibles commerciales et site e-commerce.",
+    "secteur": "Distribution, croissance"
   }
 ]

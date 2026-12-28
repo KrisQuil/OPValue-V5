@@ -94,6 +94,71 @@
     voies.forEach(function (v) { io.observe(v); });
   });
 
+  // Rubans : défilement lent en boucle, arrêté au survol, au clavier, au toucher et par le bouton pause
+  tous('[data-ruban]').forEach(function (z) {
+    var piste = z.querySelector('.ruban-piste'), cartes = tous('li', piste).filter(function (l) { return l.parentNode === piste; });
+    var commandes = z.querySelector('.ruban-commandes'), pause = z.querySelector('[data-pause]');
+    var arret = reduit, survol = false, visible = false, attente = 0, pos = 0, avant = 0;
+    var copier = function () { cartes.forEach(function (l) { var k = l.cloneNode(true); k.removeAttribute('id'); k.setAttribute('aria-hidden', 'true'); k.inert = true; piste.appendChild(k); }); };
+    copier();
+    var tour = function () { return piste.children[cartes.length].offsetLeft - cartes[0].offsetLeft; };
+    while (piste.scrollWidth < tour() + window.innerWidth * 2) copier();
+    var etat = function () { z.classList.toggle('arret', arret); pause.setAttribute('aria-label', arret ? 'Reprendre le défilement' : 'Mettre en pause'); };
+    commandes.hidden = false; etat();
+    // Une copie est inactive pour le clavier ; un clic dessus ouvre la carte d'origine
+    piste.addEventListener('click', function (e) {
+      if (e.target.closest('a')) return;
+      var l = tous('li', piste).filter(function (x) { var r = x.getBoundingClientRect(); return x.parentNode === piste && x.inert && e.clientX >= r.left && e.clientX <= r.right; })[0];
+      if (!l) return;
+      var lien = tous('a', l).filter(function (a) { var r = a.getBoundingClientRect(); return e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom; })[0] || l.querySelector('.etendu');
+      if (lien) { if (lien.target === '_blank') window.open(lien.href, '_blank', 'noopener'); else window.location.href = lien.href; }
+    });
+    var avancer = function (h) {
+      var dt = Math.min(h - avant, 60); avant = h;
+      if (visible && !arret && !survol && h > attente) {
+        if (Math.abs(piste.scrollLeft - pos) > 2) pos = piste.scrollLeft;
+        pos += dt * 0.028; if (pos >= tour()) pos -= tour();
+        piste.scrollLeft = pos;
+      } else pos = piste.scrollLeft;
+      if (visible) requestAnimationFrame(avancer);
+    };
+    piste.addEventListener('scroll', function () { if (piste.scrollLeft >= tour() * 1.02 && performance.now() > attente) { piste.scrollLeft -= tour(); pos = piste.scrollLeft; } }, { passive: true });
+    z.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') survol = true; });
+    z.addEventListener('pointerleave', function () { survol = false; });
+    piste.addEventListener('touchstart', function () { attente = Infinity; }, { passive: true });
+    piste.addEventListener('touchend', function () { attente = performance.now() + 4000; }, { passive: true });
+    piste.addEventListener('focusin', function () { attente = Infinity; }); piste.addEventListener('focusout', function () { attente = performance.now() + 1500; });
+    pause.addEventListener('click', function () { arret = !arret; attente = 0; survol = false; etat(); });
+    tous('[data-sens]', z).forEach(function (b) {
+      b.addEventListener('click', function () {
+        var pas = cartes[1].offsetLeft - cartes[0].offsetLeft, sens = +b.dataset.sens;
+        if (sens < 0 && piste.scrollLeft < pas) piste.scrollLeft += tour(); else if (sens > 0 && piste.scrollLeft >= tour()) piste.scrollLeft -= tour();
+        attente = performance.now() + 5000; piste.scrollTo({ left: Math.round(piste.scrollLeft / pas + sens) * pas, behavior: reduit ? 'auto' : 'smooth' });
+      });
+    });
+    // Arrivée sur un membre précis (equipe.html#cq)
+    var ancre = function () {
+      var l = cartes.filter(function (x) { return x.id && '#' + x.id === window.location.hash; })[0]; if (!l) return;
+      cartes.forEach(function (x) { x.classList.toggle('cible', x === l); }); arret = true; etat();
+      piste.scrollLeft = l.offsetLeft - cartes[0].offsetLeft; z.scrollIntoView({ block: 'center' });
+    };
+    ancre(); window.addEventListener('hashchange', ancre);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (l) { var v = l[0].isIntersecting; if (v && !visible) { visible = true; avant = performance.now(); requestAnimationFrame(avancer); } visible = v; }).observe(z);
+  });
+
+  // Expertises et familles de questions : le lien du menu ouvre le bon volet
+  var ouvrirVolet = function () {
+    var d = window.location.hash.length > 1 && document.getElementById(window.location.hash.slice(1));
+    if (!d || d.tagName !== 'DETAILS') return;
+    d.open = true;
+    var z = d.closest('[data-expertises]');
+    if (z) { tous('details', z).forEach(function (x) { x.classList.toggle('cible', x === d); if (x !== d) x.open = false; }); d.closest('section').scrollIntoView(); }
+    else { tous('.famille').forEach(function (x) { if (x !== d) x.open = false; }); d.scrollIntoView(); }
+  };
+  ouvrirVolet(); window.addEventListener('hashchange', ouvrirVolet);
+  // Le navigateur se replace sur l'ancre à la fin du chargement : on repasse après lui
+  window.addEventListener('load', function () { setTimeout(ouvrirVolet, 60); });
+
   // Cas clients : filtres, repris dans l'adresse de la page
   tous('[data-filtres]').forEach(function (f) {
     var lignes = tous('.missions li'), aucun = document.querySelector('.aucun'), cles = ['secteur', 'situation', 'membre'];

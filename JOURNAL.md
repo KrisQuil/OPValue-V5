@@ -1,5 +1,22 @@
 # Journal des versions
 
+## 5.0.0-preprod.8 (28/12/2026)
+- Cas clients : douze cas dans une bande qui défile lentement, sur l'accueil et sur la page Cas clients (pause, flèches, arrêt au survol)
+- L'équipe : les membres défilent dans la même bande, sur l'accueil et sur la page L'équipe
+- Police : espacement corrigé entre r et t (« Partner »), f et t, r et y ; titres un peu moins serrés
+- Menu, pied de page et page : les secteurs passent avant les expertises
+- Expertises : volets à ouvrir, à côté de l'explication de la compétence à 360°, qui reste visible
+- Questions fréquentes : cinq familles à dérouler, accessibles depuis le menu Ressources
+- Notre démarche : « Premiers échanges », « Quelques heures, gratuites »
+- Accueil : « Dans l'entreprise, avec le dirigeant » mentionne la stratégie et l'opérationnel
+- Retournement : retour à l'équilibre en 9 à 18 mois. Cession : rémunération fixée avec le dirigeant, avec ou sans part liée à la transaction
+- Portrait de Frédéric Ploix : même série et même cadrage que les autres
+
+## 5.0.0-preprod.7 (28/12/2026)
+- Diagnostic flash : 1 jour, un entretien avec le dirigeant et avec deux salariés choisis ensemble. Il se termine par la liste des personnes à rencontrer ensuite
+- Page L'équipe : grille des situations par membre retirée
+- Page Cas clients : l'introduction précise que les cas sont issus de l'expérience des membres
+
 ## 5.0.0-preprod.6 (27/12/2026)
 - Menu : Vos situations, Expertises et secteurs, Le collectif, Ressources
 - « Exemples de missions » devient « Cas clients » sur tout le site. L'ancienne adresse references.html renvoie vers cas-clients.html
