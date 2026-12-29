@@ -196,7 +196,7 @@ ${contact}`,
     fichier: 'questions-frequentes.html', fil: [['Questions fréquentes', 'questions-frequentes.html']],
     titre: "Questions fréquentes sur l'Operating Partner | OPValue+", description: "Rôle, différences avec un consultant ou un manager de transition, déroulement d'une mission, rémunération : les réponses des Operating Partners d'OPValue+.",
     corps: tetePage([['Questions fréquentes', 'questions-frequentes.html']], ['Questions fréquentes', "sur l'Operating Partner"], "Le métier, le déroulement d'une mission, la rémunération, et les questions propres aux dirigeants et aux investisseurs.")
-      + `<div class="bloc"><div class="moyen familles">${themes.map(([k, titre], i) => { const l = c.faq.filter((q) => q.theme === k); return `<details class="famille" id="${k}"${i ? '' : ' open'}><summary>${h2(titre)}<span class="nombre">${l.length} questions</span><span class="signe" aria-hidden="true"></span></summary>${questions(l)}</details>`; }).join('')}</div></div>` + contact,
+      + `<div class="bloc"><div class="moyen familles">${themes.map(([k, titre], i) => { const l = c.faq.filter((q) => q.theme === k); return `<details class="famille" name="famille" id="${k}"${i ? '' : ' open'}><summary>${h2(titre)}<span class="nombre">${l.length} questions</span><span class="signe" aria-hidden="true"></span></summary>${questions(l)}</details>`; }).join('')}</div></div>` + contact,
   });
 
   // ---------- Pages de situation ----------

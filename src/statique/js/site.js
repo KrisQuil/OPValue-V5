@@ -156,6 +156,13 @@
     else { tous('.famille').forEach(function (x) { if (x !== d) x.open = false; }); d.scrollIntoView(); }
   };
   ouvrirVolet(); window.addEventListener('hashchange', ouvrirVolet);
+  // Ouvrir une famille referme la précédente : on garde le titre cliqué à l'écran
+  tous('.famille > summary').forEach(function (s) {
+    s.addEventListener('click', function () {
+      if (s.parentNode.open) return;
+      setTimeout(function () { var h = s.getBoundingClientRect().top; if (h < 90 || h > window.innerHeight - 120) window.scrollBy(0, h - 100); }, 30);
+    });
+  });
   // Le navigateur se replace sur l'ancre à la fin du chargement : on repasse après lui
   window.addEventListener('load', function () { setTimeout(ouvrirVolet, 60); });
 

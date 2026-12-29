@@ -1,5 +1,8 @@
 # Journal des versions
 
+## 5.0.0-preprod.11 (29/12/2026)
+- Questions fréquentes : titres des familles en écriture fine ; ouvrir une famille referme la précédente
+
 ## 5.0.0-preprod.10 (28/12/2026)
 - Tableau comparatif : « Appui aux décisions opérationnelles » et « Suivi de la performance », car le dirigeant garde la décision
 - Accueil : le titre de la roue passe de « Dans quelle situation êtes-vous ? » à « De quoi avez-vous besoin ? ». « Résilience & Retournement » devient « Retournement & Restructuration » (roue, menu, cas clients)
