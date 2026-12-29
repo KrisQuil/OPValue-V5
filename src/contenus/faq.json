@@ -127,7 +127,7 @@
   },
   {
     "question": "À partir de quelle taille faire appel à un Operating Partner pour la croissance ?",
-    "reponse": "La taille compte moins que le moment. Le besoin apparaît quand l'organisation ne suit plus le rythme des ventes ou quand la croissance s'arrête. Les membres du collectif sont intervenus dans des start-up, des PME et des ETI.",
+    "reponse": "La taille compte moins que le moment. Le besoin apparaît quand l'organisation ne suit plus le rythme des ventes ou quand la croissance s'arrête. Les membres du collectif interviennent dans des PME et des ETI, et aussi auprès de start-up et de TPE en phase de croissance.",
     "page": "croissance",
     "theme": "situations"
   },
@@ -181,13 +181,13 @@
   },
   {
     "question": "Comment savoir s'il faut changer de modèle économique ?",
-    "reponse": "Trois éléments aident à le voir : des marges qui baissent sur plusieurs exercices, une dépendance forte à un client ou à un canal, et des clients qui comparent l'offre uniquement sur le prix. Le diagnostic permet de distinguer un ajustement de l'offre d'un changement plus profond.",
+    "reponse": "Certains signes viennent de l'entreprise : des marges qui baissent sur plusieurs exercices, une dépendance forte à un client ou à un canal, des clients qui comparent l'offre uniquement sur le prix. D'autres viennent du marché : une évolution de la réglementation, ou une concurrence qui change, avec de nouveaux acteurs ou de nouvelles offres. Le diagnostic permet de distinguer un ajustement de l'offre d'un changement plus profond.",
     "page": "strategie",
     "theme": "situations"
   },
   {
     "question": "Quelle différence avec une mission de conseil en stratégie ?",
-    "reponse": "Un cabinet de conseil remet une analyse et des recommandations. L'Operating Partner construit le plan avec vous, puis anime sa mise en œuvre avec vos équipes. Vous gardez la décision à chaque étape.",
+    "reponse": "Un cabinet de conseil remet une analyse et des recommandations. L'Operating Partner construit le plan avec vous, puis anime sa mise en œuvre avec vos équipes. Vous gardez la décision à chaque étape. Selon les situations, les deux missions sont complémentaires : l'Operating Partner peut vous recommander de faire appel à un conseil en stratégie, puis vous aider à mettre en œuvre ses recommandations.",
     "page": "strategie",
     "theme": "situations"
   },
@@ -229,7 +229,7 @@
   },
   {
     "question": "L'Operating Partner participe-t-il au comité de direction ?",
-    "reponse": "Oui, si vous le souhaitez. Il aide à préparer l'ordre du jour, à poser les sujets et à suivre les décisions. Il n'a pas de poste dans l'organigramme et vous restez le dirigeant.",
+    "reponse": "Oui, si vous le souhaitez. Il aide à préparer l'ordre du jour, à poser les sujets et à suivre les décisions. Il observe aussi le fonctionnement du comité : les postures, les alliances, les sujets évités. Le dirigeant ne les perçoit pas toujours, par habitude, par excès de confiance ou parce qu'il est concentré sur le sujet traité. L'Operating Partner lui en fait part en tête-à-tête. Il n'a pas de poste dans l'organigramme et vous restez le dirigeant.",
     "page": "leadership",
     "theme": "situations"
   },

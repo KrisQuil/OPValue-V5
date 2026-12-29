@@ -2,6 +2,10 @@
 
 ## 5.0.0-preprod.11 (29/12/2026)
 - Questions fréquentes : titres des familles en écriture fine ; ouvrir une famille referme la précédente
+- Question sur le comité de direction : ajout de l'observation des postures et des relations entre les membres
+- Question sur la taille des entreprises en croissance : TPE ajoutées
+- Question sur le modèle économique : évolutions de la réglementation et de la concurrence ajoutées, aussi dans les signes à repérer de la page Stratégie
+- Question sur le conseil en stratégie : complémentarité des deux missions
 
 ## 5.0.0-preprod.10 (28/12/2026)
 - Tableau comparatif : « Appui aux décisions opérationnelles » et « Suivi de la performance », car le dirigeant garde la décision
