@@ -12,6 +12,6 @@ Générer le site : `node src/generer.mjs`. La commande signale les liens cassé
 Avant la mise en ligne, passer `preprod` à `false` dans `src/contenus/site.json` : la balise qui bloque l'indexation est retirée et l'adresse canonique ajoutée. Le formulaire d'envoi `src/serveur/contact.php` est alors copié dans le site. Le sitemap et la mesure d'audience restent à ajouter.
 
 ## Ajouter un cas client ou un article
-- Cas client : une entrée dans `src/contenus/missions.json`. `adresse` donne l'adresse de la page (`cas-client-<adresse>.html`), à ne plus changer une fois partagée.
+- Cas client : une entrée dans `src/contenus/missions.json`. `adresse` donne l'adresse de la page (`cas-client-<adresse>.html`), à ne plus changer une fois partagée. `client` donne le nom du client quand il accepte d'être cité ; sans cette ligne, la fiche affiche « Confidentiel ».
 - Article : une entrée dans `src/contenus/publications.json`.
 - Image de partage LinkedIn : `python3 src/outils/images-partage.py`. Sans image dédiée, la page utilise l'image générale du site.

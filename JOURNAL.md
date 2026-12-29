@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 5.0.0-preprod.12 (29/12/2026)
+- Cas clients : « Type d'entreprise » et nouvelle ligne « Client » sur chaque fiche ; Croc Saveur est cité, comme sur la V4, les autres sont en « Confidentiel »
+- Secteurs : volets à ouvrir, comme les expertises
+
 ## 5.0.0-preprod.11 (29/12/2026)
 - Questions fréquentes : titres des familles en écriture fine ; ouvrir une famille referme la précédente
 - Question sur le comité de direction : ajout de l'observation des postures et des relations entre les membres
