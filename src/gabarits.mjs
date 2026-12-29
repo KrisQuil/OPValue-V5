@@ -22,7 +22,7 @@ export function gabarits(c, html) {
         <li class="entree">
           <button type="button" class="nav-lien" aria-expanded="false" aria-controls="mega-${i}">${t(m.nom)}<svg class="chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
           <div class="mega" id="mega-${i}"><div class="mega-grille">
-            <div class="phares">${m.phares.map((p) => `<a class="phare" href="${p.lien}"><span class="pastille">${ico(p.icone)}</span><span><strong>${t(p.titre)}</strong><span>${t(p.texte)}</span></span></a>`).join('')}</div>
+            <div class="phares"><p class="mega-titre">${t(m.titre_phares)}</p>${m.phares.map((p) => `<a class="phare" href="${p.lien}"><span class="pastille">${ico(p.icone)}</span><span><strong>${t(p.titre)}<span class="phare-fleche" aria-hidden="true">›</span></strong><span>${t(p.texte)}</span></span></a>`).join('')}</div>
             <div class="colonnes">${m.colonnes.map((k) => `<div><p class="mega-titre">${t(k.titre)}</p><ul>${k.liens.map(([n, l]) => `<li><a href="${l}">${t(n)}<span aria-hidden="true">›</span></a></li>`).join('')}</ul></div>`).join('')}</div>
             ${m.carte ? `<div class="mega-carte"><p class="mega-carte-titre">${duo(m.carte.titre)}</p><p>${t(m.carte.texte)}</p><a class="bouton" href="${m.carte.lien}">${t(m.carte.bouton)} ${fleche}</a></div>` : ''}
           </div></div>
@@ -129,7 +129,7 @@ ${pied}
 </div></section>`;
   };
 
-  const questions = (l) => `<div class="faq">${l.map((q) => `<details><summary><h3>${t(q.question)}</h3><span class="signe" aria-hidden="true"></span></summary><p>${t(q.reponse)}</p></details>`).join('')}</div>`;
+  const questions = (l) => `<div class="faq">${l.map((q) => `<details name="question"><summary><h3>${t(q.question)}</h3><span class="signe" aria-hidden="true"></span></summary><p>${t(q.reponse)}</p></details>`).join('')}</div>`;
   const faq = (cle, titre) => `<section class="bloc" id="questions"><div class="moyen"><div class="titre-lien">${h2(titre)}<a class="lien" href="questions-frequentes.html">Toutes les questions fréquentes ${fleche}</a></div>${questions(c.faq.filter((q) => q.page === cle))}</div></section>`;
   const appel = (cle) => `<section class="bloc nuit appel" id="contact"><div class="moyen">${h2(['Prendre contact avec', 'un Operating Partner'])}<p>Un associé lit chaque demande et compose l’équipe adaptée à votre situation. Les premiers échanges sont gratuits et sans engagement.</p><a class="bouton" href="contact.html${cle ? '?situation=' + cle : ''}">Prendre contact</a></div></section>`;
   const contact = appel('');
@@ -162,34 +162,36 @@ ${pied}
     ${porte('inv', 'investisseur.html', 'Fonds, family office, club deal, business angel', 'investisseur', "Pré-acquisition, investissement, accélération, périodes de tension, sortie : les étapes clés de la vie d'une participation.")}
   </div>
 </div></section>
-${roue(c.situations.dirigeant, ['Dans quelle situation', 'êtes-vous ?'], 'dirigeant.html')}
-<section class="bloc" id="intervention"><div class="large"><div class="titre-lien">${h2(['Comment intervient', 'un Operating Partner'])}<a class="lien" href="offre.html">Découvrir notre démarche ${fleche}</a></div>
+${roue(c.situations.dirigeant, ['De quoi', 'avez-vous besoin ?'], 'dirigeant.html')}
+<section class="bloc" id="intervention"><div class="large"><div class="titre-lien">${h2(['Comment intervient', 'OPValue+'])}<a class="lien" href="offre.html">Découvrir notre démarche ${fleche}</a></div>
   <div class="cartes quatre">${c.intervention.map((x) => `<article class="carte bord"><span class="pastille">${ico(x.icone)}</span><h3>${t(x.titre)}</h3><p>${t(x.texte)}</p></article>`).join('')}</div></div></section>
 <section class="bloc gris" id="exemples"><div class="large"><div class="titre-lien">${h2(['Des cas clients', 'et leurs résultats'])}<a class="lien" href="cas-clients.html">Voir tous les cas clients ${fleche}</a></div>
   </div>${rubanCas()}</section>
 <section class="bloc" id="equipe"><div class="large"><div class="titre-lien">${h2(["L'équipe", "d'Operating Partners"])}<a class="lien" href="equipe.html">Voir l’équipe ${fleche}</a></div>
-  <p class="chapo sombre">${t("Vous avez un seul interlocuteur : un Operating Partner référent, qui conduit la mission avec vous. Le collectif s'organise autour de lui. Tous les associés sont d'anciens dirigeants, certifiés par l'Operating Partners Academy.")}</p>
+  <p class="chapo sombre">${t("Vous avez un seul interlocuteur : un Operating Partner référent, qui conduit la mission à vos côtés. Le collectif s'organise autour de lui. Tous les associés sont d'anciens dirigeants, certifiés par l'Operating Partners Academy.")}</p>
   </div>${rubanEquipe(false)}</section>
 ${faq('accueil', ['Questions fréquentes', "sur l'Operating Partner"]).replace('class="bloc"', 'class="bloc gris"')}
 ${contact}`,
   });
 
   // ---------- Dirigeant et Investisseur ----------
+  const casInvestisseur = `<section class="bloc" id="cas"><div class="large"><div class="titre-lien">${h2(['Des cas clients', 'auprès des investisseurs'])}<a class="lien" href="cas-clients.html">Voir tous les cas clients ${fleche}</a></div>
+<div class="cartes trois">${c.situations.cas_investisseur.map((x) => `<article class="carte cas bord"><h3>${lienCas(x.adresse, t(x.contexte))}</h3><dl><dt>Situation</dt><dd>${t(x.situation)}</dd><dt>Intervention</dt><dd>${t(x.intervention)}</dd><dt>Résultat</dt><dd class="fort">${t(x.resultat)}</dd></dl><p class="secteur">${t(c.equipe.find((m) => m.id === casDe(x.adresse).membre).nom)}</p></article>`).join('')}</div></div></section>`;
   const entree = (cle, fichier, nom, h1, intro, tParcours, tSit, tFaq, titre, description) => ajouter({
     fichier, titre, description, classe: 'entree-' + cle, fil: [[nom, fichier]],
-    corps: tetePage([[nom, fichier]], h1, intro) + parcours(c.parcours[cle], tParcours) + roue(c.situations[cle], tSit, null) + faq(cle, tFaq) + contact,
+    corps: tetePage([[nom, fichier]], h1, intro) + parcours(c.parcours[cle], tParcours) + roue(c.situations[cle], tSit, null) + (cle === 'investisseur' ? casInvestisseur : '') + faq(cle, tFaq) + contact,
   });
   entree('dirigeant', 'dirigeant.html', 'Dirigeant', ['Un Operating Partner aux côtés', "du dirigeant de PME et d'ETI"],
     "Un ancien dirigeant travaille avec vous dans l'entreprise, de la création à la cession et dans les périodes de tension. Il est votre interlocuteur unique ; le collectif mobilise autour de lui les expertises utiles et la connaissance de votre secteur.",
     ['De la création à la cession,', 'y compris dans les périodes de tension'], ['Les situations', 'que nous traitons'], ['Questions fréquentes', 'des dirigeants'],
     "Operating Partner pour dirigeant de PME et d'ETI | OPValue+", "Croissance, financement, acquisition, tension de trésorerie, cession : ce qu'un Operating Partner fait aux côtés du dirigeant à chaque étape de l'entreprise.");
   entree('investisseur', 'investisseur.html', 'Investisseur', ['Un Operating Partner', 'pour vos participations'],
-    "Fonds d'investissement, family offices, club deals et business angels : un ancien dirigeant travaille avec le management de la participation, de la pré-acquisition à la sortie, sur des objectifs partagés avec l'actionnaire.",
+    "Fonds de capital-investissement (private equity), family offices, club deals et business angels : un ancien dirigeant travaille avec le management de la participation, de la pré-acquisition à la sortie, sur des objectifs partagés avec l'actionnaire.",
     ['Sécuriser les étapes clés', "de la vie d'une participation"], ['Les situations', 'de vos participations'], ['Questions fréquentes', 'des investisseurs'],
     'Operating Partner pour fonds, family office et business angel | OPValue+', "Due diligence opérationnelle, 100 premiers jours, pilotage, retournement, sortie : un Operating Partner auprès de vos participations.");
 
   // ---------- Questions fréquentes ----------
-  const themes = [['metier', ['Le métier', "d'Operating Partner"]], ['dirigeants', ['Questions', 'des dirigeants']], ['investisseurs', ['Questions', 'des investisseurs']], ['situations', ['Croissance, retournement', 'et cession']], ['mission', ['Mission', 'et rémunération']]];
+  const themes = [['metier', ['Le métier', "d'Operating Partner"]], ['dirigeants', ['Questions', 'des dirigeants']], ['investisseurs', ['Questions', 'des investisseurs']], ['situations', ['Les situations', 'des entreprises']], ['mission', ['Mission', 'et rémunération']]];
   ajouter({
     fichier: 'questions-frequentes.html', fil: [['Questions fréquentes', 'questions-frequentes.html']],
     titre: "Questions fréquentes sur l'Operating Partner | OPValue+", description: "Rôle, différences avec un consultant ou un manager de transition, déroulement d'une mission, rémunération : les réponses des Operating Partners d'OPValue+.",
@@ -207,7 +209,7 @@ ${contact}`,
 <section class="bloc"><div class="large">${h2(['Durée, format', 'et équipe mobilisée'])}<dl class="cadre">${p.cadre.map(([a, b]) => `<div><dt>${t(a)}</dt><dd>${t(b)}</dd></div>`).join('')}</dl></div></section>
 <section class="bloc gris"><div class="large"><div class="titre-lien">${h2(['Cas', 'clients'])}<a class="lien" href="cas-clients.html">Voir tous les cas clients ${fleche}</a></div>
 <div class="cartes ${p.exemples.length === 2 ? 'deux-cartes' : 'trois'}">${p.exemples.map((x) => `<article class="carte cas"><h3>${lienCas(x.adresse, t(x.contexte))}</h3><dl><dt>Situation</dt><dd>${t(x.situation)}</dd><dt>Intervention</dt><dd>${t(x.intervention)}</dd><dt>Résultat</dt><dd class="fort">${t(x.resultat)}</dd></dl><p class="secteur">${t(x.membre)}</p></article>`).join('')}</div></div></section>`
-+ faq(p.cle, ['Questions', 'fréquentes']) + appel(p.cle) });
++ faq(p.cle, ['Questions', 'fréquentes']) + appel(['croissance', 'retournement', 'cession'].includes(p.cle) ? p.cle : '') });
   }
 
   // ---------- Contact ----------
@@ -231,7 +233,7 @@ ${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', 
   const sections = (l) => l.join('\n');
   const listeFaq = (theme, gris) => `<section class="bloc${gris ? ' gris' : ''}" id="questions"><div class="moyen"><div class="titre-lien">${h2(['Questions', 'fréquentes'])}<a class="lien" href="questions-frequentes.html#${theme}">Toutes les questions fréquentes ${fleche}</a></div>${questions(c.faq.filter((q) => q.theme === theme))}</div></section>`;
   const metiers = ['Operating Partner', 'Cabinet de conseil', 'Coach', 'Manager de transition', 'Expert-comptable', 'Administrateur'];
-  const lignes = [['Diagnostic stratégique', 'oop.po'], ['Décisions opérationnelles', 'op.o.p'], ['Pilotage de la performance', 'o..opp'], ['Transformation du modèle', 'op.p..'], ['Engagement dans la durée', 'o.o.oo'], ['Engagement sur les résultats', 'o.....']];
+  const lignes = [['Diagnostic stratégique', 'oop.po'], ['Appui aux décisions opérationnelles', 'op.o.p'], ['Suivi de la performance', 'o..opp'], ['Transformation du modèle', 'op.p..'], ['Engagement dans la durée', 'o.o.oo'], ['Engagement sur les résultats', 'o.....']];
   const signe = { o: ['oui', 'Oui'], p: ['partiel', 'En partie'], '.': ['non', 'Non'] };
   ajouter({ fichier: 'operating-partner.html', fil: [['Operating Partner', 'operating-partner.html']], titre: "Qu'est-ce qu'un Operating Partner ? Rôle et différences | OPValue+",
     description: "Définition du métier d'Operating Partner, rôle auprès du dirigeant et de l'investisseur, différences avec un consultant, un coach et un manager de transition.",
@@ -241,7 +243,7 @@ ${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', 
   ['Prendre du recul avec le dirigeant', "Il aide à hiérarchiser les priorités et à préparer les décisions difficiles. C'est une relation de pair à pair, sans lien hiérarchique, avec un dialogue direct et exigeant."],
   ["Identifier les points faibles de l'entreprise", "Pris par le quotidien, le dirigeant ne les voit pas toujours : dépendance à un client, marge qui baisse, décision repoussée, organisation qui repose sur une seule personne. L'Operating Partner établit la situation réelle de l'entreprise : il vérifie la fiabilité des chiffres de pilotage, observe comment les décisions se prennent vraiment, puis classe les sujets par priorité avec le dirigeant."],
   ['Construire le plan', "Il établit un diagnostic avec les équipes, puis un plan d'action chiffré que le dirigeant valide."],
-  ["Accompagner l'exécution", "Il participe au comité de direction, anime des groupes de travail ou pilote un chantier précis. Quand un sujet bloque, il en cherche la cause et construit la solution avec les équipes."],
+  ["Accompagner l'exécution", "Il participe au comité de direction, anime des groupes de travail ou un chantier précis. Quand un sujet bloque, il en cherche la cause et construit la solution avec les équipes."],
   ['Faire le lien avec les partenaires', "Il travaille avec les banques, l'expert-comptable et les avocats, chacun dans son rôle. Avec les actionnaires, il facilite les échanges et veille au respect des engagements pris."],
   ['Suivre les résultats', "Il fixe les indicateurs avec le dirigeant au démarrage, les suit pendant la mission et propose d'ajuster le plan quand les écarts apparaissent."]].map(([a, b]) => `<li><h3>${t(a)}</h3><p>${t(b)}</p></li>`).join('')}</ol>
 <p class="complement">${t("Le métier est né dans les fonds d'investissement, pour accompagner leurs participations. Il s'est ouvert aux PME et aux ETI familiales ou détenues par leur dirigeant.")}</p></div></section>`,
@@ -281,7 +283,7 @@ ${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', 
   // ---------- Cas clients ----------
   const filtre = (id, nom, tout, l) => `<div class="champ"><label for="f-${id}">${t(nom)}</label><select id="f-${id}" name="${id}"><option value="">${t(tout)}</option>${l.map(([k, n]) => `<option value="${k}">${t(n)}</option>`).join('')}</select></div>`;
   ajouter({ fichier: 'cas-clients.html', fil: [['Cas clients', 'cas-clients.html']], titre: "Cas clients d'Operating Partners | OPValue+",
-    description: "Retournement, croissance, cession, levée de fonds : des cas clients conduits par les Operating Partners, avec la situation de départ, l'intervention et le résultat.",
+    description: "Retournement, croissance, cession, levée de fonds : des cas clients réalisés par les Operating Partners, avec la situation de départ, l'intervention et le résultat.",
     corps: sections([tetePage([['Cas clients', 'cas-clients.html']], ['Cas clients', "d'Operating Partners"], "Ces cas sont issus de l'expérience des membres du collectif. Les entreprises ne sont pas nommées, par confidentialité."),
 `<section class="bloc"><div class="large">${h2(['Des résultats', 'obtenus'])}</div>${rubanCas()}</section>`,
 `<section class="bloc gris" id="tous"><div class="large">${h2(['Tous les cas clients,', 'par secteur et par situation'])}
@@ -299,11 +301,10 @@ ${champ('nom', 'Nom', 'text', true, 'name')}${champ('email', 'E-mail', 'email', 
       corps: tetePage(fil, m.titre, '')
 + `<div class="bloc"><div class="large cas-grille">
 <aside class="cas-fiche" aria-label="Repères"><dl><div><dt>Entreprise</dt><dd>${t(m.contexte)}</dd></div><div><dt>Situation</dt><dd><a href="cas-clients.html?situation=${m.situation}#tous">${t(R.situations[m.situation])}</a></dd></div><div><dt>Secteur</dt><dd><a href="secteurs.html#${m.secteur}">${t(R.secteurs[m.secteur])}</a></dd></div></dl>
-<div class="cas-membre"><img src="images/portraits/${m.membre}.webp" alt="" width="160" height="160" loading="lazy"><p>Cas conduit par<br><a href="equipe.html#${m.membre}">${t(membre.nom)}</a></p></div></aside>
+<div class="cas-membre"><img src="images/portraits/${m.membre}.webp" alt="" width="160" height="160" loading="lazy"><p>Cas réalisé par<br><a href="equipe.html#${m.membre}">${t(membre.nom)}</a></p></div></aside>
 <div class="cas-corps"><section><h2>Situation de départ</h2><p>${t(m.situation_complete)}</p></section>
 <section><h2>Intervention</h2>${puces(m.actions)}</section>
-<section class="cas-resultat"><h2>Résultat</h2><p>${t(m.resultat_complet)}</p></section>
-<p class="actions">${partager(fichier)}</p></div></div></div>
+<section class="cas-resultat"><h2>Résultat</h2><p>${t(m.resultat_complet)}</p></section></div></div></div>
 <section class="bloc gris"><div class="large"><div class="titre-lien">${h2(['Autres', 'cas clients'])}<a class="lien" href="cas-clients.html">Voir tous les cas clients ${fleche}</a></div><div class="cartes trois">${autres.map((x) => `<article class="carte"><h3>${lienCas(x.adresse, t(x.titre.join(' ')))}</h3><p>${t(x.resultat)}</p><p class="secteur">${t(R.situations[x.situation])}</p></article>`).join('')}</div></div></section>` + appel(sujetContact[m.situation] || '') });
   }
 

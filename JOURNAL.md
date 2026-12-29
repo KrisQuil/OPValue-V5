@@ -1,5 +1,20 @@
 # Journal des versions
 
+## 5.0.0-preprod.10 (28/12/2026)
+- Tableau comparatif : « Appui aux décisions opérationnelles » et « Suivi de la performance », car le dirigeant garde la décision
+- Accueil : le titre de la roue passe de « Dans quelle situation êtes-vous ? » à « De quoi avez-vous besoin ? ». « Résilience & Retournement » devient « Retournement & Restructuration » (roue, menu, cas clients)
+- Retours de la réunion du 29/12 : textes des situations Finance, Retournement et Innovation
+- Accueil : « Comment intervient OPValue+ », texte « Des anciens dirigeants » reformulé
+- Investisseur : « Construire un plan de création de valeur » à l'étape Investissement ; question fréquente : « qui mandate et paye la mission »
+- Cas de la start-up e-commerce : croissance retrouvée de 18 % par an (au lieu de 40 %)
+- Questions fréquentes : ouvrir une question referme les autres
+- Menu : il se referme après un clic sur un lien ; titre en couleur et flèches dans la colonne de gauche
+- Cas clients : lien « Partager sur LinkedIn » retiré (conservé sur les articles)
+- Parcours dirigeant et investisseur : les actions commencent par un verbe
+- Rôle de l'Operating Partner : il conduit la mission aux côtés du dirigeant et anime les chantiers et l'exécution du plan ; le dirigeant décide. Fiches : « Cas réalisé par »
+- Six nouvelles pages de situation : stratégie, finance, international, innovation, leadership, gouvernance, avec deux questions fréquentes chacune
+- Investisseur : trois cas clients, vocabulaire complété (private equity, LBO, MBO, BFR, vendor due diligence, data room, majoritaire ou minoritaire, investissement en direct et long terme) et question sur le suivi de plusieurs participations
+
 ## 5.0.0-preprod.9 (28/12/2026)
 - Portrait de Frédéric Ploix tiré de la photo du collectif (même jour, même tenue), détouré et placé sur le fond des autres portraits. Le bas de l'épaule gauche, caché sur la photo d'origine, est complété
 - Page Operating Partner : rôles précisés et bloc « Les compétences évaluées par le titre RNCP », d'après la fiche RNCP42935

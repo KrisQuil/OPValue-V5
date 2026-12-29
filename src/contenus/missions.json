@@ -14,7 +14,7 @@
   "fin": "Finance & Pilotage",
   "int": "International & Partenariat",
   "tra": "Transmission & Cession",
-  "res": "Résilience & Retournement",
+  "res": "Retournement & Restructuration",
   "inn": "Innovation & Digitalisation",
   "lea": "Leadership & Organisation",
   "gou": "Gouvernance & Actionnariat"
@@ -153,7 +153,7 @@
    "secteur": "commerce",
    "contexte": "Start-up e-commerce",
    "depart": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires, deux mois après une levée de fonds.",
-   "resultat": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte.",
+   "resultat": "Pivot réalisé en 9 mois, croissance de 18 % par an retrouvée et rentabilité opérationnelle atteinte.",
    "adresse": "pivot-startup-e-commerce",
    "titre": [
     "Pivot d'une start-up e-commerce",
@@ -166,7 +166,7 @@
     "Mobilisation de toute l'équipe sur la qualité de l'expérience client",
     "Structuration de l'équipe et refonte de la gouvernance interne"
    ],
-   "resultat_complet": "Pivot réalisé en 9 mois, croissance de 40 % retrouvée et rentabilité opérationnelle atteinte."
+   "resultat_complet": "Pivot réalisé en 9 mois, croissance de 18 % par an retrouvée et rentabilité opérationnelle atteinte."
   },
   {
    "membre": "nb",

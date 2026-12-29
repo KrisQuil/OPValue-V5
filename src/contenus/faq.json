@@ -19,7 +19,7 @@
   },
   {
     "question": "Pourquoi un collectif plutôt qu'un Operating Partner seul ?",
-    "reponse": "Une situation d'entreprise mobilise rarement une seule compétence. Le dirigeant a un seul interlocuteur : un Operating Partner référent, qui conduit la mission avec lui. Autour de ce référent, le collectif mobilise les expertises utiles (finance, M&A, opérations, commercial, organisation) et la connaissance de votre secteur.",
+    "reponse": "Une situation d'entreprise mobilise rarement une seule compétence. Le dirigeant a un seul interlocuteur : un Operating Partner référent, qui conduit la mission à ses côtés. Autour de ce référent, le collectif mobilise les expertises utiles (finance, M&A, opérations, commercial, organisation) et la connaissance de votre secteur.",
     "page": "accueil",
     "theme": "metier"
   },
@@ -55,7 +55,7 @@
   },
   {
     "question": "Qui décide pendant la mission ?",
-    "reponse": "Le dirigeant. Les objectifs, les responsabilités et le mode d'intervention sont définis avec lui au démarrage. Selon les besoins, l'Operating Partner participe au comité de direction, anime des groupes de travail ou pilote des chantiers précis.",
+    "reponse": "Le dirigeant. Les objectifs, les responsabilités et le mode d'intervention sont définis avec lui au démarrage. Selon les besoins, l'Operating Partner participe au comité de direction, anime des groupes de travail ou des chantiers précis.",
     "page": "dirigeant",
     "theme": "mission"
   },
@@ -79,7 +79,7 @@
   },
   {
     "question": "Pour qui travaillez-vous : l'investisseur ou le dirigeant ?",
-    "reponse": "Le cadre est fixé par écrit au démarrage : qui mandate la mission, à qui sont remis les travaux, quel accès à l'entreprise. L'Operating Partner travaille avec le dirigeant de la participation, sur des objectifs partagés avec l'actionnaire.",
+    "reponse": "Le cadre est fixé par écrit au démarrage : qui mandate et paye la mission, à qui sont remis les travaux, quel accès à l'entreprise. L'Operating Partner travaille avec le dirigeant de la participation, sur des objectifs partagés avec l'actionnaire.",
     "page": "investisseur",
     "theme": "investisseurs"
   },
@@ -91,7 +91,13 @@
   },
   {
     "question": "Accompagnez-vous un family office, un club deal ou un business angel ?",
-    "reponse": "Oui. Pour un investisseur sans équipe opérationnelle, un Operating Partner suit la participation, siège au board ou au comité de surveillance pour son compte et intervient dans l'entreprise quand la situation l'exige.",
+    "reponse": "Oui. Que l'investisseur soit majoritaire ou minoritaire, s'il n'a pas d'équipe opérationnelle, un Operating Partner suit la participation, siège au board ou au comité de surveillance pour son compte et intervient dans l'entreprise quand la situation l'exige. Pour un family office qui investit en direct et sur le long terme, l'accompagnement porte aussi sur la gouvernance et la transmission.",
+    "page": "investisseur",
+    "theme": "investisseurs"
+  },
+  {
+    "question": "Pouvez-vous suivre plusieurs participations d'un même portefeuille ?",
+    "reponse": "Oui. Plusieurs Operating Partners du collectif peuvent intervenir, chacun dans la participation où son expérience est la plus utile. Un seul référent garde la relation avec l'investisseur, qu'il s'agisse d'un fonds, d'un family office ou d'un club deal.",
     "page": "investisseur",
     "theme": "investisseurs"
   },
@@ -145,7 +151,7 @@
   },
   {
     "question": "Quelle différence avec un administrateur judiciaire ou un mandataire ?",
-    "reponse": "L'administrateur judiciaire et le mandataire sont désignés par le tribunal et ont une mission légale. L'Operating Partner est choisi par le dirigeant : il travaille à ses côtés sur l'opérationnel, prépare les échanges avec les mandataires, les avocats et le tribunal, et pilote l'exécution du plan.",
+    "reponse": "L'administrateur judiciaire et le mandataire sont désignés par le tribunal et ont une mission légale. L'Operating Partner est choisi par le dirigeant : il travaille à ses côtés sur l'opérationnel, prépare les échanges avec les mandataires, les avocats et le tribunal, et anime l'exécution du plan.",
     "page": "retournement",
     "theme": "situations"
   },
@@ -171,6 +177,78 @@
     "question": "Accompagnez-vous une transmission familiale ou une reprise par les salariés ?",
     "reponse": "Oui. Le travail porte sur la préparation du successeur, le partage des rôles pendant la transition et la continuité de l'entreprise, avec votre notaire, votre avocat et votre expert-comptable.",
     "page": "cession",
+    "theme": "situations"
+  },
+  {
+    "question": "Comment savoir s'il faut changer de modèle économique ?",
+    "reponse": "Trois éléments aident à le voir : des marges qui baissent sur plusieurs exercices, une dépendance forte à un client ou à un canal, et des clients qui comparent l'offre uniquement sur le prix. Le diagnostic permet de distinguer un ajustement de l'offre d'un changement plus profond.",
+    "page": "strategie",
+    "theme": "situations"
+  },
+  {
+    "question": "Quelle différence avec une mission de conseil en stratégie ?",
+    "reponse": "Un cabinet de conseil remet une analyse et des recommandations. L'Operating Partner construit le plan avec vous, puis anime sa mise en œuvre avec vos équipes. Vous gardez la décision à chaque étape.",
+    "page": "strategie",
+    "theme": "situations"
+  },
+  {
+    "question": "L'Operating Partner remplace-t-il un directeur financier ou un expert-comptable ?",
+    "reponse": "Non. Il travaille avec votre expert-comptable et votre équipe financière. Il aide à choisir les indicateurs, à organiser le suivi et, si un poste de directeur financier manque, à définir le besoin et à préparer le recrutement.",
+    "page": "finance",
+    "theme": "situations"
+  },
+  {
+    "question": "Par quoi commencer quand on manque de visibilité sur la trésorerie ?",
+    "reponse": "Par un prévisionnel de trésorerie à 13 semaines, mis à jour chaque semaine. Il montre les échéances difficiles à l'avance et permet d'agir sur les encaissements, les paiements et les discussions avec la banque.",
+    "page": "finance",
+    "theme": "situations"
+  },
+  {
+    "question": "Faut-il créer une filiale pour vendre à l'étranger ?",
+    "reponse": "Pas toujours. Un distributeur ou un partenaire local peut suffire pour tester un marché. La filiale se justifie quand les volumes, le service aux clients ou la réglementation demandent une présence sur place.",
+    "page": "international",
+    "theme": "situations"
+  },
+  {
+    "question": "Sur quels pays êtes-vous intervenus ?",
+    "reponse": "Les cas clients présentés sur le site concernent surtout les États-Unis et l'Allemagne. Pour un autre pays, le collectif vous dit dès les premiers échanges s'il dispose de l'expérience utile.",
+    "page": "international",
+    "theme": "situations"
+  },
+  {
+    "question": "Par où commencer avec l'intelligence artificielle ?",
+    "reponse": "Par la formation de l'équipe de direction et le recensement des tâches où le gain est mesurable. Un premier projet limité, utilisé par les équipes au quotidien, permet ensuite de décider de la suite.",
+    "page": "innovation",
+    "theme": "situations"
+  },
+  {
+    "question": "Intervenez-vous sur la technique ou sur l'organisation ?",
+    "reponse": "Sur l'organisation, la stratégie et la mise sur le marché : priorités de la R&D, étapes de validation, offre, prix, canaux de vente. Le développement technique reste assuré par vos équipes ou vos prestataires.",
+    "page": "innovation",
+    "theme": "situations"
+  },
+  {
+    "question": "L'Operating Partner participe-t-il au comité de direction ?",
+    "reponse": "Oui, si vous le souhaitez. Il aide à préparer l'ordre du jour, à poser les sujets et à suivre les décisions. Il n'a pas de poste dans l'organigramme et vous restez le dirigeant.",
+    "page": "leadership",
+    "theme": "situations"
+  },
+  {
+    "question": "Comment les équipes sont-elles informées de votre intervention ?",
+    "reponse": "Le message est préparé avec vous au démarrage : objet de la mission, durée, rôle de l'Operating Partner et confidentialité des entretiens.",
+    "page": "leadership",
+    "theme": "situations"
+  },
+  {
+    "question": "Intervenez-vous quand les associés sont en désaccord ?",
+    "reponse": "Oui. L'Operating Partner rencontre chaque partie, établit les points d'accord et de désaccord, puis aide à construire des solutions. Il ne remplace ni l'avocat de chaque associé, ni un médiateur, ni le juge.",
+    "page": "gouvernance",
+    "theme": "situations"
+  },
+  {
+    "question": "Rédigez-vous le pacte d'associés ?",
+    "reponse": "Non, la rédaction revient à vos avocats. L'Operating Partner prépare avec vous le contenu utile à la gouvernance : rôles, décisions à prendre en commun, information des associés, conditions d'entrée et de sortie du capital.",
+    "page": "gouvernance",
     "theme": "situations"
   }
 ]

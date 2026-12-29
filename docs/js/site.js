@@ -29,7 +29,7 @@
     var o = document.querySelector('.nav .entree.ouvert'); if (o) { ouvrir(null); o.querySelector('.nav-lien').focus(); }
     var m = document.querySelector('.mobile[open]'); if (m) { m.open = false; m.querySelector('summary').focus(); }
   });
-  document.addEventListener('click', function (ev) { if (!ev.target.closest('.nav')) ouvrir(null); });
+  document.addEventListener('click', function (ev) { if (!ev.target.closest('.nav') || ev.target.closest('.mega a')) { clearTimeout(minuterie); ouvrir(null); } });
   tous('.mobile a').forEach(function (a) { a.addEventListener('click', function () { document.querySelector('.mobile').open = false; }); });
 
   // Portes : la couleur du parcours recouvre l'écran, puis la page s'ouvre

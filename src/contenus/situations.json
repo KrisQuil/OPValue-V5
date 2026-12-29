@@ -5,7 +5,7 @@
       "nom": "Stratégie",
       "suite": "& Modèle économique",
       "icone": "strategie",
-      "page": null,
+      "page": "strategie-modele-economique.html",
       "points": [
         "Repositionnement",
         "Arbitrages de portefeuille",
@@ -31,11 +31,11 @@
       "nom": "Finance",
       "suite": "& Pilotage",
       "icone": "finance",
-      "page": null,
+      "page": "finance-pilotage-entreprise.html",
       "points": [
-        "Mise sous contrôle",
-        "Indicateurs",
-        "Pilotage de marge, cash et rentabilité",
+        "Mise sous contrôle de la trésorerie",
+        "Choix des bons indicateurs de pilotage",
+        "Optimisation de la rentabilité",
         "Structuration de la fonction finance"
       ]
     },
@@ -44,7 +44,7 @@
       "nom": "International",
       "suite": "& Partenariat",
       "icone": "international",
-      "page": null,
+      "page": "developpement-international-entreprise.html",
       "points": [
         "Développement export",
         "Structuration de relais commerciaux",
@@ -66,17 +66,16 @@
       ]
     },
     {
-      "id": "resilience",
-      "nom": "Résilience",
-      "suite": "& Retournement",
+      "id": "retournement",
+      "nom": "Retournement",
+      "suite": "& Restructuration",
       "icone": "resilience",
       "page": "retournement-entreprise.html",
       "points": [
-        "Difficultés de trésorerie",
         "Redressement",
         "Réorganisation",
         "Préservation de valeur",
-        "Sortie de crise"
+        "Gestion de crise"
       ]
     },
     {
@@ -84,10 +83,10 @@
       "nom": "Innovation",
       "suite": "& Digitalisation",
       "icone": "innovation",
-      "page": null,
+      "page": "innovation-digitalisation-entreprise.html",
       "points": [
+        "Structuration de la R&D",
         "Industrialisation de l'innovation",
-        "Mise sur le marché",
         "Structuration produit",
         "Transformation numérique au service du business"
       ]
@@ -97,7 +96,7 @@
       "nom": "Leadership",
       "suite": "& Organisation",
       "icone": "leadership",
-      "page": null,
+      "page": "organisation-leadership-entreprise.html",
       "points": [
         "Refonte du comité de direction",
         "Clarification des responsabilités",
@@ -110,7 +109,7 @@
       "nom": "Gouvernance",
       "suite": "& Actionnariat",
       "icone": "gouvernance",
-      "page": null,
+      "page": "gouvernance-actionnariat-entreprise.html",
       "points": [
         "Tensions entre associés",
         "Clarification des rôles",
@@ -155,7 +154,7 @@
       "points": [
         "Plan à 100 jours",
         "Transition de gouvernance",
-        "Mise en place du reporting",
+        "Mise en place du pilotage et du reporting après un LBO ou un MBO",
         "Premières décisions et premiers résultats"
       ]
     },
@@ -180,7 +179,7 @@
       "page": null,
       "points": [
         "Indicateurs fiables et partagés",
-        "Mise sous contrôle du cash et des marges",
+        "Mise sous contrôle du cash, du BFR et des marges",
         "Structuration de la fonction finance",
         "Préparation des comités et des conseils"
       ]
@@ -232,10 +231,33 @@
       "page": null,
       "points": [
         "Préparation de la sortie",
-        "Revue opérationnelle avant la mise en vente",
+        "Préparation de la vendor due diligence et de la data room",
         "Sécurisation du prix et des garanties",
         "Transition avec le repreneur"
       ]
+    }
+  ],
+  "cas_investisseur": [
+    {
+      "adresse": "redressement-eti-industrielle-fonds",
+      "contexte": "ETI industrielle détenue par un fonds",
+      "situation": "Trésorerie tendue, ventes en baisse, crise mondiale de la supply chain.",
+      "intervention": "Plan de transformation centré sur le cash, réorganisation commerciale, sécurisation des fournisseurs.",
+      "resultat": "Cash-flow opérationnel redevenu positif en moins de 6 mois, prises de commandes en hausse de plus de 70 %."
+    },
+    {
+      "adresse": "buy-and-build-societe-investissement",
+      "contexte": "Société d'investissement",
+      "situation": "Stratégie de buy-and-build à accélérer sur des PME industrielles et de services.",
+      "intervention": "Thèse d'investissement, recherche et évaluation de cibles, participation aux négociations.",
+      "resultat": "Première acquisition réalisée en moins d'un an et cibles qualifiées pour la suite."
+    },
+    {
+      "adresse": "performance-business-unit-industrielle",
+      "contexte": "Business unit industrielle après un LBO",
+      "situation": "Ingénierie peu performante et résultat d'exploitation négatif.",
+      "intervention": "Structuration de l'ingénierie, travail sur les opérations internationales, révision des prix.",
+      "resultat": "EBITDA en hausse de 10,9 % en 36 mois et retards de projet réduits de 78 %."
     }
   ]
 }

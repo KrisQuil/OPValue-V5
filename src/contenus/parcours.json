@@ -10,9 +10,9 @@
         "icone": "innovation",
         "tension": false,
         "actions": [
-          "Business model et go-to-market",
-          "Premiers process de vente",
-          "Organisation et pilotage de base"
+          "Définir le business model et le go-to-market",
+          "Mettre en place les premiers process de vente",
+          "Poser les bases de l'organisation et du pilotage"
         ],
         "exemple": "start-up d'IA composée d'ingénieurs : vente en ligne et B2B mises en place sur un marché nouveau."
       },
@@ -25,9 +25,9 @@
         "icone": "finance",
         "tension": false,
         "actions": [
-          "Préparation de la levée et du dossier investisseurs",
-          "Plan de création de valeur et 100 premiers jours",
-          "Gouvernance et reporting"
+          "Préparer la levée et le dossier investisseurs",
+          "Construire le plan de création de valeur et les 100 premiers jours",
+          "Installer la gouvernance et le reporting"
         ],
         "exemple": "medtech France–États-Unis : 50 M$ levés du seed à la série B."
       },
@@ -40,9 +40,9 @@
         "icone": "croissance",
         "tension": false,
         "actions": [
-          "Organisation et pilotage",
-          "Accélération commerciale, international",
-          "Digital et IA dans les opérations"
+          "Organiser le pilotage",
+          "Accélérer le commercial et l'international",
+          "Intégrer le digital et l'IA dans les opérations"
         ],
         "exemple": "PME de conseil : de 21 à 25 M€ de CA et de –0,4 à +1 M€ de résultat en 24 mois."
       },
@@ -55,9 +55,9 @@
         "icone": "liens",
         "tension": false,
         "actions": [
-          "Stratégie buy-and-build",
-          "Due diligence opérationnelle",
-          "Intégration post-acquisition"
+          "Définir la stratégie de buy-and-build",
+          "Évaluer la cible sur le plan opérationnel",
+          "Réussir l'intégration post-acquisition"
         ],
         "exemple": "société d'investissement : stratégie buy-and-build lancée, première acquisition sécurisée rapidement."
       },
@@ -70,9 +70,9 @@
         "icone": "sortie",
         "tension": false,
         "actions": [
-          "Préparation de l'entreprise et de sa valorisation",
-          "Processus de cession jusqu'à la signature",
-          "Succession et continuité"
+          "Préparer l'entreprise et sa valorisation",
+          "Animer la cession jusqu'à la signature",
+          "Organiser la succession et la continuité"
         ],
         "exemple": "éditeur de logiciels : entreprise cédée en 9 mois, à un prix réaliste."
       }
@@ -87,9 +87,9 @@
         "icone": "loupe",
         "tension": false,
         "actions": [
-          "Diagnostic rapide et prévisionnel de trésorerie",
-          "Mesures immédiates sur le cash",
-          "Lecture lucide de la situation avec le dirigeant"
+          "Établir un diagnostic rapide et un prévisionnel de trésorerie",
+          "Proposer des mesures immédiates sur le cash",
+          "Faire le point sur la situation avec le dirigeant"
         ],
         "exemple": "TPE de conseil : 2 semaines d'audit pour identifier les leviers de valeur et anticiper le risque de procédure."
       },
@@ -102,9 +102,9 @@
         "icone": "resilience",
         "tension": false,
         "actions": [
-          "Plan de redressement opérationnel",
-          "Négociation avec banques, fournisseurs, actionnaires",
-          "Mandat ad hoc ou conciliation, avec vos conseils"
+          "Construire le plan de redressement opérationnel",
+          "Préparer les négociations avec banques, fournisseurs, actionnaires",
+          "Préparer un mandat ad hoc ou une conciliation, avec vos conseils"
         ],
         "exemple": "start-up medtech proche du dépôt de bilan : utilisation vertueuse du mandat ad hoc, puis entrée au capital d'un industriel de dimension mondiale."
       },
@@ -117,9 +117,9 @@
         "icone": "boussole",
         "tension": false,
         "actions": [
-          "Pilotage de l'exploitation pendant la procédure",
-          "Préparation du plan avec l'administrateur et les avocats",
-          "Dialogue avec les salariés et les partenaires"
+          "Aider à tenir l'exploitation pendant la procédure",
+          "Préparer le plan avec l'administrateur et les avocats",
+          "Faciliter le dialogue avec les salariés et les partenaires"
         ],
         "exemple": "TPE de restauration en sauvegarde : plan de continuation obtenu en 12 mois, 100 % des emplois maintenus."
       },
@@ -132,9 +132,9 @@
         "icone": "suite",
         "tension": false,
         "actions": [
-          "Exécution du plan et suivi des engagements",
-          "Recherche d'un repreneur ou d'un investisseur",
-          "Retour à une trajectoire de croissance"
+          "Animer l'exécution du plan et le suivi des engagements",
+          "Rechercher un repreneur ou un investisseur",
+          "Retrouver une trajectoire de croissance"
         ],
         "exemple": "TPE de restauration : plan de continuation exécuté, activité redressée, puis fonds de commerce cédé 5 ans après l'entrée en sauvegarde, avec 100 % des dettes apurées."
       }
@@ -151,9 +151,9 @@
         "icone": "loupe",
         "tension": false,
         "actions": [
-          "Analyse stratégique",
-          "Recherche de cibles",
-          "Due diligence opérationnelle"
+          "Analyser la stratégie",
+          "Rechercher des cibles",
+          "Réaliser la due diligence opérationnelle"
         ],
         "exemple": ""
       },
@@ -166,7 +166,7 @@
         "icone": "finance",
         "tension": false,
         "actions": [
-          "Concrétiser les décisions",
+          "Construire un plan de création de valeur",
           "Mobiliser les équipes",
           "Installer un pilotage efficace"
         ],
@@ -184,7 +184,7 @@
           "Co-piloter avec le dirigeant",
           "Sécuriser la trajectoire",
           "Ancrer la performance",
-          "Conquête de nouveaux marchés"
+          "Conquérir de nouveaux marchés"
         ],
         "exemple": ""
       },
@@ -197,10 +197,10 @@
         "icone": "resilience",
         "tension": true,
         "actions": [
-          "Retournement et redressement, y compris en procédure amiable",
-          "Transformation et optimisation opérationnelle",
-          "Intégration post-acquisition",
-          "Soutien au dirigeant"
+          "Appuyer le redressement, y compris en procédure amiable",
+          "Transformer et optimiser les opérations",
+          "Réussir l'intégration post-acquisition",
+          "Soutenir le dirigeant"
         ],
         "exemple": ""
       },
@@ -213,10 +213,10 @@
         "icone": "sortie",
         "tension": false,
         "actions": [
-          "Préparation de l'entreprise à la cession",
-          "Revue opérationnelle avant la mise en vente",
-          "Sécurisation du prix et des garanties",
-          "Transition avec le repreneur"
+          "Préparer l'entreprise à la cession",
+          "Réaliser une revue opérationnelle avant la mise en vente",
+          "Sécuriser le prix et les garanties",
+          "Préparer la transition avec le repreneur"
         ],
         "exemple": ""
       }

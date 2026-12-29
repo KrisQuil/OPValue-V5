@@ -1,11 +1,12 @@
 {
-  "version": "5.0.0-preprod.9",
+  "version": "5.0.0-preprod.10",
   "date": "28/12/2026",
   "preprod": true,
   "url": "https://opvalueplus.com/",
   "menu": [
     {
       "nom": "Vos situations",
+      "titre_phares": "Votre profil",
       "phares": [
         {
           "icone": "dirigeant",
@@ -26,7 +27,7 @@
           "liens": [
             [
               "Stratégie & Modèle économique",
-              "dirigeant.html#strategie"
+              "strategie-modele-economique.html"
             ],
             [
               "Croissance & Scalabilité",
@@ -34,11 +35,11 @@
             ],
             [
               "International & Partenariat",
-              "dirigeant.html#international"
+              "developpement-international-entreprise.html"
             ],
             [
               "Innovation & Digitalisation",
-              "dirigeant.html#innovation"
+              "innovation-digitalisation-entreprise.html"
             ],
             [
               "Transmission & Cession",
@@ -51,18 +52,18 @@
           "liens": [
             [
               "Gouvernance & Actionnariat",
-              "dirigeant.html#gouvernance"
+              "gouvernance-actionnariat-entreprise.html"
             ],
             [
               "Leadership & Organisation",
-              "dirigeant.html#leadership"
+              "organisation-leadership-entreprise.html"
             ],
             [
               "Finance & Pilotage",
-              "dirigeant.html#finance"
+              "finance-pilotage-entreprise.html"
             ],
             [
-              "Résilience & Retournement",
+              "Retournement & Restructuration",
               "retournement-entreprise.html"
             ]
           ]
@@ -80,6 +81,7 @@
     },
     {
       "nom": "Secteurs et expertises",
+      "titre_phares": "Vue d'ensemble",
       "phares": [
         {
           "icone": "loupe",
@@ -188,6 +190,7 @@
     },
     {
       "nom": "Le collectif",
+      "titre_phares": "Nous connaître",
       "phares": [
         {
           "icone": "boussole",
@@ -242,6 +245,7 @@
     },
     {
       "nom": "Ressources",
+      "titre_phares": "À consulter",
       "phares": [
         {
           "icone": "article",
@@ -292,7 +296,7 @@
               "questions-frequentes.html#investisseurs"
             ],
             [
-              "Croissance, retournement, cession",
+              "Les situations des entreprises",
               "questions-frequentes.html#situations"
             ],
             [

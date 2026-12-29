@@ -108,7 +108,7 @@
         "Négociation amiable, mandat ad hoc, conciliation ou sauvegarde : préparer les échanges avec les avocats, les mandataires et le tribunal de commerce."
       ],
       [
-        "Piloter le plan",
+        "Animer l'exécution du plan",
         "Indicateurs suivis chaque mois, décisions tenues dans le temps, équipe de direction remobilisée."
       ]
     ],
@@ -138,7 +138,7 @@
       {
         "contexte": "TPE de restauration en sauvegarde",
         "situation": "Activité en grave difficulté financière, dettes accumulées.",
-        "intervention": "Pilotage de la procédure avec le dirigeant, négociation avec les fournisseurs, nouvelle activité en marque blanche.",
+        "intervention": "Appui au dirigeant pendant la procédure, négociation avec les fournisseurs, nouvelle activité en marque blanche.",
         "resultat": "Plan de continuation obtenu en 12 mois, puis cession du fonds de commerce et 100 % des dettes apurées.",
         "membre": "Christophe Quille",
         "adresse": "sauvegarde-cession-restauration"
@@ -181,7 +181,7 @@
         "Organisation moins dépendante du dirigeant, comptes et contrats en ordre, points faibles traités avant les audits."
       ],
       [
-        "Conduire le processus",
+        "Animer le processus",
         "Dossier de présentation, recherche d'acquéreurs, négociations, avec votre conseil M&A et vos avocats."
       ],
       [
@@ -219,6 +219,468 @@
         "resultat": "Fonds cédé 5 ans après l'entrée en sauvegarde, 100 % des dettes apurées.",
         "membre": "Christophe Quille",
         "adresse": "sauvegarde-cession-restauration"
+      }
+    ]
+  },
+  {
+    "cle": "strategie",
+    "fichier": "strategie-modele-economique.html",
+    "court": "Stratégie et modèle économique",
+    "h1": [
+      "Faire évoluer la stratégie",
+      "et le modèle économique"
+    ],
+    "titre": "Stratégie et modèle économique d'une PME ou d'une ETI | OPValue+",
+    "description": "Offre à repositionner, marges qui s'érodent, priorités trop nombreuses : ce que fait un Operating Partner pour faire évoluer la stratégie d'une PME ou d'une ETI.",
+    "intro": "Le marché a changé, l'offre se vend moins bien ou les priorités se multiplient. Un Operating Partner, ancien dirigeant, travaille avec vous pour choisir où mettre les moyens de l'entreprise, revoir le modèle économique et mettre ces choix en œuvre avec les équipes.",
+    "signes": [
+      "Les prix ne reflètent plus la valeur apportée aux clients.",
+      "Une part importante du chiffre d'affaires dépend d'un seul client ou d'un seul canal de vente.",
+      "L'entreprise mène trop de projets à la fois et peu aboutissent.",
+      "Les clients et les équipes décrivent l'offre de façon différente.",
+      "Certaines activités consomment des moyens sans contribuer au résultat."
+    ],
+    "actions": [
+      [
+        "Analyser la situation",
+        "Rentabilité par activité et par client, position face aux concurrents, attentes des clients."
+      ],
+      [
+        "Choisir les priorités",
+        "Comparaison des scénarios avec vous, puis arbitrage sur les activités à développer, à maintenir ou à arrêter."
+      ],
+      [
+        "Revoir le modèle économique",
+        "Offre, prix, canaux de vente et contrats, avec un chiffrage des effets attendus."
+      ],
+      [
+        "Animer la mise en œuvre",
+        "Plan d'action partagé avec le comité de direction, étapes datées et indicateurs suivis avec vous."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Dans les exemples ci-dessous, les résultats ont été obtenus en 8 à 30 mois."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise stratégie ou commerciale du collectif et un membre qui connaît votre secteur."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "Start-up e-commerce",
+        "situation": "Perte d'un canal de distribution qui représentait 65 % du chiffre d'affaires.",
+        "intervention": "Passage à la vente en ligne directe, diversification du trafic, structuration de l'équipe.",
+        "resultat": "Pivot réalisé en 9 mois, croissance de 18 % par an retrouvée et rentabilité opérationnelle atteinte.",
+        "membre": "Frédéric Ploix",
+        "adresse": "pivot-startup-e-commerce"
+      },
+      {
+        "contexte": "Grand groupe de restauration collective",
+        "situation": "Modèle économique daté, prix décalés par rapport à la valeur.",
+        "intervention": "Revue des prix, renégociation des contrats, création d'une nouvelle offre.",
+        "resultat": "70 M€ de contrats renégociés en 9 mois et retour à la rentabilité en 30 mois.",
+        "membre": "Frédéric Galliath",
+        "adresse": "transformation-restauration-collective"
+      },
+      {
+        "contexte": "Start-up de drones",
+        "situation": "Chiffre d'affaires en recul et cibles de marché à revoir.",
+        "intervention": "Repositionnement sur l'industrie pétrolière, passage de la vente d'équipements à la vente de services.",
+        "resultat": "Chiffre d'affaires doublé en 8 mois.",
+        "membre": "Olivier Lasseigne",
+        "adresse": "pivot-startup-drones"
+      }
+    ]
+  },
+  {
+    "cle": "finance",
+    "fichier": "finance-pilotage-entreprise.html",
+    "court": "Finance et pilotage",
+    "h1": [
+      "Reprendre la maîtrise",
+      "de la trésorerie et du pilotage"
+    ],
+    "titre": "Trésorerie, indicateurs, rentabilité : piloter une PME | OPValue+",
+    "description": "Trésorerie peu visible, indicateurs trop nombreux, rentabilité en baisse : ce que fait un Operating Partner pour structurer le pilotage financier d'une PME ou d'une ETI.",
+    "intro": "Vous manquez de visibilité sur la trésorerie, les chiffres arrivent tard ou la rentabilité baisse sans cause identifiée. Un Operating Partner, ancien dirigeant, travaille avec vous et votre équipe financière pour mettre la trésorerie sous contrôle, choisir les bons indicateurs et améliorer la rentabilité.",
+    "signes": [
+      "La trésorerie à trois mois est difficile à prévoir.",
+      "Le chiffre d'affaires progresse et le résultat ne suit pas.",
+      "Les tableaux de bord sont nombreux et servent peu aux décisions.",
+      "La rentabilité par client, par produit ou par activité n'est pas connue.",
+      "La fonction finance se limite à la comptabilité et aux obligations légales."
+    ],
+    "actions": [
+      [
+        "Mettre la trésorerie sous contrôle",
+        "Prévisionnel à 13 semaines, suivi des encaissements et des décaissements, réduction du besoin en fonds de roulement."
+      ],
+      [
+        "Choisir les bons indicateurs",
+        "Quelques indicateurs fiables, compris par l'équipe de direction et reliés aux décisions à prendre."
+      ],
+      [
+        "Améliorer la rentabilité",
+        "Analyse des marges par activité, puis actions sur les prix, les achats, les coûts et les contrats."
+      ],
+      [
+        "Structurer la fonction finance",
+        "Répartition des rôles, calendrier de clôture, outils, et préparation d'un recrutement si un poste manque."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Un premier audit peut tenir en 2 semaines, comme dans l'un des exemples ci-dessous."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise finance du collectif et un membre qui connaît votre secteur, en lien avec votre expert-comptable."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "TPE de conseil",
+        "situation": "Pilotage défaillant et trésorerie extrêmement tendue.",
+        "intervention": "Entretiens, diagnostic de l'activité, de l'organisation et du pilotage, recommandations.",
+        "resultat": "En 2 semaines, deux axes de développement identifiés et un plan d'actions immédiat sur la trésorerie.",
+        "membre": "Christophe Quille",
+        "adresse": "audit-strategique-tpe-conseil"
+      },
+      {
+        "contexte": "PME deeptech",
+        "situation": "Trésorerie fragile et dynamique commerciale insuffisante.",
+        "intervention": "Diagnostic des leviers financiers et commerciaux, suivi régulier des ventes et de la trésorerie.",
+        "resultat": "Trésorerie stabilisée et croissance de 35 %.",
+        "membre": "Nicolas Bally",
+        "adresse": "stabilisation-pme-deeptech"
+      },
+      {
+        "contexte": "Start-up intégrée à un grand groupe",
+        "situation": "Compte de résultat à redresser, portefeuille de clients à rationaliser.",
+        "intervention": "Rationalisation du portefeuille, réorganisation des opérations, réorientation stratégique.",
+        "resultat": "Compte de résultat redressé et modèle économique réorienté.",
+        "membre": "Frédéric Galliath",
+        "adresse": "integration-startup-grand-groupe"
+      }
+    ]
+  },
+  {
+    "cle": "international",
+    "fichier": "developpement-international-entreprise.html",
+    "court": "International et partenariat",
+    "h1": [
+      "Développer votre entreprise",
+      "à l'international"
+    ],
+    "titre": "Développement international d'une PME ou d'une ETI | OPValue+",
+    "description": "Choix des pays, partenaires, filiale, premières ventes : ce que fait un Operating Partner pour préparer et suivre le développement international d'une PME ou d'une ETI.",
+    "intro": "Vous visez un nouveau pays, ou vos premières ventes à l'étranger restent isolées. Un Operating Partner qui a déjà développé des activités à l'international travaille avec vous pour choisir les marchés, trouver les bons partenaires et sécuriser le déploiement.",
+    "signes": [
+      "Les ventes à l'étranger viennent d'opportunités, sans plan d'ensemble.",
+      "Les distributeurs en place donnent peu de résultats et peu d'informations.",
+      "Le choix entre un partenaire local, un distributeur et une filiale n'est pas tranché.",
+      "Les exigences réglementaires du pays visé sont mal connues.",
+      "Le budget et le délai du lancement ne sont pas chiffrés."
+    ],
+    "actions": [
+      [
+        "Choisir les marchés",
+        "Taille, concurrence, prix, réglementation et accès aux clients, pour retenir un nombre limité de pays."
+      ],
+      [
+        "Définir le mode d'entrée",
+        "Vente directe, distributeur, partenaire ou filiale, avec un chiffrage et les risques de chaque option."
+      ],
+      [
+        "Trouver les partenaires",
+        "Recherche et évaluation des relais commerciaux, préparation des accords avec vos avocats."
+      ],
+      [
+        "Animer le déploiement",
+        "Recrutements clés, premières ventes, suivi du budget et ajustement du plan avec vous."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Dans l'un des exemples ci-dessous, la filiale est passée de 0 à 50 salariés en 24 mois."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille avec vous et, si besoin, avec les équipes locales, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise internationale du collectif et un membre qui connaît votre secteur, en lien avec vos avocats."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "Scale-up medtech",
+        "situation": "Produit de diagnostic à lancer aux États-Unis, sans équipe ni présence locale.",
+        "intervention": "Positionnement, préparation de l'entrée sur le marché, structuration de l'équipe commerciale américaine.",
+        "resultat": "Lancement commercial, enregistrement FDA et code de remboursement obtenus.",
+        "membre": "Bertrand Le Conte de Poly",
+        "adresse": "lancement-medtech-etats-unis"
+      },
+      {
+        "contexte": "PME medtech",
+        "situation": "Entité américaine à créer dans un délai serré.",
+        "intervention": "Recrutement de toute l'équipe, reporting aux investisseurs, procédures et réglementation FDA.",
+        "resultat": "De 0 à 50 salariés en 24 mois, production en place et enregistrement FDA obtenu.",
+        "membre": "Bertrand Le Conte de Poly",
+        "adresse": "creation-filiale-americaine-medtech"
+      },
+      {
+        "contexte": "PME d'innovation industrielle",
+        "situation": "Chiffre d'affaires bloqué à 15 M€, développement international en question.",
+        "intervention": "Refonte du plan produit, développement international des ventes et des opérations.",
+        "resultat": "Chiffre d'affaires multiplié par 3 en 3 ans et 95 % de part de marché en Allemagne.",
+        "membre": "Olivier Lasseigne",
+        "adresse": "croissance-pme-innovation-industrielle"
+      }
+    ]
+  },
+  {
+    "cle": "innovation",
+    "fichier": "innovation-digitalisation-entreprise.html",
+    "court": "Innovation et digitalisation",
+    "h1": [
+      "Structurer la R&D",
+      "et réussir la digitalisation"
+    ],
+    "titre": "R&D, innovation et digitalisation d'une PME | OPValue+",
+    "description": "R&D à structurer, innovation à industrialiser, projets d'IA à choisir : ce que fait un Operating Partner pour l'innovation et la digitalisation d'une PME ou d'une ETI.",
+    "intro": "Les projets de recherche s'accumulent, les nouveaux produits tardent à se vendre ou vous ne savez pas par où commencer avec l'IA. Un Operating Partner, ancien dirigeant, travaille avec vous pour structurer la R&D, industrialiser ce qui fonctionne et choisir les projets numériques utiles à l'activité.",
+    "signes": [
+      "Les projets de R&D sont nombreux et leur avancement est difficile à suivre.",
+      "Un prototype fonctionne, et le passage à la production n'est pas organisé.",
+      "Les nouveaux produits sont conçus sans retour régulier des clients.",
+      "Les outils numériques se multiplient sans lien entre eux.",
+      "L'équipe de direction parle d'IA sans avoir retenu de projet."
+    ],
+    "actions": [
+      [
+        "Structurer la R&D",
+        "Tri des projets, responsabilités, étapes de validation et budget, avec un lien direct avec les attentes des clients."
+      ],
+      [
+        "Industrialiser l'innovation",
+        "Passage du prototype à la production : qualité, coûts, fournisseurs et délais."
+      ],
+      [
+        "Structurer l'offre",
+        "Positionnement, prix et canaux de vente des nouveaux produits, avec les équipes commerciales."
+      ],
+      [
+        "Choisir les projets numériques",
+        "Feuille de route digitale et IA, formation des équipes, premier projet mené jusqu'à son utilisation réelle."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Dans les exemples ci-dessous, les premiers résultats ont été obtenus en 9 à 24 mois."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise R&D, IA ou commerciale du collectif et un membre qui connaît votre secteur."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "ETI de marché de gros",
+        "situation": "Projets d'IA à fort potentiel difficiles à identifier.",
+        "intervention": "Formation de 40 cadres clés, feuille de route IA sur 24 mois, contrôle automatisé de documents.",
+        "resultat": "Premier projet en production en 9 mois, équivalent de 12 postes redirigé vers des activités à plus forte valeur ajoutée.",
+        "membre": "Frédéric Ploix",
+        "adresse": "feuille-de-route-ia-eti"
+      },
+      {
+        "contexte": "ETI deeptech",
+        "situation": "Technologie à valoriser auprès du grand public, sans canal de distribution.",
+        "intervention": "Création de l'offre, négociation de la distribution, positionnement marketing.",
+        "resultat": "8 M€ de chiffre d'affaires en 12 mois et 5 % de part de marché.",
+        "membre": "Bertrand Le Conte de Poly",
+        "adresse": "lancement-offre-grand-public-deeptech"
+      },
+      {
+        "contexte": "Activité tech d'une ETI familiale",
+        "situation": "Marché historique en érosion, activité technologique à lancer.",
+        "intervention": "Réorientation vers la mobilité électrique, structuration des équipes, réseau de partenaires.",
+        "resultat": "10,4 M€ levés et prototype préindustriel en 24 mois.",
+        "membre": "Olivier Lasseigne",
+        "adresse": "diversification-tech-eti-familiale"
+      }
+    ]
+  },
+  {
+    "cle": "leadership",
+    "fichier": "organisation-leadership-entreprise.html",
+    "court": "Leadership et organisation",
+    "h1": [
+      "Adapter l'organisation",
+      "et remobiliser les équipes"
+    ],
+    "titre": "Organisation et comité de direction d'une PME ou ETI | OPValue+",
+    "description": "Comité de direction à revoir, responsabilités floues, équipes démobilisées : ce que fait un Operating Partner pour l'organisation d'une PME ou d'une ETI.",
+    "intro": "Le comité de direction fonctionne mal, les responsabilités se chevauchent ou les équipes perdent en motivation. Un Operating Partner, ancien dirigeant, travaille avec vous pour clarifier les rôles, renforcer l'équipe de direction et remobiliser les équipes autour d'un plan partagé.",
+    "signes": [
+      "Les mêmes sujets reviennent à chaque comité de direction.",
+      "Plusieurs personnes se considèrent responsables du même sujet, ou aucune.",
+      "Des cadres clés partent ou envisagent de partir.",
+      "Les services travaillent chacun de leur côté.",
+      "Vous réglez vous-même des sujets qui devraient l'être par votre équipe."
+    ],
+    "actions": [
+      [
+        "Comprendre le fonctionnement réel",
+        "Entretiens avec l'équipe de direction et les équipes, revue des circuits de décision."
+      ],
+      [
+        "Clarifier les responsabilités",
+        "Organisation cible, rôle de chacun, délégations, et niveaux hiérarchiques adaptés à la taille de l'entreprise."
+      ],
+      [
+        "Renforcer le comité de direction",
+        "Composition, ordre du jour, règles de décision, et préparation des recrutements nécessaires."
+      ],
+      [
+        "Remobiliser les équipes",
+        "Objectifs partagés, communication régulière et animation de l'encadrement intermédiaire."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage, selon l'ampleur des changements et le nombre d'équipes concernées."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille dans l'entreprise et participe au comité de direction, à un rythme convenu avec vous."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise organisation et management du collectif et un membre qui connaît votre secteur."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "Activités françaises d'un groupe industriel international",
+        "situation": "Marges sous pression et environnement social sensible.",
+        "intervention": "Organisation managériale revue, équipes clés renforcées, dialogue social régulier.",
+        "resultat": "Chiffre d'affaires de 186 à 232 M€, EBIT de 25 à 42 M€ et climat social amélioré.",
+        "membre": "Nicolas Bally",
+        "adresse": "transformation-groupe-industriel-france"
+      },
+      {
+        "contexte": "Groupe de services à la petite enfance",
+        "situation": "Forte rotation du personnel et niveaux opérationnels redondants.",
+        "intervention": "Revue des missions et des processus, bases d'un projet d'entreprise.",
+        "resultat": "Un niveau hiérarchique supprimé et projet d'entreprise centré sur la fidélisation des équipes.",
+        "membre": "Frédéric Galliath",
+        "adresse": "organisation-services-petite-enfance"
+      },
+      {
+        "contexte": "PME de conseil en organisation et informatique",
+        "situation": "Organisation déstructurée et rentabilité négative.",
+        "intervention": "Organisation revue avec le dirigeant, travail sur la cohésion du comité de direction.",
+        "resultat": "En 24 mois, chiffre d'affaires de 21 à 25 M€ et résultat de –0,4 à +1 M€.",
+        "membre": "Christophe Quille",
+        "adresse": "redressement-pme-conseil"
+      }
+    ]
+  },
+  {
+    "cle": "gouvernance",
+    "fichier": "gouvernance-actionnariat-entreprise.html",
+    "court": "Gouvernance et actionnariat",
+    "h1": [
+      "Clarifier la gouvernance",
+      "et les relations entre associés"
+    ],
+    "titre": "Gouvernance et actionnariat d'une PME ou d'une ETI | OPValue+",
+    "description": "Tensions entre associés, décisions bloquées, capital à réorganiser : ce que fait un Operating Partner pour la gouvernance d'une PME ou d'une ETI.",
+    "intro": "Les associés ne partagent plus la même vision, des décisions restent bloquées ou le capital doit évoluer. Un Operating Partner, ancien dirigeant, travaille avec vous pour poser les sujets, clarifier les rôles et préparer une gouvernance qui permet de décider.",
+    "signes": [
+      "Des décisions importantes sont reportées faute d'accord entre associés.",
+      "Les rôles d'associé, de dirigeant et de salarié se confondent.",
+      "Le pacte d'associés est ancien, incomplet ou inexistant.",
+      "Un associé souhaite sortir du capital, ou un autre souhaite racheter les parts.",
+      "Le conseil se réunit peu, ou sans information préparée."
+    ],
+    "actions": [
+      [
+        "Écouter chaque partie",
+        "Entretiens séparés avec les associés et les dirigeants, pour établir les points d'accord et de désaccord."
+      ],
+      [
+        "Clarifier les rôles",
+        "Qui décide de quoi, avec quelles informations et dans quelle instance."
+      ],
+      [
+        "Préparer l'évolution du capital",
+        "Valeur de l'entreprise, scénarios de rachat ou d'entrée d'un investisseur, financement."
+      ],
+      [
+        "Mettre en place la gouvernance",
+        "Calendrier, ordre du jour, indicateurs, et préparation du pacte d'associés avec vos avocats."
+      ]
+    ],
+    "cadre": [
+      [
+        "Durée",
+        "Fixée au démarrage. Elle dépend du nombre d'associés et des opérations à préparer."
+      ],
+      [
+        "Format",
+        "Un Operating Partner référent travaille avec vous et rencontre les autres associés, dans un cadre fixé par écrit."
+      ],
+      [
+        "Équipe mobilisée",
+        "Le référent, une expertise gouvernance ou M&A du collectif et un membre qui connaît votre secteur, avec vos avocats."
+      ]
+    ],
+    "exemples": [
+      {
+        "contexte": "PME de négoce de matériel",
+        "situation": "Un président détenteur de 20 % du capital souhaite racheter la totalité.",
+        "intervention": "Valeur de l'entreprise, appui à la négociation, business plan, recherche d'un partenaire financier.",
+        "resultat": "95 % du capital racheté par le président, à un prix inférieur de 50 % à la demande initiale.",
+        "membre": "Christophe Quille",
+        "adresse": "rachat-pme-negoce-par-dirigeant"
+      },
+      {
+        "contexte": "PME de distribution multi-sites",
+        "situation": "17 sites mal coordonnés, gouvernance et pacte d'associés non alignés.",
+        "intervention": "Diagnostic multi-sites, plan de refonte de la gouvernance et de la direction générale.",
+        "resultat": "Plan de refonte validé et 1 M€ d'économies d'achats possibles identifiées.",
+        "membre": "Olivier Lasseigne",
+        "adresse": "gouvernance-distribution-multi-sites"
+      },
+      {
+        "contexte": "Medtech française",
+        "situation": "Passage nécessaire par une structure américaine pour accéder au marché.",
+        "intervention": "Transfert de la maison mère avec des avocats des deux pays, explication du projet aux actionnaires.",
+        "resultat": "Actionnaires regroupés dans la maison mère américaine en 6 mois.",
+        "membre": "Bertrand Le Conte de Poly",
+        "adresse": "actionnariat-medtech-etats-unis"
       }
     ]
   }
